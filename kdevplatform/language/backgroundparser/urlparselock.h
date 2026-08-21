@@ -18,7 +18,7 @@ namespace KDevelop {
  *
  * Every language-specific parse-job has to lock this before updating a TopDUContext.
  *
- * @warning No other mutex must be locked when this lock is acquired, to prevent deadlocks
+ * @warning No other mutex must be exclusively locked when this lock is acquired, to prevent deadlocks
  */
 class KDEVPLATFORMLANGUAGE_EXPORT UrlParseLock
 {

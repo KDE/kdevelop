@@ -35,16 +35,18 @@ IndexedString parentCMakeFile(const IndexedString& doc)
 
 void CMakeParseJob::run(ThreadWeaver::JobPointer /*self*/, ThreadWeaver::Thread* /*thread*/)
 {
+    ProblemPointer p = readContents();
+    if (p) {
+        //TODO: associate problem with topducontext
+        return;
+    }
+
+    QReadLocker parseLock(languageSupport()->parseLock());
+
     const IndexedString languageName(CMakeManager::languageName());
 
     UrlParseLock urlLock(document());
     if (abortRequested() || !isUpdateRequired(languageName)) {
-        return;
-    }
-
-    ProblemPointer p = readContents();
-    if (p) {
-        //TODO: associate problem with topducontext
         return;
     }
 
@@ -88,7 +90,6 @@ void CMakeParseJob::run(ThreadWeaver::JobPointer /*self*/, ThreadWeaver::Thread*
             return;
         }
 
-        QReadLocker parseLock(languageSupport()->parseLock());
         CMakeContentIterator it(package);
         DeclarationBuilder builder;
         context = builder.build(document(), &it, context);
