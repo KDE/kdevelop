@@ -156,8 +156,8 @@ public Q_SLOTS:
      * @p priority A value that manages the order of parsing. Documents with lowest priority are parsed first.
      * @param notifyWhenReady An optional pointer to a QObject that should contain a slot
      *                        "void updateReady(KDevelop::IndexedString url, KDevelop::ReferencedTopDUContext topContext)".
-     *                        The notification is guaranteed to be called once for each call to addDocument. The given top-context
-     *                        may be invalid if the update failed.
+     *                        The notification is guaranteed to be called once for each unique call to addDocument.
+     *                        The given top-context may be invalid if the update failed.
      * @param flags Flags indicating how the document should be treated in the queue
      * @param delay_ms The delay in milliseconds to add the job with, or one of the values of the
      *                 ILanguageSupport::ReparseDelaySpecialValues enum.

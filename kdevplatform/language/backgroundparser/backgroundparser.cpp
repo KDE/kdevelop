@@ -36,6 +36,8 @@
 
 #include <debug.h>
 
+#include <algorithm>
+
 #include "parsejob.h"
 
 using namespace KDevelop;
@@ -99,17 +101,10 @@ struct DocumentParseTarget
 
     bool operator==(const DocumentParseTarget& rhs) const
     {
-        return notifyWhenReady == rhs.notifyWhenReady
-               && priority == rhs.priority
-               && features == rhs.features;
+        return notifyWhenReady == rhs.notifyWhenReady && priority == rhs.priority && features == rhs.features
+            && sequentialProcessingFlags == rhs.sequentialProcessingFlags;
     }
 };
-
-inline size_t qHash(const DocumentParseTarget& target)
-{
-    return target.features * 7 + target.priority * 13 + target.sequentialProcessingFlags * 17
-           + static_cast<uint>(reinterpret_cast<quintptr>(target.notifyWhenReady.data()));
-}
 
 class DocumentParsePlan
 {
@@ -149,17 +144,34 @@ public:
 
         return ret;
     }
-    const QSet<const DocumentParseTarget>& targets() const
+
+    auto priorities() const
     {
-        return m_targets;
+        QList<int> list;
+        std::transform(m_targets.cbegin(), m_targets.cend(), std::back_inserter(list), [](const auto& item) {
+            return item.priority;
+        });
+        std::sort(list.begin(), list.end());
+        list.erase(std::unique(list.begin(), list.end()), list.end());
+        return list;
+    }
+
+    bool isEmpty() const
+    {
+        return m_targets.empty();
     }
 
     void addTarget(const DocumentParseTarget& target)
     {
+        // Do not add an identical notifer again.
+        if (m_targets.contains(target)) {
+            return;
+        }
+
         if (target.priority < m_priority) {
             m_priority = target.priority;
         }
-        m_targets.insert(target);
+        m_targets.emplace_back(target);
     }
 
     void removeTargetsForListener(QObject* notifyWhenReady)
@@ -178,7 +190,7 @@ public:
     }
 
 private:
-    QSet<const DocumentParseTarget> m_targets;
+    QList<DocumentParseTarget> m_targets;
     int m_priority = BackgroundParser::WorstPriority;
 
 };
@@ -331,8 +343,8 @@ public:
             const auto parsePlanIt = m_documents.find(url);
             if (parsePlanIt != m_documents.end()) {
                 // Remove all mentions of this document.
-                for (const auto& target : parsePlanIt->targets()) {
-                    m_documentsForPriority[target.priority].remove(url);
+                for (const auto& priority : parsePlanIt->priorities()) {
+                    m_documentsForPriority[priority].remove(url);
                 }
 
                 m_documents.erase(parsePlanIt);
@@ -643,7 +655,7 @@ void BackgroundParser::revertAllRequests(QObject* notifyWhenReady)
 
         it->removeTargetsForListener(notifyWhenReady);
 
-        if ((*it).targets().isEmpty()) {
+        if (it->isEmpty()) {
             it = d->m_documents.erase(it);
             --d->m_maxParseJobs;
 
@@ -687,7 +699,7 @@ void BackgroundParser::removeDocument(const IndexedString& url, QObject* notifyW
 
         documentParsePlan.removeTargetsForListener(notifyWhenReady);
 
-        if (documentParsePlan.targets().isEmpty()) {
+        if (documentParsePlan.isEmpty()) {
             d->m_documents.erase(documentParsePlanIt);
             --d->m_maxParseJobs;
         } else {
