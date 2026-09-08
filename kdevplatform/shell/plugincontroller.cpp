@@ -56,6 +56,10 @@ inline QString KEY_Required() { return QStringLiteral("X-KDevelop-IRequired"); }
 inline QString KEY_Optional() { return QStringLiteral("X-KDevelop-IOptional"); }
 inline QString KEY_KPlugin() { return QStringLiteral("KPlugin"); }
 inline QString KEY_EnabledByDefault() { return QStringLiteral("EnabledByDefault"); }
+inline QString KEY_PluginEnabled(const KPluginMetaData& meta)
+{
+    return meta.pluginId() + KEY_Suffix_Enabled();
+}
 
 inline QString KEY_Global() { return QStringLiteral("Global"); }
 inline QString KEY_Project() { return QStringLiteral("Project"); }
@@ -276,9 +280,8 @@ public:
 
         // read stored user preference
         const KConfigGroup grp = Core::self()->activeSession()->config()->group( KEY_Plugins() );
-        const QString pluginEnabledKey = info.pluginId() + KEY_Suffix_Enabled();
-        if (grp.hasKey(pluginEnabledKey)) {
-            return grp.readEntry(pluginEnabledKey, true) ? EnabledBySetting : DisabledBySetting;
+        if (grp.hasKey(KEY_PluginEnabled(info))) {
+            return grp.readEntry(KEY_PluginEnabled(info), true) ? EnabledBySetting : DisabledBySetting;
         }
 
         // should not happen
@@ -454,7 +457,7 @@ void PluginController::initialize()
         if (isUserSelectable(pi)) {
             auto it = pluginMap.constFind(pi.pluginId());
             if (it != pluginMap.constEnd() && (it.value())) {
-                grp.writeEntry(pi.pluginId() + KEY_Suffix_Enabled(), true);
+                grp.writeEntry(KEY_PluginEnabled(pi), true);
             }
         } else {
             // Backward compat: Remove any now-obsolete entries
@@ -630,7 +633,7 @@ IPlugin *PluginController::loadPluginInternal( const QString &pluginId )
     if (plugin->hasError()) {
         qCWarning(SHELL) << "Could not load plugin" << pluginId << ", it reported the error:" << plugin->errorDescription()
                     << "Disabling the plugin now.";
-        group.writeEntry(info.pluginId() + KEY_Suffix_Enabled(), false); // do the same as KPluginInfo did
+        group.writeEntry(KEY_PluginEnabled(info), false); // do the same as KPluginInfo did
         group.sync();
         unloadPlugin(pluginId);
         return nullptr;
@@ -638,7 +641,7 @@ IPlugin *PluginController::loadPluginInternal( const QString &pluginId )
 
     // yay, it all worked - the plugin is loaded
     d->loadedPlugins.insert(info, plugin);
-    group.writeEntry(info.pluginId() + KEY_Suffix_Enabled(), true); // do the same as KPluginInfo did
+    group.writeEntry(KEY_PluginEnabled(info), true); // do the same as KPluginInfo did
     group.sync();
     qCDebug(SHELL) << "Successfully loaded plugin" << pluginId << "from" << info.fileName()
                    << "- took:" << timer.elapsed() << "ms";
@@ -839,14 +842,16 @@ void PluginController::updateLoadedPlugins()
     for (const KPluginMetaData& info : std::as_const(d->plugins)) {
         if( isGlobalPlugin( info ) )
         {
-            bool enabled = grp.readEntry(info.pluginId() + KEY_Suffix_Enabled(), ( defaultPlugins.isEmpty() || defaultPlugins.contains( info.pluginId() ) ) ) || !isUserSelectable( info );
+            bool enabled = grp.readEntry(KEY_PluginEnabled(info),
+                                         (defaultPlugins.isEmpty() || defaultPlugins.contains(info.pluginId())))
+                || !isUserSelectable(info);
             bool loaded = d->loadedPlugins.contains( info );
             if( loaded && !enabled )
             {
                 qCDebug(SHELL) << "unloading" << info.pluginId();
                 if( !unloadPlugin( info.pluginId() ) )
                 {
-                    grp.writeEntry( info.pluginId() + KEY_Suffix_Enabled(), false );
+                    grp.writeEntry(KEY_PluginEnabled(info), false);
                 }
             } else if( !loaded && enabled )
             {
@@ -876,12 +881,13 @@ void PluginController::resetToDefaults()
             QJsonValue enabledByDefault = info.rawData()[KEY_KPlugin()].toObject()[KEY_EnabledByDefault()];
             // plugins enabled until explicitly specified otherwise
             if (enabledByDefault.isNull() || enabledByDefault.toBool()) {
-                plugins << info.pluginId();
+                grp.writeEntry(KEY_PluginEnabled(info), true);
             }
         }
-    }
-    for (const QString& s : std::as_const(plugins)) {
-        grp.writeEntry(s + KEY_Suffix_Enabled(), true);
+    } else {
+        for (const QString& s : std::as_const(plugins)) {
+            grp.writeEntry(s + KEY_Suffix_Enabled(), true);
+        }
     }
     grp.sync();
 }
