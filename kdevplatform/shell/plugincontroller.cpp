@@ -409,7 +409,8 @@ void PluginController::cleanup()
 
 IPlugin* PluginController::loadPlugin( const QString& pluginName )
 {
-    return loadPluginInternal( pluginName );
+    KPluginMetaData info = infoForPluginId(pluginName);
+    return info.isValid() ? loadPluginInternal(info) : nullptr;
 }
 
 void PluginController::initialize()
@@ -470,7 +471,7 @@ void PluginController::initialize()
     // load global plugins
     for (const KPluginMetaData& pi : std::as_const(d->plugins)) {
         if (isGlobalPlugin(pi)) {
-            loadPluginInternal(pi.pluginId());
+            loadPluginInternal(pi);
         }
     }
 
@@ -538,21 +539,26 @@ KPluginMetaData PluginController::infoForPluginId( const QString &pluginId ) con
     auto it = std::find_if(d->plugins.constBegin(), d->plugins.constEnd(), [&](const KPluginMetaData& info) {
         return (info.pluginId() == pluginId);
     });
-    return (it != d->plugins.constEnd()) ? *it : KPluginMetaData();
+    if (it == d->plugins.constEnd()) {
+        qCWarning(SHELL) << "Unable to find a plugin named" << pluginId << "!";
+        return KPluginMetaData();
+    }
+    return *it;
 }
 
-IPlugin *PluginController::loadPluginInternal( const QString &pluginId )
+IPlugin* PluginController::loadPluginInternal(const KPluginMetaData& info)
 {
     Q_D(PluginController);
 
     QElapsedTimer timer;
     timer.start();
 
-    KPluginMetaData info = infoForPluginId( pluginId );
-    if ( !info.isValid() ) {
-        qCWarning(SHELL) << "Unable to find a plugin named '" << pluginId << "'!" ;
+    if (!info.isValid()) {
+        qCWarning(SHELL) << "invalid info for plugin" << info.pluginId() << "!";
         return nullptr;
     }
+
+    QString pluginId = info.pluginId();
 
     if ( IPlugin* plugin = d->loadedPlugins.value( info ) ) {
         return plugin;
@@ -716,7 +722,7 @@ IPlugin *PluginController::pluginForExtension(const QString &extension, const QS
 
         plugin = d->loadedPlugins.value( info );
         if( !plugin ) {
-            plugin = loadPluginInternal( info.pluginId() );
+            plugin = loadPluginInternal(info);
         }
         return !plugin;
     }, extension, constraints, pluginName);
@@ -735,7 +741,7 @@ QList<IPlugin*> PluginController::allPluginsForExtension(const QString &extensio
 
         IPlugin* plugin = d->loadedPlugins.value( info );
         if( !plugin) {
-            plugin = loadPluginInternal( info.pluginId() );
+            plugin = loadPluginInternal(info);
         }
         if (plugin && !plugins.contains(plugin)) {
             plugins << plugin;
@@ -797,32 +803,32 @@ QList<ContextMenuExtension> PluginController::queryPluginsForContextMenuExtensio
     return exts;
 }
 
-QStringList PluginController::projectPlugins() const
+QList<KPluginMetaData> PluginController::projectPlugins() const
 {
     Q_D(const PluginController);
 
-    QStringList names;
+    QList<KPluginMetaData> plugins;
     for (const KPluginMetaData& info : std::as_const(d->plugins)) {
         if (info.value(KEY_Category()) == KEY_Project()) {
-            names << info.pluginId();
+            plugins << info;
         }
     }
-    return names;
+    return plugins;
 }
 
 void PluginController::loadProjectPlugins()
 {
-    const auto pluginNames = projectPlugins();
-    for (const QString& name : pluginNames) {
-        loadPluginInternal( name );
+    const auto plugins = projectPlugins();
+    for (const KPluginMetaData& info : plugins) {
+        loadPluginInternal(info);
     }
 }
 
 void PluginController::unloadProjectPlugins()
 {
-    const auto pluginNames = projectPlugins();
-    for (const QString& name : pluginNames) {
-        unloadPlugin( name );
+    const auto plugins = projectPlugins();
+    for (const KPluginMetaData& info : plugins) {
+        unloadPlugin(info.pluginId());
     }
 }
 
@@ -855,7 +861,7 @@ void PluginController::updateLoadedPlugins()
                 }
             } else if( !loaded && enabled )
             {
-                loadPluginInternal( info.pluginId() );
+                loadPluginInternal(info);
             }
         }
         // TODO: what about project plugins? what about dependency plugins?

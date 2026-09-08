@@ -114,8 +114,6 @@ public:
 
     QList<ContextMenuExtension> queryPluginsForContextMenuExtensions(KDevelop::Context* context, QWidget* parent) const override;
 
-    QStringList projectPlugins() const;
-
     void loadProjectPlugins();
     void unloadProjectPlugins();
 
@@ -138,7 +136,7 @@ private:
      * Called by @ref loadPlugin directly or through the queue for async plugin
      * loading.
      */
-    IPlugin* loadPluginInternal( const QString &pluginId );
+    IPlugin* loadPluginInternal(const KPluginMetaData& info);
 
     /**
      * Check whether the plugin identified by @p info has unresolved dependencies.
@@ -154,6 +152,7 @@ private:
 
     bool loadDependencies(const KPluginMetaData&, QString& failedPlugin);
     void loadOptionalDependencies(const KPluginMetaData& info);
+    QList<KPluginMetaData> projectPlugins() const;
 
     void cleanup();
     virtual void initialize();
