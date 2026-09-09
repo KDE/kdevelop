@@ -72,6 +72,7 @@
         "Description[uk]": "За допомогою цього додатка можна інтегрувати Clazy до KDevelop",
         "Description[zh_CN]": "此插件整合 Clazy 到 KDevelop",
         "Description[zh_TW]": "此外掛程式將 Clazy 整合進 KDevelop 內",
+        "EnabledByDefault": true,
         "Icon": "clazy",
         "License": "GPL",
         "Name": "Clazy Support",

@@ -33,6 +33,7 @@
         "Description[uk]": "Підтримка мови C/C++ на основі Clang",
         "Description[zh_CN]": "C/C++ 语言支持 (基于 Clang)",
         "Description[zh_TW]": "C/C++ 語言支援（基於 Clang）",
+        "EnabledByDefault": true,
         "Icon": "text-x-c++src",
         "Name": "C++ Support",
         "Name[ar]": "دعم C++",

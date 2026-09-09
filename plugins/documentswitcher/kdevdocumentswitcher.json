@@ -72,6 +72,7 @@
         "Description[uk]": "Перемикач останніх використаних документів для KDevPlatform.",
         "Description[zh_CN]": "KDevPlatform 的最近经常使用文档的切换器。",
         "Description[zh_TW]": "KDevPlatform 上切換最近使用的文件的切換器",
+        "EnabledByDefault": true,
         "Icon": "document-open-recent",
         "License": "GPL",
         "Name": "Most-Recently-Used Document Switcher",

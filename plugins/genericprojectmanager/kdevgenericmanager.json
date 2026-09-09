@@ -73,6 +73,7 @@
         "Description[uk]": "За допомогою цього додатка можна увімкнути керування загальними проєктами у KDevelop",
         "Description[zh_CN]": "允许 KDevelop 管理常规工程",
         "Description[zh_TW]": "讓 KDevelop 管理一般的專案",
+        "EnabledByDefault": true,
         "Icon": "kdevelop",
         "Name": "Generic Project Manager",
         "Name[ar]": "مدير مشاريع عام",

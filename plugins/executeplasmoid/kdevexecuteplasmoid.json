@@ -73,6 +73,7 @@
         "Description[uk]": "Надає вам змогу переглядати роботу плазмоїдів",
         "Description[zh_CN]": "让您查看一个 plasmoid",
         "Description[zh_TW]": "讓您檢視一個 Plasmoid",
+        "EnabledByDefault": true,
         "Icon": "system-run",
         "License": "GPL",
         "Name": "Plasmoid Launcher",

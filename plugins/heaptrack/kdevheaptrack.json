@@ -72,6 +72,7 @@
         "Description[uk]": "За допомогою цього додатка можна інтегрувати Heaptrack до KDevelop",
         "Description[zh_CN]": "此插件将 Heaptrack 整合到 KDevelop",
         "Description[zh_TW]": "此外掛程式將 Heaptrack 整合進 KDevelop 內",
+        "EnabledByDefault": true,
         "Icon": "office-chart-area",
         "License": "GPL",
         "Name": "Heaptrack Support",

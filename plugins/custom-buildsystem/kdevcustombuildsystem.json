@@ -34,6 +34,7 @@
         "Description[uk]": "Надає змогу використовувати нетипові системи збирання у проєктах KDevelop",
         "Description[zh_CN]": "允许对 KDevelop 工程使用自定义构建系统",
         "Description[zh_TW]": "讓 KDevelop 專案可以使用自訂編譯系統",
+        "EnabledByDefault": true,
         "Icon": "kdevelop",
         "Name": "Custom Build System",
         "Name[ar]": "نظام بناء مخصّص",

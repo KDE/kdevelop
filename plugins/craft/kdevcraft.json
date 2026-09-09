@@ -66,6 +66,7 @@
         "Description[uk]": "Розкриває середовище KDE Craft, як середовище виконання",
         "Description[zh_CN]": "暴露 KDE 构建环境作为运行时",
         "Description[zh_TW]": "將 KDE Craft 環境作為執行環境提供存取",
+        "EnabledByDefault": true,
         "Icon": "kdevelop",
         "License": "BSD3",
         "Name": "Craft runtime",

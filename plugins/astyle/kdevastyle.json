@@ -73,6 +73,7 @@
         "Description[uk]": "Додаток для форматування коду у відповідності до вказаного набору правил",
         "Description[zh_CN]": "一个根据指定规则设定格式化源代码的插件",
         "Description[zh_TW]": "一個依照指定規則來格式化原始碼的外掛程式",
+        "EnabledByDefault": true,
         "Icon": "text-field",
         "License": "LGPL",
         "Name": "AStyle Formatter Backend",

@@ -72,6 +72,7 @@
         "Description[uk]": "Майстер створення програм",
         "Description[zh_CN]": "应用程序向导",
         "Description[zh_TW]": "應用程式精靈",
+        "EnabledByDefault": true,
         "Icon": "project-development-new-template",
         "License": "GPL",
         "Name": "New Project Wizard",

@@ -35,6 +35,7 @@
         "Description[uk]": "Збирач Make для KDevelop",
         "Description[zh_CN]": "KDevelop Make 构建器",
         "Description[zh_TW]": "KDevelop Make 編譯工具",
+        "EnabledByDefault": true,
         "Icon": "kdevelop",
         "Name": "Make Project Builder",
         "Name[ar]": "بانٍ مشاريع Make",

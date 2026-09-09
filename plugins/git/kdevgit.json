@@ -73,6 +73,7 @@
         "Description[uk]": "Цей додаток інтегрує Git із KDevelop",
         "Description[zh_CN]": "此插件对 KDevelop 整合 Git",
         "Description[zh_TW]": "此外掛程式將 Git 整合進 KDevelop 內",
+        "EnabledByDefault": true,
         "Icon": "git",
         "License": "GPL",
         "Name": "Git Support",

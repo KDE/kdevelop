@@ -1,9 +1,9 @@
 {
     "KPlugin": {
         "Description": "This plugin is purely for unit-test",
+        "EnabledByDefault": false,
         "License": "LGPL",
-        "Name": "GlobalNonDefaultPlugin",
-        "EnabledByDefault": false
+        "Name": "GlobalNonDefaultPlugin"
     },
     "X-KDevelop-Category": "Global",
     "X-KDevelop-Mode": "NoGUI"

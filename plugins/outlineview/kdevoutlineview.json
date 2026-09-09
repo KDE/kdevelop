@@ -73,6 +73,7 @@
         "Description[uk]": "За допомогою цього додатка можна переглянути схему поточного відкритого документа.",
         "Description[zh_CN]": "此插件提供了一个当前显示当前打开文档的概要的视图。",
         "Description[zh_TW]": "此外掛程式提供目前開啟文件的大綱。",
+        "EnabledByDefault": true,
         "Icon": "code-class",
         "License": "LGPL",
         "Name": "Outline",

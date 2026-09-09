@@ -34,6 +34,7 @@
         "Description[uk]": "Збирає проєкти QMake",
         "Description[zh_CN]": "构建 QMake 工程",
         "Description[zh_TW]": "編譯 QMake 專案",
+        "EnabledByDefault": true,
         "Icon": "qtlogo",
         "Name": "QMake Project Builder",
         "Name[ar]": "بانٍ مشاريع QMake",

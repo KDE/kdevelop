@@ -34,6 +34,7 @@
         "Description[uk]": "Імпортує і дає змогу редагувати проєкти Meson",
         "Description[zh_CN]": "导入并编辑 Meson 工程",
         "Description[zh_TW]": "匯入並編輯 Meson 專案",
+        "EnabledByDefault": true,
         "Icon": "run-build",
         "Name": "Meson Project Manager",
         "Name[ar]": "مدير مشاريع Meson",

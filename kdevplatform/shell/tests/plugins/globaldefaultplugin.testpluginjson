@@ -1,6 +1,7 @@
 {
     "KPlugin": {
         "Description": "This plugin is purely for unit-test",
+        "EnabledByDefault": true,
         "License": "LGPL",
         "Name": "GlobalDefaultPlugin"
     },

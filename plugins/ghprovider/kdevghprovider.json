@@ -72,6 +72,7 @@
         "Description[uk]": "За допомогою цього додатка можна отримувати проєкти з GitHub",
         "Description[zh_CN]": "此插件帮助您从 GitHub 获取工程",
         "Description[zh_TW]": "這個外掛程式幫助您從 GitHub 取得專案",
+        "EnabledByDefault": true,
         "Icon": "kdevgh",
         "License": "GPL",
         "Name": "GitHub Provider",

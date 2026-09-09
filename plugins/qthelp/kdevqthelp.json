@@ -73,6 +73,7 @@
         "Description[uk]": "За допомогою цього додатка здійснюється інтеграція з QtHelp",
         "Description[zh_CN]": "此插件提供了 QtHelp 整合",
         "Description[zh_TW]": "這個外掛程式提供 QtHelp 整合",
+        "EnabledByDefault": true,
         "Icon": "qtlogo",
         "License": "GPL",
         "Name": "Qt Documentation",

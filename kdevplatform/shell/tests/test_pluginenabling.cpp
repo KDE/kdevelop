@@ -121,9 +121,7 @@ void TestPluginEnabling::loadPluginNormalDefaults()
 
     // check plugin metadata
     const auto pluginInfo  = m_pluginCtrl->infoForPluginId(pluginId);
-    // logic in kdevelop different from  KPluginMetaData::isEnabledByDefault(), here defaults to true
-    const QJsonValue enabledByDefaultValue = pluginInfo.rawData()["KPlugin"].toObject()["EnabledByDefault"];
-    const bool enabledByDefault = (enabledByDefaultValue.isNull() || enabledByDefaultValue.toBool());
+    const bool enabledByDefault = pluginInfo.isEnabledByDefault();
     QCOMPARE(enabledByDefault, shouldBeEnabled);
 
     loadPlugin(pluginId, shouldBeEnabled);

@@ -74,6 +74,7 @@
         "Description[uk]": "Уможливлює перегляд і редагування необроблених даних у файлах (на основі Okteta)",
         "Description[zh_CN]": "允许查看和编辑文件的原始数据 (基于 Okteta)",
         "Description[zh_TW]": "提供檔案原始資料的檢視和編輯（基於 Okteta）",
+        "EnabledByDefault": true,
         "Icon": "okteta",
         "License": "GPL",
         "Name": "Hex Editor",

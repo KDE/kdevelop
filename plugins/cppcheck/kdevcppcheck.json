@@ -73,6 +73,7 @@
         "Description[uk]": "За допомогою цього додатка можна інтегрувати Cppcheck (засіб статичного аналізу) до KDevelop",
         "Description[zh_CN]": "此插件集成了 Cppcheck (静态分析工具) 到 KDevelop",
         "Description[zh_TW]": "此外掛程式將 Cppcheck（靜態分析工具）整合進 KDevelop 內",
+        "EnabledByDefault": true,
         "Icon": "cppcheck",
         "License": "GPL",
         "Name": "Cppcheck Support",

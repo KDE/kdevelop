@@ -34,6 +34,7 @@
         "Description[uk]": "Збирач Ninja для KDevelop",
         "Description[zh_CN]": "KDevelop Ninja 构建器",
         "Description[zh_TW]": "KDevelop Ninja 編譯工具",
+        "EnabledByDefault": true,
         "Icon": "kdevelop",
         "Name": "Ninja Project Builder",
         "Name[ar]": "بانٍ مشاريع Ninja",

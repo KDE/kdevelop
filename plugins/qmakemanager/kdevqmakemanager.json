@@ -34,6 +34,7 @@
         "Description[uk]": "Імпортує і дає змогу редагувати проєкти QMake",
         "Description[zh_CN]": "导入并编辑 QMake 工程",
         "Description[zh_TW]": "匯入並編輯 QMake 專案",
+        "EnabledByDefault": true,
         "Icon": "qtlogo",
         "Name": "QMake Project Manager",
         "Name[ar]": "مدير مشاريع QMake",

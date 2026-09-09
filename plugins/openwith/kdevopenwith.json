@@ -72,6 +72,7 @@
         "Description[uk]": "За допомогою цього додатка ви зможете відкривати файли у пов’язаній з ними зовнішній програмі.",
         "Description[zh_CN]": "此插件允许使用关联的外部应用程序打开文件。",
         "Description[zh_TW]": "此外掛程式讓您可以使用外部應用程式開啟檔案。",
+        "EnabledByDefault": true,
         "Icon": "document-open",
         "License": "GPL",
         "Name": "Open With",
