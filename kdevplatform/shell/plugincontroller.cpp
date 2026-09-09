@@ -257,10 +257,12 @@ public:
     enum EnableState {
         DisabledByEnv,
         DisabledBySetting,
+        DisabledByDefault,
         DisabledByUnknown,
 
         FirstEnabledState,
         EnabledBySetting = FirstEnabledState,
+        EnabledByDefault,
         AlwaysEnabled
     };
 
@@ -282,6 +284,11 @@ public:
         const KConfigGroup grp = Core::self()->activeSession()->config()->group( KEY_Plugins() );
         if (grp.hasKey(KEY_PluginEnabled(info))) {
             return grp.readEntry(KEY_PluginEnabled(info), true) ? EnabledBySetting : DisabledBySetting;
+        } else if (const auto &defaults = ShellExtension::getInstance()->defaultPlugins(); !defaults.isEmpty()){
+            return defaults.contains(info.pluginId()) ? EnabledBySetting : DisabledBySetting;
+        }
+        else {
+            return info.isEnabledByDefault() ? EnabledByDefault : DisabledByDefault;
         }
 
         // should not happen
@@ -570,13 +577,16 @@ IPlugin* PluginController::loadPluginInternal(const KPluginMetaData& info)
     const auto enabledState = d->enabledState(info);
     if (enabledState < PluginControllerPrivate::FirstEnabledState) {
         // Do not load disabled plugins
-        qCDebug(SHELL) << "Not loading plugin named" << pluginId << (
-            (enabledState == PluginControllerPrivate::DisabledByEnv) ?
-                "because disabled by KDEV_DISABLE_PLUGINS." :
-            (enabledState == PluginControllerPrivate::DisabledBySetting) ?
-                "because disabled by setting." :
-            /* else, should not happen */
-                "because disabled for unknown reason.");
+        qCDebug(SHELL) << "Not loading plugin named" << pluginId
+                       << ((enabledState == PluginControllerPrivate::DisabledByEnv)
+                               ? "because disabled by KDEV_DISABLE_PLUGINS."
+                               : (enabledState == PluginControllerPrivate::DisabledBySetting)
+                               ? "because disabled by setting."
+                               : (enabledState == PluginControllerPrivate::DisabledByDefault)
+                               ? "because disabled by default."
+                               :
+                               /* else, should not happen */
+                               "because disabled for unknown reason.");
         return nullptr;
     }
 
@@ -851,9 +861,12 @@ void PluginController::updateLoadedPlugins()
     for (const KPluginMetaData& info : std::as_const(d->plugins)) {
         if( isGlobalPlugin( info ) )
         {
-            bool enabled = grp.readEntry(KEY_PluginEnabled(info),
-                                         (defaultPlugins.isEmpty() || defaultPlugins.contains(info.pluginId())))
-                || !isUserSelectable(info);
+            bool enabled =
+                info.isEnabledByDefault() || (defaultPlugins.isEmpty() || defaultPlugins.contains(info.pluginId()));
+            if (grp.hasKey(KEY_PluginEnabled(info))) {
+                enabled = grp.readEntry(KEY_PluginEnabled(info), true);
+            }
+            enabled = enabled && isUserSelectable(info);
             bool loaded = d->loadedPlugins.contains( info );
             if( loaded && !enabled )
             {
