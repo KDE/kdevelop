@@ -607,21 +607,16 @@ IPlugin* PluginController::loadPluginInternal(const KPluginMetaData& info)
         }
     }
 
-    KConfigGroup group = Core::self()->activeSession()->config()->group(KEY_Plugins());
     // runtime errors such as missing executables on the system or such get checked now
     if (plugin->hasError()) {
-        qCWarning(SHELL) << "Could not load plugin" << pluginId << ", it reported the error:" << plugin->errorDescription()
-                    << "Disabling the plugin now.";
-        group.writeEntry(KEY_PluginEnabled(info), false); // do the same as KPluginInfo did
-        group.sync();
+        qCWarning(SHELL) << "Could not load plugin" << pluginId
+                         << ", it reported the error:" << plugin->errorDescription() << "Disabling the plugin now.";
         unloadPlugin(pluginId);
         return nullptr;
     }
 
     // yay, it all worked - the plugin is loaded
     d->loadedPlugins.insert(info, plugin);
-    group.writeEntry(KEY_PluginEnabled(info), true); // do the same as KPluginInfo did
-    group.sync();
     qCDebug(SHELL) << "Successfully loaded plugin" << pluginId << "from" << info.fileName()
                    << "- took:" << timer.elapsed() << "ms";
     emit pluginLoaded( plugin );
