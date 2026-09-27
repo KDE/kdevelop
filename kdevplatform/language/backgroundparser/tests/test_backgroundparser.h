@@ -97,6 +97,8 @@ private Q_SLOTS:
     void testNoDeadlockInJobCreation();
     void testSuspendResume();
 
+    void testChangePriority();
+
     void benchmark();
 
     void benchmarkDocumentChanges();

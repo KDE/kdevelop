@@ -428,4 +428,28 @@ void TestBackgroundparser::testSuspendResume()
     RETURN_IF_TEST_FAILED();
 }
 
+void TestBackgroundparser::testChangePriority()
+{
+    auto parser = ICore::self()->languageController()->backgroundParser();
+
+    parser->suspend();
+    const auto runUrl = QUrl::fromLocalFile(QStringLiteral("/file.txt"));
+    const IndexedString url(runUrl);
+    parser->addDocument(url, TopDUContext::AllDeclarationsContextsAndUses | TopDUContext::ForceUpdate, 1000, nullptr);
+    QCOMPARE(parser->priorityForDocument(url), 1000);
+    parser->addDocument(IndexedString(runUrl), TopDUContext::AllDeclarationsContextsAndUses | TopDUContext::ForceUpdate,
+                        600, nullptr);
+    QCOMPARE(parser->priorityForDocument(url), 600);
+
+    const auto runUrl2 = QUrl::fromLocalFile(QStringLiteral("/file2.txt"));
+    const IndexedString url2(runUrl2);
+    QObject* dummy = new QObject();
+    parser->addDocument(url2, TopDUContext::AllDeclarationsContextsAndUses | TopDUContext::ForceUpdate, 1000, dummy);
+    delete dummy;
+    QCOMPARE(parser->priorityForDocument(url2), 1000);
+    parser->addDocument(url2, TopDUContext::AllDeclarationsContextsAndUses | TopDUContext::ForceUpdate, 500, nullptr);
+    QCOMPARE(parser->priorityForDocument(url2), 500);
+    parser->resume();
+}
+
 #include "moc_test_backgroundparser.cpp"
