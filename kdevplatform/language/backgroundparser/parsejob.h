@@ -233,6 +233,17 @@ private:
 };
 
 Q_DECLARE_OPERATORS_FOR_FLAGS(ParseJob::SequentialProcessingFlags)
+
+/**
+ * Implementation detail, do not use.
+ */
+class NullNotifier : public QObject
+{
+    Q_OBJECT
+private Q_SLOTS:
+    void updateReady(KDevelop::IndexedString, KDevelop::ReferencedTopDUContext) {}
+};
+
 }
 
 #endif

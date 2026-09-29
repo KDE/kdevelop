@@ -114,7 +114,9 @@ public:
         //Pick the strictest possible flags
         ParseJob::SequentialProcessingFlags ret = ParseJob::IgnoresSequentialProcessing;
         for (const DocumentParseTarget& target : m_targets) {
-            ret |= target.sequentialProcessingFlags;
+            if (target.notifyWhenReady) {
+                ret |= target.sequentialProcessingFlags;
+            }
         }
 
         return ret;
@@ -127,7 +129,9 @@ public:
         //Pick the best features
         TopDUContext::Features ret{};
         for (const DocumentParseTarget& target : m_targets) {
-            ret |= target.features;
+            if (target.notifyWhenReady) {
+                ret |= target.features;
+            }
         }
 
         return ret;
@@ -211,6 +215,7 @@ public:
     BackgroundParserPrivate(BackgroundParser* parser, ILanguageController* languageController)
         : m_parser(parser)
         , m_languageController(languageController)
+        , m_nullNotifier(new NullNotifier())
         , m_shuttingDown(false)
     {
         parser->d_ptr = this; //Set this so we can safely call back BackgroundParser from within loadSettings()
@@ -507,7 +512,7 @@ public:
         target.priority = priority;
         target.features = features;
         target.sequentialProcessingFlags = flags;
-        target.notifyWhenReady = QPointer<QObject>(notifyWhenReady);
+        target.notifyWhenReady = QPointer<QObject>(notifyWhenReady ? notifyWhenReady : m_nullNotifier.data());
 
         {
             QMutexLocker lock(&m_mutex);
@@ -545,6 +550,8 @@ public:
 
     //Current parse-job that is executed in the additional thread
     QPointer<QObject> specialParseJob;
+
+    QScopedPointer<QObject> m_nullNotifier;
 
     QTimer m_timer;
     int m_delay = 500;
@@ -691,6 +698,10 @@ void BackgroundParser::removeDocument(const IndexedString& url, QObject* notifyW
     Q_ASSERT(isValidURL(url));
 
     QMutexLocker lock(&d->m_mutex);
+
+    if (!notifyWhenReady) {
+        notifyWhenReady = d->m_nullNotifier.data();
+    }
 
     auto documentParsePlanIt = d->m_documents.find(url);
     if (documentParsePlanIt != d->m_documents.end()) {
