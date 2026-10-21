@@ -101,4 +101,12 @@ int ILanguageSupport::suggestedReparseDelayForChange(KTextEditor::Document* doc,
     };
     return consistsOfWhitespace(doc->text(changedRange)) && !joinedWord() ? NoUpdateRequired : DefaultDelay;
 }
+
+void ILanguageSupport::joinParseJobs()
+{
+    Q_D(ILanguageSupport);
+    // By locking the parse-mutex, we make sure that parse jobs get a chance to finish in a good state.
+    d->lock.lockForWrite();
+    d->lock.unlock();
+}
 }

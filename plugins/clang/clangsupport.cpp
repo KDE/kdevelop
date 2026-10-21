@@ -206,9 +206,7 @@ ClangSupport::ClangSupport(QObject* parent, const KPluginMetaData& metaData, con
 
 ClangSupport::~ClangSupport()
 {
-    parseLock()->lockForWrite();
-    // By locking the parse-mutexes, we make sure that parse jobs get a chance to finish in a good state
-    parseLock()->unlock();
+    joinParseJobs();
 
     const auto& mimeTypes = DocumentFinderHelpers::mimeTypesList();
     for (const auto& type : mimeTypes) {

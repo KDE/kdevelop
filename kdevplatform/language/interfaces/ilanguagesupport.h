@@ -150,6 +150,13 @@ public:
     virtual int suggestedReparseDelayForChange(KTextEditor::Document* doc, const KTextEditor::Range& changedRange,
                                                const QString& changedText, bool removal) const;
 
+protected:
+    /**
+     * The derived class destructor must call joinParseJobs() to ensure Parsejobs are done,
+     * unless the createParseJob() always returns a nullptr.
+     */
+    void joinParseJobs();
+
 private:
     const QScopedPointer<class ILanguageSupportPrivate> d_ptr;
     Q_DECLARE_PRIVATE(ILanguageSupport)

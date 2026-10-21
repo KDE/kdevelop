@@ -96,9 +96,7 @@ CMakeManager::CMakeManager(QObject* parent, const KPluginMetaData& metaData, con
 
 CMakeManager::~CMakeManager()
 {
-    parseLock()->lockForWrite();
-    // By locking the parse-mutexes, we make sure that parse jobs get a chance to finish in a good state
-    parseLock()->unlock();
+    joinParseJobs();
 }
 
 bool CMakeManager::hasBuildInfo(ProjectBaseItem* item) const
