@@ -218,10 +218,8 @@ ClangSupport* ClangParseJob::clang() const
     return static_cast<ClangSupport*>(languageSupport());
 }
 
-void ClangParseJob::run(ThreadWeaver::JobPointer /*self*/, ThreadWeaver::Thread* /*thread*/)
+void ClangParseJob::runJob(ThreadWeaver::JobPointer /*self*/, ThreadWeaver::Thread* /*thread*/)
 {
-    QReadLocker parseLock(languageSupport()->parseLock());
-
     if (abortRequested()) {
         return;
     }

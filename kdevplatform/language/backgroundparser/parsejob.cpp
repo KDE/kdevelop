@@ -10,6 +10,7 @@
 #include <QFile>
 #include <QMutex>
 #include <QMutexLocker>
+#include <QReadWriteLock>
 #include <QStandardPaths>
 
 #include <KLocalizedString>
@@ -92,7 +93,24 @@ ParseJob::ParseJob(const IndexedString& url, KDevelop::ILanguageSupport* languag
 
 ParseJob::~ParseJob()
 {
+}
+
+ILanguageSupport* ParseJob::languageSupport() const
+{
+    Q_D(const ParseJob);
+
+    return d->languageSupport;
+}
+
+void ParseJob::run(ThreadWeaver::JobPointer self, ThreadWeaver::Thread* thread)
+{
     Q_D(ParseJob);
+
+    QReadLocker lock(d->languageSupport->parseLock());
+
+    runJob(self, thread);
+
+    lock.unlock();
 
     for (auto& p : std::as_const(d->notify)) {
         if (p) {
@@ -101,13 +119,6 @@ ParseJob::~ParseJob()
                                       Q_ARG(KDevelop::ReferencedTopDUContext, d->duContext));
         }
     }
-}
-
-ILanguageSupport* ParseJob::languageSupport() const
-{
-    Q_D(const ParseJob);
-
-    return d->languageSupport;
 }
 
 void ParseJob::setParsePriority(int priority)

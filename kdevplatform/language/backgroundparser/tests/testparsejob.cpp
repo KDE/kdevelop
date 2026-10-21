@@ -14,7 +14,7 @@ TestParseJob::TestParseJob(const IndexedString& url, ILanguageSupport* languageS
 {
 }
 
-void TestParseJob::run(ThreadWeaver::JobPointer, ThreadWeaver::Thread*)
+void TestParseJob::runJob(ThreadWeaver::JobPointer, ThreadWeaver::Thread*)
 {
     qDebug() << "Running parse job for" << document();
     if (run_callback) {

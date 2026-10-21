@@ -33,15 +33,13 @@ IndexedString parentCMakeFile(const IndexedString& doc)
     return IndexedString(QUrl(KIO::upUrl(doc.toUrl().adjusted(QUrl::RemoveFilename)).toString()+QLatin1String("CMakeLists.txt")));
 }
 
-void CMakeParseJob::run(ThreadWeaver::JobPointer /*self*/, ThreadWeaver::Thread* /*thread*/)
+void CMakeParseJob::runJob(ThreadWeaver::JobPointer /*self*/, ThreadWeaver::Thread* /*thread*/)
 {
     ProblemPointer p = readContents();
     if (p) {
         //TODO: associate problem with topducontext
         return;
     }
-
-    QReadLocker parseLock(languageSupport()->parseLock());
 
     const IndexedString languageName(CMakeManager::languageName());
 

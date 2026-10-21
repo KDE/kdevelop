@@ -20,7 +20,7 @@ class TestParseJob
 
 public:
     TestParseJob(const IndexedString& url, ILanguageSupport* languageSupport);
-    void run(ThreadWeaver::JobPointer self, ThreadWeaver::Thread* thread) override;
+    void runJob(ThreadWeaver::JobPointer self, ThreadWeaver::Thread* thread) override;
     ControlFlowGraph* controlFlowGraph() override;
     DataAccessRepository* dataAccessInformation() override;
 

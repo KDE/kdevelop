@@ -33,7 +33,7 @@ public:
     };
 
 protected:
-    void run(ThreadWeaver::JobPointer self, ThreadWeaver::Thread *thread) override;
+    void runJob(ThreadWeaver::JobPointer self, ThreadWeaver::Thread* thread) override;
 
     const KDevelop::ParsingEnvironment* environment() const override;
 

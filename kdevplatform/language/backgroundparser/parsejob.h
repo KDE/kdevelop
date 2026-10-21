@@ -49,6 +49,8 @@ public:
      */
     ILanguageSupport* languageSupport() const;
 
+    virtual void runJob(ThreadWeaver::JobPointer self, ThreadWeaver::Thread* thread) = 0;
+
     struct Contents
     {
         // Modification-time of the read content
@@ -224,6 +226,8 @@ protected:
     bool hasTracker() const;
 
 private:
+    void run(ThreadWeaver::JobPointer self, ThreadWeaver::Thread* thread) override final;
+
     const QScopedPointer<class ParseJobPrivate> d_ptr;
     Q_DECLARE_PRIVATE(ParseJob)
 };
