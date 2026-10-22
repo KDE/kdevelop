@@ -9,7 +9,7 @@
 #define KDEVPLATFORM_INDEXEDDUCONTEXT_H
 
 #include <language/languageexport.h>
-#include <language/util/kdevhash.h>
+#include <util/hash.h>
 
 #include <QPair>
 
@@ -41,7 +41,7 @@ public:
     }
     uint hash() const
     {
-        return KDevHash() << m_topContext << m_contextIndex;
+        return HashFromValues(m_topContext, m_contextIndex);
     }
 
     bool isValid() const

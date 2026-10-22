@@ -37,7 +37,7 @@ KDevelop::AbstractType* FunctionType::clone() const
 
 uint FunctionType::hash() const
 {
-    return KDevHash(KDevelop::FunctionType::hash()) << KDevelop::IdentifiedType::hash();
+    return HashFromValues(KDevelop::FunctionType::hash(), KDevelop::IdentifiedType::hash());
 }
 
 QString FunctionType::toString() const

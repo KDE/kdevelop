@@ -244,8 +244,6 @@ private:
 
 /**
  * Represents a qualified identifier
- *
- * QualifiedIdentifier has it's hash-values stored, so using the hash-values is very efficient.
  */
 class KDEVPLATFORMLANGUAGE_EXPORT QualifiedIdentifier
 {

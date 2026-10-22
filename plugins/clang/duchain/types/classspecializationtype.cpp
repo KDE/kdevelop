@@ -52,7 +52,7 @@ ClassSpecializationType::ClassSpecializationType()
 
 uint ClassSpecializationType::hash() const
 {
-    KDevHash kdevhash(StructureType::hash());
+    HashValue kdevhash(StructureType::hash());
 
     FOREACH_FUNCTION(const auto& param, d_func()->parameters) {
         kdevhash << param.hash();

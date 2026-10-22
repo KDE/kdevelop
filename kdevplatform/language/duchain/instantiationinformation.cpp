@@ -112,11 +112,11 @@ bool InstantiationInformation::operator==(const InstantiationInformation& rhs) c
 
 uint InstantiationInformation::hash() const
 {
-    KDevHash kdevhash;
+    HashValue kdevhash(previousInstantiationInformation.index());
     FOREACH_FUNCTION(const IndexedType &param, templateParameters) {
         kdevhash << param.hash();
     }
-    return kdevhash << previousInstantiationInformation.index();
+    return kdevhash;
 }
 
 using InstantiationInformationRepository

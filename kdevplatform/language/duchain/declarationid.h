@@ -7,10 +7,11 @@
 #ifndef KDEVPLATFORM_DECLARATION_ID_H
 #define KDEVPLATFORM_DECLARATION_ID_H
 
+#include <util/hash.h>
+
 #include "indexeddeclaration.h"
 #include "identifier.h"
 #include "instantiationinformation.h"
-#include <language/util/kdevhash.h>
 
 //krazy:excludeall=dpointer
 
@@ -114,10 +115,10 @@ public:
     uint hash() const
     {
         if (m_isDirect)
-            return KDevHash() << m_directData.hash() << m_specialization.index();
+            return HashFromValues(m_directData.hash(), m_specialization.index());
         else
-            return KDevHash() << m_indirectData.identifier.index() << m_indirectData.additionalIdentity <<
-                   m_specialization.index();
+            return HashFromValues(m_indirectData.identifier.index(), m_indirectData.additionalIdentity,
+                                  m_specialization.index());
     }
 
     /**

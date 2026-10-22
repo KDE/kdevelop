@@ -8,9 +8,9 @@
 #define KDEVPLATFORM_INDEXEDDECLARATION_H
 
 #include <language/languageexport.h>
+#include <util/hash.h>
 
 #include "indexedtopducontext.h"
-#include <language/util/kdevhash.h>
 
 namespace KDevelop {
 class Declaration;
@@ -48,7 +48,7 @@ public:
     {
         if (isDummy())
             return 0;
-        return KDevHash() << m_topContext << m_declarationIndex;
+        return HashFromValues(m_topContext, m_declarationIndex);
     }
 
     ///@warning The duchain needs to be locked when this is called
