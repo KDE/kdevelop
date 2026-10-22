@@ -40,7 +40,7 @@ public:
     KDevelop::AbstractType::Ptr type() const;
     void setType(const KDevelop::AbstractType::Ptr& type);
 
-    uint hash() const override;
+    HashValue hash() const override;
 
     QString toString() const override;
 

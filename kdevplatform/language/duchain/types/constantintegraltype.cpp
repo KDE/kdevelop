@@ -134,7 +134,7 @@ QString ConstantIntegralType::valueAsString() const
     }
 }
 
-uint ConstantIntegralType::hash() const
+HashValue ConstantIntegralType::hash() const
 {
     return HashFromValues(IntegralType::hash(), d_func()->m_value);
 }

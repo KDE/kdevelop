@@ -226,6 +226,7 @@ public:
         HashValue hash(static_cast<quint32>(m_explicitlyGlobal) | (m_isExpression << 1));
         hash << identifiersSize();
         FOREACH_FUNCTION_STATIC(const IndexedIdentifier &identifier, identifiers) {
+            // TODO: Would hashing Identifier::hash() be correct here?
             hash << identifier.index();
         }
 
@@ -248,7 +249,7 @@ struct QualifiedIdentifierItemRequest
     };
 
     //Should return the hash-value associated with this request(For example the hash of a string)
-    uint hash() const
+    HashValue hash() const
     {
         return m_identifier.hash();
     }
@@ -438,7 +439,7 @@ bool Identifier::nameEquals(const Identifier& rhs) const
     return identifier() == rhs.identifier();
 }
 
-uint Identifier::hash() const
+HashValue Identifier::hash() const
 {
     if (!m_index)
         return dd->hash();
@@ -914,7 +915,7 @@ bool QualifiedIdentifier::beginsWith(const QualifiedIdentifier& other) const
     return true;
 }
 
-uint QualifiedIdentifier::hash() const
+HashValue QualifiedIdentifier::hash() const
 {
     if (m_index)
         return cd->hash();
@@ -926,17 +927,17 @@ uint QualifiedIdentifier::hash() const
 
 size_t qHash(const IndexedTypeIdentifier& id)
 {
-    return id.hash();
+    return id.hash().toInt();
 }
 
 size_t qHash(const QualifiedIdentifier& id)
 {
-    return id.hash();
+    return id.hash().toInt();
 }
 
 size_t qHash(const Identifier& id)
 {
-    return id.hash();
+    return id.hash().toInt();
 }
 
 bool QualifiedIdentifier::isQualified() const
@@ -1104,7 +1105,7 @@ void QualifiedIdentifier::prepareWrite()
     }
 }
 
-uint IndexedTypeIdentifier::hash() const
+HashValue IndexedTypeIdentifier::hash() const
 {
     quint32 bitfields = static_cast<quint32>(m_isConstant)
                         | (m_isReference << 1)

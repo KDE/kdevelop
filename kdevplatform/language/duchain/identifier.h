@@ -15,6 +15,7 @@
 
 #include <language/languageexport.h>
 #include <serialization/referencecounting.h>
+#include <util/hash.h>
 
 //We use shared d-pointers, which is even better than a d-pointer, but krazy probably won't get it, so exclude the test.
 //krazy:excludeall=dpointer
@@ -193,7 +194,7 @@ public:
      */
     void setIdentifier(const IndexedString& identifier);
 
-    uint hash() const;
+    HashValue hash() const;
 
     /**
      * Comparison ignoring the template-identifiers
@@ -365,7 +366,7 @@ public:
     /**
      * The hash does not respect explicitlyGlobal, only the real scope.
      */
-    uint hash() const;
+    HashValue hash() const;
 
 protected:
     bool sameIdentifiers(const QualifiedIdentifier& rhs) const;
@@ -432,7 +433,7 @@ public:
 
     QString toString(IdentifierStringFormattingOptions options = NoOptions) const;
 
-    uint hash() const;
+    HashValue hash() const;
 
     /**
      * The comparison-operators do not respect explicitlyGlobal and isExpression, they only respect the real scope.

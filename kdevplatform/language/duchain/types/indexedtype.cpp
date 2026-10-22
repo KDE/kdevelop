@@ -55,7 +55,7 @@ AbstractType::Ptr IndexedType::abstractType() const
     return TypeRepository::typeForIndex(m_index);
 }
 
-uint IndexedType::hash() const
+HashValue IndexedType::hash() const
 {
     if (!m_index) {
         return HashFromValues{0};

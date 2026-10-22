@@ -59,7 +59,7 @@ QString EnumerationType::toString() const
     return qualifiedIdentifier().toString();
 }
 
-uint EnumerationType::hash() const
+HashValue EnumerationType::hash() const
 {
     return HashFromValues(IntegralType::hash(), IdentifiedType::hash());
 }

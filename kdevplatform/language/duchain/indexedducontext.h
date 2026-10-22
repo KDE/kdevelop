@@ -39,7 +39,7 @@ public:
     {
         return m_topContext == rhs.m_topContext && m_contextIndex == rhs.m_contextIndex;
     }
-    uint hash() const
+    HashValue hash() const
     {
         return HashFromValues(m_topContext, m_contextIndex);
     }
@@ -122,7 +122,7 @@ private:
 
 inline size_t qHash(const IndexedDUContext& ctx)
 {
-    return ctx.hash();
+    return ctx.hash().toInt();
 }
 }
 

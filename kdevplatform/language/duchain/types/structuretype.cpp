@@ -76,7 +76,7 @@ AbstractType::WhichType StructureType::whichType() const
     return TypeStructure;
 }
 
-uint StructureType::hash() const
+HashValue StructureType::hash() const
 {
     return HashFromValues(AbstractType::hash(), IdentifiedType::hash());
 }

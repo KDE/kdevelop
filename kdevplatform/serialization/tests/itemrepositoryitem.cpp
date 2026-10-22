@@ -1,14 +1,15 @@
 #include "itemrepositoryitem.h"
 
 TestItem::TestItem(uint hash, uint dataSize)
-    : m_hash(hash)
+    // Force a cast to HashValue, we need to test exact values.
+    : m_hash(*reinterpret_cast<KDevelop::HashValue*>(&hash))
     , m_dataSize(dataSize)
 {
 }
 
 //Every item has to implement this function, and return a valid hash.
 //Must be exactly the same hash value as ExampleItemRequest::hash() has returned while creating the item.
-unsigned int TestItem::hash() const
+KDevelop::HashValue TestItem::hash() const
 {
     return m_hash;
 }
@@ -45,7 +46,7 @@ TestItemRequest::TestItemRequest(TestItem& item, bool compareData)
     , m_compareData(compareData)
 {
 }
-uint TestItemRequest::hash() const
+KDevelop::HashValue TestItemRequest::hash() const
 {
     return m_item.hash();
 }

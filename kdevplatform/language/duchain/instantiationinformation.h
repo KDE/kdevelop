@@ -46,7 +46,7 @@ public:
      */
     QualifiedIdentifier applyToIdentifier(const QualifiedIdentifier& id) const;
 
-    uint hash() const;
+    HashValue hash() const;
 
     //Is always zero for the empty information
     uint index() const
@@ -80,7 +80,7 @@ public:
 
     bool operator==(const InstantiationInformation& rhs) const;
 
-    uint hash() const;
+    HashValue hash() const;
 
     bool isValid() const
     {
@@ -151,11 +151,11 @@ private:
 
 inline size_t qHash(const IndexedInstantiationInformation& info)
 {
-    return info.hash();
+    return info.hash().toInt();
 }
 inline size_t qHash(const InstantiationInformation& info)
 {
-    return info.hash();
+    return info.hash().toInt();
 }
 }
 

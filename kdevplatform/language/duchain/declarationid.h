@@ -112,7 +112,7 @@ public:
      *          depending on whether the id is direct or indirect,
      *          and thus you cannot compare hashes for declaration equality (use operator==() instead)
      */
-    uint hash() const
+    HashValue hash() const
     {
         if (m_isDirect)
             return HashFromValues(m_directData.hash(), m_specialization.index());
@@ -193,7 +193,7 @@ private:
 
 inline size_t qHash(const KDevelop::DeclarationId& id)
 {
-    return id.hash();
+    return id.hash().toInt();
 }
 }
 

@@ -167,9 +167,9 @@ AbstractType::WhichType FunctionType::whichType() const
     return TypeFunction;
 }
 
-uint FunctionType::hash() const
+HashValue FunctionType::hash() const
 {
-    HashValue kdevhash(AbstractType::hash());
+    auto kdevhash = AbstractType::hash();
     kdevhash << d_func()->m_returnType.hash();
 
     FOREACH_FUNCTION(const IndexedType &t, d_func()->m_arguments) {

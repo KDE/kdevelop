@@ -32,7 +32,7 @@ public:
 
     ClangParsingEnvironment::Quality environmentQuality() const;
 
-    uint environmentHash() const;
+    KDevelop::HashValue environmentHash() const;
 
     enum {
         Identity = 142

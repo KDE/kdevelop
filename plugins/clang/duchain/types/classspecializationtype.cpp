@@ -50,9 +50,9 @@ ClassSpecializationType::ClassSpecializationType()
     : KDevelop::StructureType(createData<ClassSpecializationType>())
 {}
 
-uint ClassSpecializationType::hash() const
+HashValue ClassSpecializationType::hash() const
 {
-    HashValue kdevhash(StructureType::hash());
+    auto kdevhash = StructureType::hash();
 
     FOREACH_FUNCTION(const auto& param, d_func()->parameters) {
         kdevhash << param.hash();

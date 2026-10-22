@@ -103,7 +103,7 @@ AbstractType::WhichType ReferenceType::whichType() const
     return TypeReference;
 }
 
-uint ReferenceType::hash() const
+HashValue ReferenceType::hash() const
 {
     return HashFromValues(AbstractType::hash(), d_func()->m_baseType.hash(), d_func()->m_isRValue);
 }

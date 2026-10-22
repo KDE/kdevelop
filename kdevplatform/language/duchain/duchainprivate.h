@@ -86,9 +86,9 @@ public:
 
     Q_DISABLE_COPY_MOVE(EnvironmentInformationItem)
 
-    unsigned int hash() const
+    HashValue hash() const
     {
-        return m_topContext;
+        return HashFromValues{m_topContext};
     }
 
     unsigned int itemSize() const
@@ -98,13 +98,6 @@ public:
 
     uint m_topContext;
     uint m_size;//Size of the data behind, that holds the actual item
-};
-
-struct ItemRepositoryIndexHash
-{
-    uint
-    operator()(unsigned int __x) const
-    { return 173 * (__x >> 2) + 11 * (__x >> 16); }
 };
 
 class EnvironmentInformationRequest
@@ -126,9 +119,9 @@ public:
         AverageSize = 32 //This should be the approximate average size of an Item
     };
 
-    unsigned int hash() const
+    HashValue hash() const
     {
-        return m_index;
+        return HashFromValues{m_index};
     }
 
     uint itemSize() const
@@ -198,12 +191,11 @@ public:
 
     Q_DISABLE_COPY_MOVE(EnvironmentInformationListItem)
 
-    unsigned int hash() const
+    HashValue hash() const
     {
         //We only compare the declaration. This allows us implementing a map, although the item-repository
         //originally represents a set.
-        // FIXME: This should return a hash value.
-        return m_file.index();
+        return m_file.hash();
     }
 
     unsigned short int itemSize() const
@@ -245,10 +237,9 @@ public:
         AverageSize = 160 //This should be the approximate average size of an Item
     };
 
-    unsigned int hash() const
+    HashValue hash() const
     {
-        // FIXME: This should return a hash value.
-        return m_item ? m_item->hash() : m_file.index();
+        return m_item ? m_item->hash() : m_file.hash();
     }
 
     uint itemSize() const

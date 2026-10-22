@@ -113,11 +113,11 @@ public:
 
     PersistentSymbolTableItem& operator=(const PersistentSymbolTableItem& rhs) = delete;
 
-    inline unsigned int hash() const
+    inline HashValue hash() const
     {
         //We only compare the declaration. This allows us implementing a map, although the item-repository
         //originally represents a set.
-        return id.index();
+        return HashFromValues{id.index()};
     }
 
     unsigned int itemSize() const
@@ -149,7 +149,7 @@ public:
         AverageSize = 30 //This should be the approximate average size of an Item
     };
 
-    unsigned int hash() const
+    HashValue hash() const
     {
         return m_item.hash();
     }

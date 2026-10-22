@@ -67,7 +67,7 @@ public:
 
     QString toString() const override;
 
-    uint hash() const override;
+    HashValue hash() const override;
 
     WhichType whichType() const override;
 

@@ -82,9 +82,9 @@ bool UnsureType::contains(const KDevelop::AbstractType* type) const
     return false;
 }
 
-uint UnsureType::hash() const
+HashValue UnsureType::hash() const
 {
-    HashValue kdevhash(AbstractType::hash());
+    auto kdevhash = AbstractType::hash();
     FOREACH_FUNCTION(const IndexedType &type, d_func()->m_types)
     kdevhash << type.hash();
     return kdevhash << d_func()->m_typesSize();

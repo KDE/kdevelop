@@ -71,7 +71,7 @@ public:
     {
     }
 
-    uint hash() const
+    inline KDevelop::HashValue hash() const
     {
         return KDevelop::HashValue(m);
     }
@@ -129,7 +129,7 @@ public:
 
     ~SetNodeDataRequest();
 
-    using HashType = unsigned int;
+    using HashType = KDevelop::HashValue;
 
     //Should return the m_hash-value associated with this request(For example the m_hash of a string)
     inline HashType hash() const

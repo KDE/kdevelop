@@ -94,7 +94,7 @@ private Q_SLOTS:
                     itemSize = sizedist(rngsource);
                 }
                 TestItem* item = createItem(++itemId, itemSize);
-                Q_ASSERT(item->hash() == itemId);
+                Q_ASSERT(item->hash().toInt() == itemId);
                 QVERIFY(item->equals(item));
                 uint index = repository.index(TestItemRequest(*item));
                 if (index > highestSeenIndex)

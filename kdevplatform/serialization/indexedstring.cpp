@@ -63,7 +63,7 @@ struct IndexedStringRepositoryItemRequest
         AverageSize = 10 //This should be the approximate average size of an Item
     };
 
-    using HashType = uint;
+    using HashType = HashValue;
 
     //Should return the hash-value associated with this request(For example the hash of a string)
     HashType hash() const

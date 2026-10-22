@@ -13,6 +13,7 @@
 
 #include <util/kdevvarlengtharray.h>
 #include <util/stack.h>
+#include <util/hash.h>
 
 #include <ctime>
 #include <iostream>
@@ -391,7 +392,7 @@ public:
         AverageSize = sizeof(Type) + averageAppendedBytes
     };
 
-    unsigned int hash() const
+    HashValue hash() const
     {
         return m_item.hash();
     }

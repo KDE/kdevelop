@@ -118,7 +118,7 @@ ClangParsingEnvironment::Quality ClangParsingEnvironment::quality() const
     return m_quality;
 }
 
-uint ClangParsingEnvironment::hash() const
+KDevelop::HashValue ClangParsingEnvironment::hash() const
 {
     HashValue hash(m_defines.size());
 

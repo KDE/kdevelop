@@ -85,7 +85,7 @@ public:
 
     KDevelop::AbstractType* clone() const override;
 
-    uint hash() const override;
+    HashValue hash() const override;
 
     enum {
         Identity = 14

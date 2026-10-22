@@ -65,7 +65,7 @@ public:
 
     bool isFunctionDeclaration() const override;
 
-    uint additionalIdentity() const override;
+    HashValue additionalIdentity() const override;
 
     const IndexedString* defaultParameters() const override;
     unsigned int defaultParametersSize() const override;

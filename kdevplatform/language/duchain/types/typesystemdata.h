@@ -92,7 +92,7 @@ public:
     unsigned int itemSize() const;
 
     /// Expensive
-    unsigned int hash() const;
+    HashValue hash() const;
 
     void freeDynamicData()
     {

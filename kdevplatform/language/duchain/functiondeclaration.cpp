@@ -78,12 +78,12 @@ QString FunctionDeclaration::toString() const
     }
 }
 
-uint FunctionDeclaration::additionalIdentity() const
+HashValue FunctionDeclaration::additionalIdentity() const
 {
     if (abstractType())
         return abstractType()->hash();
     else
-        return 0;
+        return HashFromValues{0};
 }
 
 const IndexedString* FunctionDeclaration::defaultParameters() const

@@ -8,6 +8,7 @@
 #define ITEMREPOSITORYEXAMPLEITEM_H
 
 #include "itemrepository.h"
+#include <util/hash.h>
 
 namespace KDevelop {
 /**
@@ -20,9 +21,9 @@ class ExampleItem
     /// @returns The item's hash.
     /// @warning The hash returned shall be exactly same as the return value of @ref ExampleItemRequest::hash()
     ///          of the item request used to create this item.
-    unsigned int hash() const
+    HashValue hash() const
     {
-        return 0;
+        return HashFromValues{0};
     }
 
     //Every item has to implement this function, and return the complete size this item takes in memory.
@@ -49,12 +50,12 @@ class ExampleItemRequest
         AverageSize = 10 //! This should be the approximate average size of an Item requested.
     };
 
-    using HashType = unsigned int;
+    using HashType = HashValue;
 
     /// @returns The hash associated with this request (e. g. the hash of a string).
     HashType hash() const
     {
-        return 0;
+        return HashFromValues{0};
     }
 
     /// @returns The size of an item created with @ref createItem().

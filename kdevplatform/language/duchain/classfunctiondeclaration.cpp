@@ -201,12 +201,12 @@ bool ClassFunctionDeclaration::isDestructor() const
            QStringView{id}.sliced(1) == ctx->localScopeIdentifier().top().toString();
 }
 
-uint ClassFunctionDeclaration::additionalIdentity() const
+HashValue ClassFunctionDeclaration::additionalIdentity() const
 {
     if (abstractType())
         return abstractType()->hash();
     else
-        return 0;
+        return HashFromValues{0};
 }
 
 const IndexedString* ClassFunctionDeclaration::defaultParameters() const

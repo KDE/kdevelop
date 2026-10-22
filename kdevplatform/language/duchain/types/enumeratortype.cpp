@@ -53,7 +53,7 @@ bool EnumeratorType::equals(const AbstractType* _rhs) const
     return true;
 }
 
-uint EnumeratorType::hash() const
+HashValue EnumeratorType::hash() const
 {
     return HashFromValues(ConstantIntegralType::hash(), IdentifiedType::hash());
 }

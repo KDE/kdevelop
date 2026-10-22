@@ -241,7 +241,7 @@ void CodeHighlightingInstance::highlightDUChain(DUContext* context, QHash<Declar
             continue;
         }
         //Initially pick a color using the hash, so the chances are good that the same identifier gets the same color always.
-        uint colorNum = dec->identifier().hash() % ColorCache::self()->primaryColorCount();
+        uint colorNum = dec->identifier().hash().toInt() % ColorCache::self()->primaryColorCount();
 
         if (declarationsForColors[colorNum]) {
             takeFreeColors << dec; //Use one of the colors that stays free
@@ -255,7 +255,7 @@ void CodeHighlightingInstance::highlightDUChain(DUContext* context, QHash<Declar
     }
 
     for (Declaration* dec : std::as_const(takeFreeColors)) {
-        uint colorNum = dec->identifier().hash() % ColorCache::self()->primaryColorCount();
+        uint colorNum = dec->identifier().hash().toInt() % ColorCache::self()->primaryColorCount();
         uint oldColorNum = colorNum;
         while (declarationsForColors[colorNum]) {
             colorNum = (colorNum + 1) % ColorCache::self()->primaryColorCount();

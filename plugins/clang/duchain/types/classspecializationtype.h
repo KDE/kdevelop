@@ -52,7 +52,7 @@ public:
 
     KDevelop::AbstractType* clone() const override;
 
-    uint hash() const override;
+    KDevelop::HashValue hash() const override;
 
     enum {
         Identity = 18

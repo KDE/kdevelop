@@ -30,7 +30,7 @@ struct TestData
     {
         return sizeof(TestData) + length;
     }
-    uint hash() const
+    HashValue hash() const
     {
         const char* str = reinterpret_cast<const char*>(this) + sizeof(TestData);
         return HashValue(str, length);
@@ -43,7 +43,7 @@ struct TestDataRepositoryItemRequest
     TestDataRepositoryItemRequest(const char* text, uint length)
         : m_length(length)
         , m_text(text)
-        , m_hash(HashValue(text, length))
+        , m_hash(text, length)
     {
     }
 
@@ -51,7 +51,7 @@ struct TestDataRepositoryItemRequest
         AverageSize = 10 //This should be the approximate average size of an Item
     };
 
-    using HashType = uint;
+    using HashType = HashValue;
 
     //Should return the hash-value associated with this request(For example the hash of a string)
     HashType hash() const
@@ -92,7 +92,7 @@ struct TestDataRepositoryItemRequest
     }
     unsigned short m_length;
     const char* m_text;
-    unsigned int m_hash;
+    HashValue m_hash;
 };
 
 using TestDataRepository = ItemRepository<TestData, TestDataRepositoryItemRequest, false>;

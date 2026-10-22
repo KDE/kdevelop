@@ -186,6 +186,7 @@ const constexpr auto ItemRepositoryMaxBucketIndex =
 const constexpr auto ItemRepositoryBucketLinearGrowthFactor = 10;
 
 using BucketId = std::uint16_t;
+class HashValue;
 
 /**
  * Buckets are the memory-units that are used to store the data in an ItemRepository.
@@ -397,7 +398,7 @@ public:
     {
         m_lastUsed = 0;
 
-        auto index = m_objectMap[modulo(request.hash())];
+        auto index = m_objectMap[modulo(request.hash().toInt())];
 
         auto follower = ItemId{0};
         //Walk the chain of items with the same local hash
@@ -417,7 +418,7 @@ public:
     {
         m_lastUsed = 0;
 
-        const auto objectIndex = modulo(request.hash());
+        const auto objectIndex = modulo(request.hash().toInt());
         auto index = m_objectMap[objectIndex];
         auto insertedAt = ItemId{0};
         auto follower = ItemId{0};
@@ -597,7 +598,7 @@ public:
             return false;
 
         while (currentIndex) {
-            uint currentHash = itemFromIndex(currentIndex)->hash();
+            uint currentHash = itemFromIndex(currentIndex)->hash().toInt();
 
             Q_ASSERT(modulo(currentHash) == objectIndex);
 
@@ -825,7 +826,7 @@ public:
 
                     if (!ItemRequest::persistent(item)) {
                         changed += item->itemSize();
-                        deleteItem(currentIndex, item->hash(), repository);
+                        deleteItem(currentIndex, item->hash().toInt(), repository);
                         m_dirty = true; //Set to dirty so we re-iterate
                         break;
                     }
@@ -1248,6 +1249,9 @@ template <class Item, class ItemRequest, bool markForReferenceCounting = true, t
           uint fixedItemSize = 0, unsigned int targetBucketHashSize = 524288 * 2>
 class ItemRepository : public AbstractItemRepository
 {
+    static_assert(std::same_as<decltype(std::declval<Item>().hash()), HashValue>);
+    static_assert(std::same_as<decltype(std::declval<ItemRequest>().hash()), HashValue>);
+
     using MyBucket = Bucket<Item, ItemRequest, markForReferenceCounting, fixedItemSize>;
 
     //Must be a multiple of Bucket::ObjectMapSize, so Bucket::hasClashingItem can be computed
@@ -1298,7 +1302,7 @@ public:
     ///@param request Item to retrieve the index from
     unsigned int index(const ItemRequest& request)
     {
-        const uint hash = request.hash();
+        const uint hash = request.hash().toInt();
         const uint size = request.itemSize();
 
         // Bucket indexes tracked while walking the bucket chain for this request hash
@@ -1506,7 +1510,7 @@ public:
     ///Returns zero if the item is not in the repository yet
     unsigned int findIndex(const ItemRequest& request) const
     {
-        return walkBucketChain(request.hash(), [this, &request](BucketId bucketIdx, const MyBucket* bucketPtr) {
+        return walkBucketChain(request.hash().toInt(), [this, &request](BucketId bucketIdx, const MyBucket* bucketPtr) {
             const ushort indexInBucket = bucketPtr->findIndex(request);
             return indexInBucket ? createIndex(bucketIdx, indexInBucket) : createIndex();
         });
@@ -1529,7 +1533,7 @@ public:
         std::tie(bucket, indexInBucket) = parseIndex(index);
         m_metaDataChanged = true;
 
-        const uint hash = itemFromIndex(index)->hash();
+        const uint hash = itemFromIndex(index)->hash().toInt();
 
         //Apart from removing the item itself, we may have to recreate the nextBucketForHash link, so we need the previous bucket
         MyBucket* previousBucketPtr = nullptr;
@@ -2348,7 +2352,7 @@ private:
     // Returns whether the given item is reachable through its hash
     bool itemReachable(const Item* item) const
     {
-        const uint hash = item->hash();
+        const uint hash = item->hash().toInt();
 
         return walkBucketChain(hash, [=](BucketId, const MyBucket* bucketPtr) {
             return bucketPtr->itemReachable(item, hash);

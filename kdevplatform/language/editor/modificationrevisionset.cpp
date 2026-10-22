@@ -66,7 +66,7 @@ struct FileModificationPairRequest
         AverageSize = sizeof(FileModificationPair)
     };
 
-    unsigned int hash() const
+    HashValue hash() const
     {
         return m_hash;
     }

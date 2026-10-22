@@ -141,7 +141,7 @@ AbstractType::WhichType IntegralType::whichType() const
     return TypeIntegral;
 }
 
-uint IntegralType::hash() const
+HashValue IntegralType::hash() const
 {
     return HashFromValues(AbstractType::hash(), d_func()->m_dataType);
 }

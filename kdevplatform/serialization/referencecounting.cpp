@@ -100,7 +100,7 @@ struct ReferenceCountItem
 
     //Every item has to implement this function, and return a valid hash.
     //Must be exactly the same hash value as ReferenceCountItemRequest::hash() has returned while creating the item.
-    unsigned int hash() const
+    HashValue hash() const
     {
         return HashFromValues(m_id, m_targetId);
     }

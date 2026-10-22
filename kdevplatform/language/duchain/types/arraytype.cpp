@@ -102,9 +102,9 @@ AbstractType::WhichType ArrayType::whichType() const
     return TypeArray;
 }
 
-uint ArrayType::hash() const
+HashValue ArrayType::hash() const
 {
-    HashValue hash(AbstractType::hash());
+    auto hash = AbstractType::hash();
     if (elementType()) {
         hash << elementType()->hash();
     }

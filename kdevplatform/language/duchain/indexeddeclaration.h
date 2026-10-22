@@ -44,10 +44,10 @@ public:
 
     inline bool operator!=(const IndexedDeclaration& rhs) const { return !operator==(rhs); }
 
-    inline uint hash() const
+    inline HashValue hash() const
     {
         if (isDummy())
-            return 0;
+            return HashFromValues{0};
         return HashFromValues(m_topContext, m_declarationIndex);
     }
 
@@ -146,7 +146,7 @@ private:
 
 inline size_t qHash(const IndexedDeclaration& decl)
 {
-    return decl.hash();
+    return decl.hash().toInt();
 }
 }
 

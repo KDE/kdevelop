@@ -92,7 +92,7 @@ KDevVarLengthArray<Declaration*> DeclarationId::declarations(const TopDUContext*
 
         auto visitDeclaration = [&](const IndexedDeclaration& indexedDecl) {
             auto decl = indexedDecl.data();
-            if (decl && m_indirectData.additionalIdentity == decl->additionalIdentity()) {
+            if (decl && m_indirectData.additionalIdentity == decl->additionalIdentity().toInt()) {
                 // Hit
                 ret.append(decl);
             }
@@ -143,7 +143,7 @@ Declaration* DeclarationId::declaration(const TopDUContext* top, bool instantiat
 
         auto visitDeclaration = [&](const IndexedDeclaration& indexedDecl) {
             auto decl = indexedDecl.data();
-            if (decl && m_indirectData.additionalIdentity == decl->additionalIdentity()) {
+            if (decl && m_indirectData.additionalIdentity == decl->additionalIdentity().toInt()) {
                 // Hit
                 ret = decl;
                 if (!ret->isForwardDeclaration()) {

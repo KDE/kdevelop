@@ -33,7 +33,7 @@ public:
 
     using Ptr = TypePtr<EnumerationType>;
 
-    uint hash() const override;
+    HashValue hash() const override;
 
     KDevelop::AbstractType* clone() const override;
 

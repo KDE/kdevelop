@@ -86,7 +86,7 @@ AbstractType::WhichType PointerType::whichType() const
     return TypePointer;
 }
 
-uint PointerType::hash() const
+HashValue PointerType::hash() const
 {
     return HashFromValues(AbstractType::hash(), d_func()->m_baseType.hash());
 }

@@ -468,7 +468,7 @@ public:
      *
      * Affected by function-arguments, whether this is a template-declaration, etc..
      */
-    virtual uint additionalIdentity() const;
+    virtual HashValue additionalIdentity() const;
 
     /**
      * TODO document

@@ -122,7 +122,7 @@ bool MapType::equals(const AbstractType* rhs) const
     return c && c->keyType() == d_func()->m_keyType;
 }
 
-uint ListType::hash() const
+HashValue ListType::hash() const
 {
     auto hash = StructureType::hash();
     if (contentType().abstractType()) {
@@ -131,7 +131,7 @@ uint ListType::hash() const
     return hash;
 }
 
-uint MapType::hash() const
+HashValue MapType::hash() const
 {
     auto hash = ListType::hash();
     if (keyType().abstractType()) {

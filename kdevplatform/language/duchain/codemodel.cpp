@@ -88,11 +88,12 @@ public:
 
     CodeModelRepositoryItem& operator=(const CodeModelRepositoryItem& rhs) = delete;
 
-    unsigned int hash() const
+    HashValue hash() const
     {
         //We only compare the declaration. This allows us implementing a map, although the item-repository
         //originally represents a set.
-        return file.index();
+        // NOTE: should this return file.hash()?
+        return HashFromValues{file.index()};
     }
 
     uint itemSize() const
@@ -124,7 +125,7 @@ public:
         AverageSize = 30 //This should be the approximate average size of an Item
     };
 
-    unsigned int hash() const
+    HashValue hash() const
     {
         return m_item.hash();
     }

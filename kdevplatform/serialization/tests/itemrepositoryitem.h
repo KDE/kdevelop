@@ -7,13 +7,13 @@ struct TestItem
 {
     TestItem(uint hash, uint dataSize);
     TestItem& operator=(const TestItem& rhs) = delete;
-    unsigned int hash() const;
+    KDevelop::HashValue hash() const;
     unsigned int itemSize() const;
     bool equals(const TestItem* rhs) const;
     std::string_view as_string_view() const;
     static void freeItem(TestItem* ptr);
 
-    uint m_hash;
+    KDevelop::HashValue m_hash;
     uint m_dataSize;
 };
 
@@ -38,7 +38,7 @@ struct TestItemRequest
         AverageSize = 700 //This should be the approximate average size of an Item
     };
 
-    uint hash() const;
+    KDevelop::HashValue hash() const;
 
     //Should return the size of an item created with createItem
     uint itemSize() const;

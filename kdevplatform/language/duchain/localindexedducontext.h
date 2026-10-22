@@ -9,6 +9,7 @@
 #define KDEVPLATFORM_LOCALINDEXEDDUCONTEXT_H
 
 #include <language/languageexport.h>
+#include <util/hash.h>
 #include <QtGlobal>
 
 namespace KDevelop {
@@ -39,9 +40,9 @@ public:
         return m_contextIndex != 0;
     }
 
-    uint hash() const
+    HashValue hash() const
     {
-        return m_contextIndex * 29;
+        return HashFromValues{m_contextIndex};
     }
 
     bool operator<(const LocalIndexedDUContext& rhs) const

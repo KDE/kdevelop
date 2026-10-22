@@ -245,11 +245,6 @@ public:
     /**
      * Convert to the integer type.
      */
-    constexpr operator std::uint32_t() const noexcept
-    {
-        return m_hash;
-    }
-
     constexpr std::uint32_t toInt() const noexcept
     {
         return m_hash;

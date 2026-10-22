@@ -133,7 +133,7 @@ bool AbstractType::contains(const AbstractType* type) const
     return equals(type);
 }
 
-uint AbstractType::hash() const
+HashValue AbstractType::hash() const
 {
     return HashFromValues(d_func()->typeClassId, d_func()->m_modifiers, d_func()->m_sizeOf,
                           d_func()->m_alignOfExponent);

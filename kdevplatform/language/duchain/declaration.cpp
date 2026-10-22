@@ -564,7 +564,7 @@ DeclarationId Declaration::id(bool forceDirect) const
 {
     ENSURE_CAN_READ
     if (inSymbolTable() && !forceDirect && !alwaysForceDirect())
-        return DeclarationId(qualifiedIdentifier(), additionalIdentity(), specialization());
+        return DeclarationId(qualifiedIdentifier(), additionalIdentity().toInt(), specialization());
     else
         return DeclarationId(IndexedDeclaration(const_cast<Declaration*>(this)), specialization());
 }
@@ -656,9 +656,9 @@ bool Declaration::isFunctionDeclaration() const
     return false;
 }
 
-uint Declaration::additionalIdentity() const
+HashValue Declaration::additionalIdentity() const
 {
-    return 0;
+    return HashFromValues{0};
 }
 
 bool Declaration::equalQualifiedIdentifier(const Declaration* rhs) const

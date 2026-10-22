@@ -55,11 +55,11 @@ bool InstantiationInformation::operator==(const InstantiationInformation& rhs) c
     return listsEqual(rhs);
 }
 
-uint InstantiationInformation::hash() const
+HashValue InstantiationInformation::hash() const
 {
     auto hash = [this]() -> HashValue {
         if (previousInstantiationInformation.index()) {
-            return HashFromValues(previousInstantiationInformation.hash());
+            return previousInstantiationInformation.hash();
         }
         return HashFromValues(0);
     }();
@@ -227,7 +227,7 @@ QualifiedIdentifier IndexedInstantiationInformation::applyToIdentifier(const Qua
         });
 }
 
-uint IndexedInstantiationInformation::hash() const
+HashValue IndexedInstantiationInformation::hash() const
 {
     auto index = m_index ? m_index : standardInstantiationInformationIndex();
     return LockedItemRepository::read<IndexedInstantiationInformation>(

@@ -1237,7 +1237,7 @@ void TestDUChain::testReparseChangeEnvironment()
             auto env = dynamic_cast<ClangParsingEnvironmentFile*>(impl.topContext()->parsingEnvironmentFile().data());
             QVERIFY(env);
             QCOMPARE(env->environmentQuality(), ClangParsingEnvironment::Source);
-            hashes[i] = env->environmentHash();
+            hashes[i] = env->environmentHash().toInt();
             QVERIFY(hashes[i]);
 
             // we should never end up with multiple env files or chains in memory for these files
@@ -1597,12 +1597,12 @@ void TestDUChain::testEnvironmentWithDifferentOrderOfElements()
             QCOMPARE(env->environmentQuality(), ClangParsingEnvironment::Source);
             if (previousHash) {
                 if (i == 3) {
-                    QVERIFY(previousHash != env->environmentHash());
+                    QVERIFY(previousHash != env->environmentHash().toInt());
                 } else {
-                    QCOMPARE(previousHash, env->environmentHash());
+                    QCOMPARE(previousHash, env->environmentHash().toInt());
                 }
             }
-            previousHash = env->environmentHash();
+            previousHash = env->environmentHash().toInt();
             QVERIFY(previousHash);
         }
 

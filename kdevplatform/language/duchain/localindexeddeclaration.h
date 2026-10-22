@@ -8,6 +8,7 @@
 #define KDEVPLATFORM_LOCALINDEXEDDECLARATION_H
 
 #include <language/languageexport.h>
+#include <util/hash.h>
 #include <QtGlobal>
 
 namespace KDevelop {
@@ -32,9 +33,9 @@ public:
     {
         return m_declarationIndex == rhs.m_declarationIndex;
     }
-    uint hash() const
+    HashValue hash() const
     {
-        return m_declarationIndex * 23;
+        return HashValue{m_declarationIndex};
     }
 
     bool isValid() const

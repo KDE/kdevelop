@@ -11,6 +11,7 @@
 
 #include "typepointer.h"
 #include <language/languageexport.h>
+#include <util/hash.h>
 
 class QString;
 
@@ -199,7 +200,7 @@ public:
      * - When two types don't match on equals(), it should be different with a high probability.
      * @note Overriders of this method should combine the base class hash() into the result.
      **/
-    virtual uint hash() const;
+    virtual HashValue hash() const;
 
     IndexedType indexed() const;
 

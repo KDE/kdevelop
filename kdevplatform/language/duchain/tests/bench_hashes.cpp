@@ -30,7 +30,7 @@ struct IndexedStringHash
 {
     inline uint operator()(const KDevelop::IndexedString& str) const
     {
-        return str.hash();
+        return str.hash().toInt();
     }
 };
 
