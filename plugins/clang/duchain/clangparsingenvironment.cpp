@@ -5,7 +5,6 @@
 */
 
 #include "clangparsingenvironment.h"
-#include <language/util/kdevhash.h>
 
 using namespace KDevelop;
 
@@ -121,25 +120,24 @@ ClangParsingEnvironment::Quality ClangParsingEnvironment::quality() const
 
 uint ClangParsingEnvironment::hash() const
 {
-    KDevHash hash;
-    hash << m_defines.size();
+    HashValue hash(m_defines.size());
 
     for (auto it = m_defines.constBegin(); it != m_defines.constEnd(); ++it) {
-        hash << qHash(it.key()) << qHash(it.value());
+        hash << HashValue(it.key()) << HashValue(it.value());
     }
 
     hash << m_includes.size();
     for (const auto& include : m_includes) {
-        hash << qHash(include);
+        hash << PathHashValue(include);
     }
 
     hash << m_frameworkDirectories.size();
     for (const auto& fwDir : m_frameworkDirectories) {
-        hash << qHash(fwDir);
+        hash << PathHashValue(fwDir);
     }
 
-    hash << qHash(m_pchInclude);
-    hash << qHash(m_parserSettings.parserOptions);
+    hash << PathHashValue(m_pchInclude);
+    hash << HashValue(m_parserSettings.parserOptions);
     return hash;
 }
 
