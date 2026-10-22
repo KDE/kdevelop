@@ -9,6 +9,8 @@
 
 #include "utilexport.h"
 
+#include "util/hash.h"
+
 #include <QMetaType>
 #include <QString>
 #include <QVector>
@@ -354,6 +356,12 @@ private:
 };
 
 KDEVPLATFORMUTIL_EXPORT size_t qHash(const Path& path);
+
+class KDEVPLATFORMUTIL_EXPORT PathHashValue : public HashValue
+{
+public:
+    explicit PathHashValue(const Path& path);
+};
 
 /**
  * Convert the @p list of QUrls to a list of Paths.

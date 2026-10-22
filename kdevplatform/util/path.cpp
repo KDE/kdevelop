@@ -11,8 +11,6 @@
 #include <QStringList>
 #include <QDebug>
 
-#include <language/util/kdevhash.h>
-
 #include <algorithm>
 #include <iterator>
 
@@ -438,12 +436,22 @@ Path Path::cd(const QString& dir) const
 namespace KDevelop {
 size_t qHash(const Path& path)
 {
-    KDevHash hash;
+    size_t hash = 0;
     for (const QString& segment : path.segments()) {
-        hash << qHash(segment);
+        hash = qHash(segment, hash);
     }
-
     return hash;
+}
+
+PathHashValue::PathHashValue(const Path& path)
+    : HashValue(tag, InitialSeed)
+{
+    size_t bytes = 0;
+    for (const auto& s : path.segments()) {
+        bytes += s.size() * sizeof(QChar);
+        m_hash = hashProcess(s.data(), s.size() * sizeof(QChar), m_hash);
+    }
+    m_hash = hashFinalize(m_hash, bytes);
 }
 
 template<typename Container>
