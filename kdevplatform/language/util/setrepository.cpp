@@ -177,7 +177,6 @@ void SetNodeDataRequest::destroy(SetNodeData* data, KDevelop::AbstractItemReposi
 
 SetNodeDataRequest::SetNodeDataRequest(const SetNodeData* _data, SetDataRepository& _repository,
                                        BasicSetRepository* _setRepository) : data(*_data)
-    , m_hash(_data->hash())
     , repository(_repository)
     , setRepository(_setRepository)
     , m_created(false)

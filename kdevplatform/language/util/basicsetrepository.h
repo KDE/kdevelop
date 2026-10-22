@@ -10,7 +10,7 @@
 #include <set>
 #include <vector>
 #include <language/languageexport.h>
-#include <language/util/kdevhash.h>
+#include <util/hash.h>
 #include <serialization/itemrepository.h>
 
 /**
@@ -53,38 +53,27 @@ class SetNodeDataRequest;
 struct KDEVPLATFORMLANGUAGE_EXPORT SetNodeData
 {
 private:
+    struct {
     //Rule: start < end
-    uint m_start, m_end; //This set-node bounds all indices starting at start until end, not including end.
+    uint start, end; //This set-node bounds all indices starting at start until end, not including end.
 
     //Child nodes
     //Rule: left->start == start, right->end == end
     //Rule: (left != 0 && right != 0) || (left == 0 && right == 0)
-    uint m_leftNode, m_rightNode;
-
-    // cached hash of this node data - it only includes the first four data members,
-    // i.e. m_start, m_end, m_leftNode and m_rightNode
-    uint m_hash;
+    uint leftNode, rightNode;
+    } m;
 
 public:
     uint m_refCount = 0;
 
     inline explicit SetNodeData(uint start = 1, uint end = 1, uint leftNode = 0, uint rightNode = 0)
-        : m_start(start)
-        , m_end(end)
-        , m_leftNode(leftNode)
-        , m_rightNode(rightNode)
-        , m_hash(calculateHash())
+        : m{start, end, leftNode, rightNode}
     {
     }
 
-    inline uint hash() const
+    uint hash() const
     {
-        return m_hash;
-    }
-
-    uint calculateHash() const
-    {
-        return KDevHash() << m_start << m_end << m_leftNode << m_rightNode;
+        return KDevelop::HashValue(m);
     }
 
     inline short unsigned int itemSize() const
@@ -94,29 +83,29 @@ public:
 
     inline bool contiguous() const
     {
-        return !m_leftNode;
+        return !m.leftNode;
     }
 
     inline bool hasSlaves() const
     {
-        return ( bool )m_leftNode;
+        return ( bool )m.leftNode;
     }
 
     inline uint start() const
     {
-        return m_start;
+        return m.start;
     }
     inline uint end() const
     {
-        return m_end;
+        return m.end;
     }
     inline uint leftNode() const
     {
-        return m_leftNode;
+        return m.leftNode;
     }
     inline uint rightNode() const
     {
-        return m_rightNode;
+        return m.rightNode;
     }
 };
 
@@ -145,7 +134,7 @@ public:
     //Should return the m_hash-value associated with this request(For example the m_hash of a string)
     inline HashType hash() const
     {
-        return m_hash;
+        return data.hash();
     }
 
     //Should return the size of an item created with createItem
@@ -168,8 +157,6 @@ public:
     bool equals(const SetNodeData* item) const;
 
     SetNodeData data;
-
-    uint m_hash;
     SetDataRepository& repository;
     BasicSetRepository* setRepository; //May be zero when no notifications are wanted
     mutable bool m_created;

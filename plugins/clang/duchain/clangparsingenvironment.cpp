@@ -5,6 +5,7 @@
 */
 
 #include "clangparsingenvironment.h"
+#include <language/util/kdevhash.h>
 
 using namespace KDevelop;
 

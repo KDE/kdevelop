@@ -16,6 +16,7 @@
 
 //When this is enabled, the duchain unloading is disabled as well, and you should start
 //with a cleared ~/.kdevduchain
+// FIXME: Either remove the code under this, or fix it.
 // #define TEST_REFERENCE_COUNTING
 
 namespace KDevelop {
