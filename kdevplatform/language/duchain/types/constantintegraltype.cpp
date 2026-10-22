@@ -9,6 +9,8 @@
 
 #include "constantintegraltype.h"
 
+#include <util/hash.h>
+
 #include <debug.h>
 #include "typesystemdata.h"
 #include "typeregister.h"
@@ -134,7 +136,7 @@ QString ConstantIntegralType::valueAsString() const
 
 uint ConstantIntegralType::hash() const
 {
-    return KDevHash(IntegralType::hash()) << d_func()->m_value;
+    return HashFromValues(IntegralType::hash(), d_func()->m_value);
 }
 
 template <>

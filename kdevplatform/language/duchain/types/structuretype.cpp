@@ -8,6 +8,8 @@
 
 #include "structuretype.h"
 
+#include <util/hash.h>
+
 #include "typeregister.h"
 #include "typesystem.h"
 
@@ -76,6 +78,6 @@ AbstractType::WhichType StructureType::whichType() const
 
 uint StructureType::hash() const
 {
-    return KDevHash(AbstractType::hash()) << IdentifiedType::hash();
+    return HashFromValues(AbstractType::hash(), IdentifiedType::hash());
 }
 }

@@ -8,6 +8,8 @@
 
 #include "pointertype.h"
 
+#include <util/hash.h>
+
 #include "typeregister.h"
 #include "typesystem.h"
 
@@ -86,6 +88,6 @@ AbstractType::WhichType PointerType::whichType() const
 
 uint PointerType::hash() const
 {
-    return KDevHash(AbstractType::hash()) << d_func()->m_baseType.hash();
+    return HashFromValues(AbstractType::hash(), d_func()->m_baseType.hash());
 }
 }

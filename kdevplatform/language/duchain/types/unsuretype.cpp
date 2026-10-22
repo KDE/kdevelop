@@ -5,6 +5,9 @@
 */
 
 #include "unsuretype.h"
+
+#include <util/hash.h>
+
 #include "typeregister.h"
 #include "typesystem.h"
 
@@ -81,7 +84,7 @@ bool UnsureType::contains(const KDevelop::AbstractType* type) const
 
 uint UnsureType::hash() const
 {
-    KDevHash kdevhash(AbstractType::hash());
+    HashValue kdevhash(AbstractType::hash());
     FOREACH_FUNCTION(const IndexedType &type, d_func()->m_types)
     kdevhash << type.hash();
     return kdevhash << d_func()->m_typesSize();

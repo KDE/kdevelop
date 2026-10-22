@@ -8,6 +8,8 @@
 
 #include "delayedtype.h"
 
+#include <util/hash.h>
+
 #include "typeregister.h"
 #include "typesystem.h"
 
@@ -95,6 +97,6 @@ inline size_t qHash(DelayedType::Kind kind)
 
 uint DelayedType::hash() const
 {
-    return KDevHash(AbstractType::hash()) << d_func()->m_identifier.hash() << d_func()->m_kind;
+    return HashFromValues(AbstractType::hash(), d_func()->m_identifier.hash(), d_func()->m_kind);
 }
 }

@@ -8,6 +8,8 @@
 
 #include "functiontype.h"
 
+#include <util/hash.h>
+
 #include "typeregister.h"
 #include "typesystem.h"
 
@@ -167,7 +169,7 @@ AbstractType::WhichType FunctionType::whichType() const
 
 uint FunctionType::hash() const
 {
-    KDevHash kdevhash(AbstractType::hash());
+    HashValue kdevhash(AbstractType::hash());
     kdevhash << d_func()->m_returnType.hash();
 
     FOREACH_FUNCTION(const IndexedType &t, d_func()->m_arguments) {

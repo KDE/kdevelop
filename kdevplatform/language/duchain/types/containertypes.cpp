@@ -124,11 +124,19 @@ bool MapType::equals(const AbstractType* rhs) const
 
 uint ListType::hash() const
 {
-    return StructureType::hash() + (contentType().abstractType() ? contentType().abstractType()->hash() : 1);
+    auto hash = StructureType::hash();
+    if (contentType().abstractType()) {
+        return HashFromValues(hash, contentType().abstractType()->hash());
+    }
+    return hash;
 }
 
 uint MapType::hash() const
 {
-    return ListType::hash() + (keyType().abstractType() ? keyType().abstractType()->hash() : 1);
+    auto hash = ListType::hash();
+    if (keyType().abstractType()) {
+        return HashFromValues(hash, keyType().abstractType()->hash());
+    }
+    return hash;
 }
 } // namespace KDevelop

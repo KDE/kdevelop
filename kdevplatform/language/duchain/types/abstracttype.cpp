@@ -10,6 +10,9 @@
 
 #include "typeregister.h"
 #include "typesystem.h"
+
+#include <util/hash.h>
+
 #include <debug.h>
 
 namespace KDevelop {
@@ -132,8 +135,8 @@ bool AbstractType::contains(const AbstractType* type) const
 
 uint AbstractType::hash() const
 {
-    return KDevHash() << d_func()->typeClassId << d_func()->m_modifiers << d_func()->m_sizeOf
-                      << d_func()->m_alignOfExponent;
+    return HashFromValues(d_func()->typeClassId, d_func()->m_modifiers, d_func()->m_sizeOf,
+                          d_func()->m_alignOfExponent);
 }
 
 QString AbstractType::toString() const

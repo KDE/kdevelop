@@ -8,6 +8,8 @@
 
 #include "arraytype.h"
 
+#include <util/hash.h>
+
 #include "typeregister.h"
 #include "typesystem.h"
 
@@ -102,7 +104,10 @@ AbstractType::WhichType ArrayType::whichType() const
 
 uint ArrayType::hash() const
 {
-    return KDevHash(AbstractType::hash())
-           << (elementType() ? elementType()->hash() : 0) << dimension();
+    HashValue hash(AbstractType::hash());
+    if (elementType()) {
+        hash << elementType()->hash();
+    }
+    return hash << dimension();
 }
 }

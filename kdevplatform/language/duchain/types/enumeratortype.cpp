@@ -9,6 +9,8 @@
 
 #include "enumeratortype.h"
 
+#include <util/hash.h>
+
 #include "typesystemdata.h"
 #include "typeregister.h"
 
@@ -53,7 +55,7 @@ bool EnumeratorType::equals(const AbstractType* _rhs) const
 
 uint EnumeratorType::hash() const
 {
-    return KDevHash(ConstantIntegralType::hash()) << IdentifiedType::hash();
+    return HashFromValues(ConstantIntegralType::hash(), IdentifiedType::hash());
 }
 
 AbstractType::WhichType EnumeratorType::whichType() const

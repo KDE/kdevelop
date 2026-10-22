@@ -8,6 +8,8 @@
 
 #include "referencetype.h"
 
+#include <util/hash.h>
+
 #include "typeregister.h"
 #include "typesystem.h"
 #include "integraltype.h"
@@ -103,6 +105,6 @@ AbstractType::WhichType ReferenceType::whichType() const
 
 uint ReferenceType::hash() const
 {
-    return KDevHash(AbstractType::hash()) << d_func()->m_baseType.hash() << d_func()->m_isRValue;
+    return HashFromValues(AbstractType::hash(), d_func()->m_baseType.hash(), d_func()->m_isRValue);
 }
 }

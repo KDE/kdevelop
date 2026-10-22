@@ -8,6 +8,8 @@
 
 #include "integraltype.h"
 
+#include <util/hash.h>
+
 #include "typesystemdata.h"
 #include "typeregister.h"
 #include "typesystem.h"
@@ -141,6 +143,6 @@ AbstractType::WhichType IntegralType::whichType() const
 
 uint IntegralType::hash() const
 {
-    return KDevHash(AbstractType::hash()) << d_func()->m_dataType;
+    return HashFromValues(AbstractType::hash(), d_func()->m_dataType);
 }
 }

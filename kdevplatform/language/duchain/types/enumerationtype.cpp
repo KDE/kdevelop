@@ -9,6 +9,8 @@
 
 #include "enumerationtype.h"
 
+#include <util/hash.h>
+
 #include "typesystemdata.h"
 #include "typeregister.h"
 
@@ -59,7 +61,7 @@ QString EnumerationType::toString() const
 
 uint EnumerationType::hash() const
 {
-    return KDevHash(IntegralType::hash()) << IdentifiedType::hash();
+    return HashFromValues(IntegralType::hash(), IdentifiedType::hash());
 }
 
 AbstractType::WhichType EnumerationType::whichType() const
