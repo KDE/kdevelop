@@ -29,7 +29,6 @@ private Q_SLOTS:
     void bench_qhashQString();
     void bench_qhashIndexedString();
     void bench_hashString();
-    void bench_kdevhash();
     void bench_qSet();
 
     void bench_create();

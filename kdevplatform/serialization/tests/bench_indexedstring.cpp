@@ -7,7 +7,7 @@
 
 #include "bench_indexedstring.h"
 
-#include <language/util/kdevhash.h>
+#include <util/hash.h>
 #include <serialization/indexedstring.h>
 #include <serialization/indexedstringview.h>
 #include <tests/testhelpers.h>
@@ -129,24 +129,6 @@ void BenchIndexedString::bench_hashString()
     QBENCHMARK {
         for (const auto& array : std::as_const(byteArrays)) {
             sum += HashValue(array).toInt();
-        }
-    }
-    QVERIFY(sum > 0);
-}
-
-void BenchIndexedString::bench_kdevhash()
-{
-    const QVector<QString> strings = generateData();
-    QVector<QByteArray> byteArrays;
-    byteArrays.reserve(strings.size());
-    for (const auto& string : strings) {
-        byteArrays << string.toUtf8();
-    }
-
-    quint64 sum = 0;
-    QBENCHMARK {
-        for (const auto& array : std::as_const(byteArrays)) {
-            sum += KDevHash() << array;
         }
     }
     QVERIFY(sum > 0);

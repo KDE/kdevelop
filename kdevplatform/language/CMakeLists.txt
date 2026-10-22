@@ -11,7 +11,6 @@ if(BUILD_TESTING)
     add_subdirectory(duchain/tests)
     add_subdirectory(backgroundparser/tests)
     add_subdirectory(codegen/tests)
-    add_subdirectory(util/tests)
 endif()
 
 configure_file(${CMAKE_CURRENT_SOURCE_DIR}/language-features.h.cmake
@@ -243,7 +242,6 @@ install(FILES
     util/basicsetrepository.h
     util/includeitem.h
     util/debuglanguageparserhelper.h
-    util/kdevhash.h
     DESTINATION ${KDE_INSTALL_INCLUDEDIR}/kdevplatform/language/util COMPONENT Devel
 )
 
