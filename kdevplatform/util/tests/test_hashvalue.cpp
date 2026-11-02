@@ -101,4 +101,53 @@ void TestHashValue::testHashValues()
     h << HashValue((std::byte*)ptrs.data(), ptrs.size() * sizeof(test1*));
 }
 
+void TestHashValue::bench_hashFromValues_data()
+{
+    QTest::addColumn<int>("subbench");
+    int nro = 0;
+    QTest::newRow("25 bytes") << nro++; // (Murmur3 + hash combine.)
+    QTest::newRow("24 bytes") << nro++;
+    QTest::newRow("20 bytes") << nro++;
+    QTest::newRow("16 bytes") << nro++;
+    QTest::newRow("15 bytes") << nro++;
+    QTest::newRow("14 bytes") << nro++;
+    QTest::newRow("13 bytes") << nro++;
+    QTest::newRow("12 bytes") << nro++; // (small value optimization, Murmur3 not used below.)
+    QTest::newRow("10 bytes") << nro++;
+    QTest::newRow("8 bytes") << nro++; // (two hash combines)
+    QTest::newRow("7 bytes") << nro++;
+    QTest::newRow("4 bytes") << nro++; // (single hash combine.)
+    QTest::newRow("2 bytes") << nro++;
+    QTest::newRow("1 byte") << nro++;
+}
+
+void TestHashValue::bench_hashFromValues()
+{
+    using namespace KDevelop;
+
+    QFETCH(int, subbench);
+
+    int counter = 0;
+    test2 x;
+    badtype0 y;
+    HashValue hash = HashFromValues{x, counter++, x, y.x, y.y, y.pad};
+
+    switch(subbench) {
+        case 0: QBENCHMARK { hash = HashFromValues{hash, counter++, x, y.x, y.y, y.pad}; } break;
+        case 1: QBENCHMARK { hash = HashFromValues{hash, counter++, x, y.x, y.y}; } break;
+        case 2: QBENCHMARK { hash = HashFromValues{hash, counter++, x, y.x}; } break;
+        case 3: QBENCHMARK { hash = HashFromValues{hash, counter++, x}; } break;
+        case 4: QBENCHMARK { hash = HashFromValues{hash, counter++, x.x, x.y, x.pad[0], x.pad[1], x.pad[2]}; } break;
+        case 5: QBENCHMARK { hash = HashFromValues{hash, counter++, x.x, x.y, x.pad[0], x.pad[1]}; } break;
+        case 6: QBENCHMARK { hash = HashFromValues{hash, counter++, x.x, x.y, x.pad[0]}; } break;
+        case 7: QBENCHMARK { hash = HashFromValues{hash, counter++, x.x, x.y}; } break;
+        case 8: QBENCHMARK { hash = HashFromValues{hash, counter++, x.x, x.pad[0], x.pad[1]}; } break;
+        case 9: QBENCHMARK { hash = HashFromValues{hash, counter++, x.x}; } break;
+        case 10: QBENCHMARK { hash = HashFromValues{hash, counter++, x.pad[0], x.pad[1], x.pad[2]}; } break;
+        case 11: QBENCHMARK { hash = HashFromValues{hash, counter++}; } break;
+        case 12: QBENCHMARK { hash = HashFromValues{hash, x.pad[0], x.pad[1]++}; } break;
+        case 13: QBENCHMARK { hash = HashFromValues{hash, x.pad[0]++}; } break;
+    }
+}
+
 #include "moc_test_hashvalue.cpp"

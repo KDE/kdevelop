@@ -22,6 +22,9 @@ private Q_SLOTS:
     void initTestCase();
 
     void testHashValues();
+
+    void bench_hashFromValues_data();
+    void bench_hashFromValues();
 };
 
 #endif // KDEVPLATFORM_TEST_ALGORITHM_H

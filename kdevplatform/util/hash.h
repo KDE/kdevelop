@@ -8,13 +8,57 @@
 
 #include "utilexport.h"
 
-#include <cstddef>
+#include <concepts>
 #include <cstdint>
 #include <cstring>
 #include <initializer_list>
+#include <ranges>
 #include <type_traits>
+#include <utility>
 
 namespace KDevelop {
+
+class HashValue;
+
+namespace detail {
+
+template<typename T>
+concept decayed_pointer = std::is_pointer_v<std::decay_t<T>>;
+
+/**
+ * T can be hashed if:
+ * 1. Is not a HashValue or a pointer type.
+ * 2. Satisfes std::is_standard_layout<>.
+ * 3. Satisfes std::has_unique_object_representations<> (C++17)
+ */
+template<typename T>
+concept Hashable = !(decayed_pointer<T> || std::same_as<std::decay_t<T>, HashValue>)
+    && std::is_standard_layout_v<std::decay_t<T>> && std::has_unique_object_representations_v<std::decay_t<T>>;
+
+template<typename T>
+concept HashValueAdaptor = std::is_base_of_v<HashValue, T>;
+
+/**
+ * Is T a hash-value?
+ */
+template<typename T>
+concept IsHashValue = HashValueAdaptor<T> || std::same_as<std::decay_t<T>, HashValue>;
+
+/**
+ * Same as Hashable<T> but also accepts any HashValue.
+ */
+template<typename T>
+concept AnyHashable = HashValueAdaptor<T>
+    || (!decayed_pointer<T> && std::is_standard_layout_v<std::decay_t<T>>
+        && std::has_unique_object_representations_v<std::decay_t<T>>);
+
+/**
+ * Check if T is a contiguous hashable container.
+ */
+template<typename T>
+concept HashableRange =
+    std::ranges::contiguous_range<T> && std::ranges::sized_range<T> && Hashable<std::ranges::range_value_t<T>>;
+}
 
 /**
  * Compute a 32-bit hash value for a object or an array of such.
@@ -86,70 +130,63 @@ protected:
     };
     static constexpr auto tag = tag_t{};
     /**
-     * Delegate constructor for derived classes.
+     * Delegate constructor for adaptor classes.
+     * @param hash InitialSeed if only hashProcess() and hashFinalize() are ought to be used.
+     *        Zero or any value can be used as the seed for hashCombine() otherwise.
      */
     constexpr HashValue(const tag_t&, std::uint32_t hash)
         : m_hash(hash)
     {
     }
 
-    /**
-     * Check if type T can be hashed safely:
-     * 1. Cannot be a HashValue or pointer type.
-     * 2. Must satisfy std::is_standard_layout<>.
-     * 3. Must satisfy std::has_unique_object_representations<> (C++17)
-     */
-    template<typename T>
-    struct hashable_t
-        : std::conjunction<std::negation<std::disjunction<std::is_pointer<T>, std::is_same<T, HashValue>>>,
-                           std::is_standard_layout<T>, std::has_unique_object_representations<T>>
-    {
-    };
-
-    template<typename... Args>
-    static constexpr bool is_hashable_v = std::conjunction_v<hashable_t<std::decay_t<Args>>...>;
-
-    template<typename... Args>
-    using if_hashable = std::enable_if_t<is_hashable_v<Args...>, bool>;
-
 public:
     // HashValue is never "empty".
     HashValue() = delete;
 
-    template<typename T, if_hashable<T> = true>
+    template<detail::Hashable T>
     HashValue(const T* data, std::size_t length) noexcept
         : m_hash(hashRange(data, length * sizeof(T)))
     {
     }
 
-    template<typename T, std::size_t extent, std::enable_if_t<extent && is_hashable_v<T>, bool> = true>
+    template<detail::Hashable T, std::size_t extent>
     HashValue(const T (&data)[extent]) noexcept
+        requires(extent > 0)
         : HashValue(data, extent)
+    {
+    }
+
+    /**
+     * Compute a hash value from all elements in a contiguous container.
+     */
+    template<detail::HashableRange T>
+    explicit HashValue(T const& cont)
+        : HashValue(std::ranges::cdata(cont), std::ranges::size(cont))
     {
     }
 
     /**
      * Implicit conversion from any derived HashValue type.
      */
-    template<typename T, std::enable_if_t<std::is_base_of_v<HashValue, T>, bool> = true>
+    template<detail::HashValueAdaptor T>
     constexpr HashValue(T&& hash) noexcept
-        : m_hash(hash)
+        : m_hash(hash.m_hash)
     {
     }
 
-    template<typename T>
-    constexpr std::enable_if_t<std::is_base_of_v<HashValue, T>, HashValue&> operator=(const T& hash) noexcept
+    template<detail::HashValueAdaptor T>
+    constexpr HashValue& operator=(const T& hash) noexcept
     {
-        m_hash = hash;
+        m_hash = hash.m_hash;
         return *this;
     }
 
     /**
      * Compute a initial hash value for further combining.
      */
-    template<typename T, if_hashable<T> = true>
+    template<detail::Hashable T>
     explicit constexpr HashValue(T&& value, tag_t* = nullptr) noexcept
-        : m_hash(HashValue(tag, 0) << value)
+        : m_hash((HashValue(tag, 0) << value).toInt())
     {
         // (This ctor would conflict without tag_t with the earlier, which cannot have it)
     }
@@ -166,7 +203,7 @@ public:
     /**
      * Compute a hash value and combine.
      */
-    template<typename T, if_hashable<T> = true>
+    template<detail::Hashable T>
     constexpr HashValue& operator<<(T&& value) noexcept
     {
         // Murmur3 is too slow below 12 bytes.
@@ -194,12 +231,14 @@ public:
      * Combine multiple HashValues.
      */
     explicit constexpr HashValue(const std::initializer_list<HashValue> hashvalues) noexcept
-        : m_hash(*hashvalues.begin())
+        : m_hash(hashvalues.begin()->toInt())
     {
         for (auto h = hashvalues.begin() + 1; h != hashvalues.end(); ++h) {
             m_hash = hashCombine(m_hash, h->m_hash);
         }
     }
+
+    inline bool operator==(const HashValue& rhs) const noexcept = default;
 
     /**
      * Convert to the integer type.
@@ -208,8 +247,63 @@ public:
     {
         return m_hash;
     }
+
+    constexpr std::uint32_t toInt() const noexcept
+    {
+        return m_hash;
+    }
 };
 
+/**
+ * Compute a hash value from multiple values.
+ * @note HashFromValues should be preferred over combining invidual
+ *       items with operator<< because it can be more efficient.
+ */
+class HashFromValues : public HashValue
+{
+protected:
+    template<detail::AnyHashable... Args>
+    inline std::uint32_t process(Args&&... args) noexcept
+    {
+        // Concatenate the args into a zero initialized buffer and hash this.
+        constexpr std::size_t bytes = (sizeof(std::decay_t<Args>) + ...);
+        std::uint32_t x[(bytes + 3) / 4] = {0};
+        void* out = x;
+        ([&]{
+            std::memcpy(out, &args, sizeof(args));
+            out = static_cast<std::byte*>(out) + sizeof(args);
+        }(), ...);
+
+        if constexpr (bytes <= 4) {
+            return hashCombine(m_hash, x[0]);
+        } else if constexpr (bytes <= 8) {
+            return hashCombine(hashCombine(m_hash, x[0]), x[1]);
+        } else if constexpr (bytes <= 12) {
+            return hashCombine(hashCombine(hashCombine(m_hash, x[0]), x[1]), x[2]);
+        } else {
+            return hashCombine(m_hash, hashProcess(x, bytes, InitialSeed) ^ bytes);
+        }
+    }
+
+public:
+    // Derived classes are non copyable and moveable.
+    HashFromValues(const HashFromValues&) = delete;
+    HashFromValues(HashFromValues&&) = delete;
+
+    template<detail::Hashable... Args>
+    explicit HashFromValues(Args&&... args) noexcept
+        : HashValue(tag, 0)
+    {
+        m_hash = this->process(std::forward<Args>(args)...);
+    }
+
+    template<detail::IsHashValue H, detail::AnyHashable... Args>
+    explicit HashFromValues(H&& hash, Args&&... args)
+        : HashValue(tag, hash.toInt())
+    {
+        m_hash = this->process(std::forward<Args>(args)...);
+    }
+};
 }
 
 #endif

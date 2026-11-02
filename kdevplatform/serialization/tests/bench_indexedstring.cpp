@@ -128,7 +128,7 @@ void BenchIndexedString::bench_hashString()
     quint64 sum = 0;
     QBENCHMARK {
         for (const auto& array : std::as_const(byteArrays)) {
-            sum += HashValue(array.constData(), array.length());
+            sum += HashValue(array).toInt();
         }
     }
     QVERIFY(sum > 0);
