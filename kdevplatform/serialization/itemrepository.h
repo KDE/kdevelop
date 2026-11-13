@@ -24,6 +24,8 @@
 #include "abstractitemrepository.h"
 #include "itemrepositoryregistry.h"
 
+#include <util/hash.h>
+
 //#define DEBUG_MONSTERBUCKETS
 
 // #define DEBUG_ITEMREPOSITORY_LOADING
@@ -394,11 +396,11 @@ public:
     }
 
     //Tries to find the index this item has in this bucket, or returns zero if the item isn't there yet.
-    ItemId findIndex(const ItemRequest& request) const
+    ItemId findIndex(const ItemRequest& request, HashValue hash) const
     {
         m_lastUsed = 0;
 
-        auto index = m_objectMap[modulo(request.hash().toInt())];
+        auto index = m_objectMap[modulo(hash.toInt())];
 
         auto follower = ItemId{0};
         //Walk the chain of items with the same local hash
@@ -634,9 +636,9 @@ public:
     }
 
     //Returns whether the given item is reachabe within this bucket, through its hash.
-    bool itemReachable(const Item* item, uint hash) const
+    bool itemReachable(const Item* item, HashValue hash) const
     {
-        auto currentIndex = m_objectMap[modulo(hash)];
+        auto currentIndex = m_objectMap[modulo(hash.toInt())];
 
         while (currentIndex) {
             if (itemFromIndex(currentIndex) == item)
@@ -648,7 +650,7 @@ public:
     }
 
     template<class Repository>
-    void deleteItem(ItemId index, unsigned int hash, Repository& repository)
+    void deleteItem(ItemId index, HashValue hash, Repository& repository)
     {
         ifDebugLostSpace(Q_ASSERT(!lostSpace()); )
 
@@ -657,7 +659,7 @@ public:
 
         unsigned short size = itemFromIndex(index)->itemSize();
         //Step 1: Remove the item from the data-structures that allow finding it: m_objectMap
-        const auto objectIndex = modulo(hash);
+        const auto objectIndex = modulo(hash.toInt());
         auto currentIndex = m_objectMap[objectIndex];
         auto previousIndex = ItemId{0};
 
@@ -724,7 +726,7 @@ public:
 #ifdef DEBUG_INCORRECT_DELETE
         //Make sure the item cannot be found any more
         {
-            unsigned short currentIndex = m_objectMap[modulo(hash)];
+            unsigned short currentIndex = m_objectMap[modulo(hash.toInt())];
 
             while (currentIndex && currentIndex != index) {
                 previousIndex = currentIndex;
@@ -826,7 +828,7 @@ public:
 
                     if (!ItemRequest::persistent(item)) {
                         changed += item->itemSize();
-                        deleteItem(currentIndex, item->hash().toInt(), repository);
+                        deleteItem(currentIndex, item->hash(), repository);
                         m_dirty = true; //Set to dirty so we re-iterate
                         break;
                     }
@@ -838,17 +840,17 @@ public:
         return changed;
     }
 
-    BucketId nextBucketForHash(uint hash) const
+    BucketId nextBucketForHash(HashValue hash) const
     {
         m_lastUsed = 0;
-        return m_nextBucketHash[hash % NextBucketHashSize];
+        return m_nextBucketHash[hash.toInt() % NextBucketHashSize];
     }
 
-    void setNextBucketForHash(unsigned int hash, BucketId bucket)
+    void setNextBucketForHash(HashValue hash, BucketId bucket)
     {
         m_lastUsed = 0;
         prepareChange();
-        m_nextBucketHash[hash % NextBucketHashSize] = bucket;
+        m_nextBucketHash[hash.toInt() % NextBucketHashSize] = bucket;
     }
 
     uint freeItemCount() const
@@ -1302,7 +1304,7 @@ public:
     ///@param request Item to retrieve the index from
     unsigned int index(const ItemRequest& request)
     {
-        const uint hash = request.hash().toInt();
+        const auto hash = request.hash();
         const uint size = request.itemSize();
 
         // Bucket indexes tracked while walking the bucket chain for this request hash
@@ -1312,7 +1314,7 @@ public:
         const ushort foundIndexInBucket = walkBucketChain(hash, [&](BucketId bucketIdx, const MyBucket* bucketPtr) {
             lastBucketWalked = bucketIdx;
 
-            const ushort found = bucketPtr->findIndex(request);
+            const ushort found = bucketPtr->findIndex(request, hash);
 
             if (!found && !bucketInChainWithSpace && bucketPtr->canAllocateItem(size)) {
                 bucketInChainWithSpace = bucketIdx;
@@ -1400,9 +1402,9 @@ public:
             auto* bucketPtr = bucketForIndex(useBucket);
 
             ENSURE_REACHABLE(useBucket);
-            Q_ASSERT_X(!bucketPtr->findIndex(
-                           request), Q_FUNC_INFO,
-                       "found item in unexpected bucket, ensure your ItemRequest::equals method is correct. Note: For custom AbstractType's e.g. ensure you have a proper equals() override");
+            Q_ASSERT_X(!bucketPtr->findIndex(request, hash), Q_FUNC_INFO,
+                       "found item in unexpected bucket, ensure your ItemRequest::equals method is correct. Note: For "
+                       "custom AbstractType's e.g. ensure you have a proper equals() override");
 
             auto indexInBucket = bucketPtr->index(request, size);
 
@@ -1420,7 +1422,7 @@ public:
                 ++m_statItemCount;
 
                 const auto previousBucketNumber = lastBucketWalked;
-                auto* const bucketHashPosition = m_firstBucketForHash + (hash % bucketHashSize);
+                auto* const bucketHashPosition = m_firstBucketForHash + (hash.toInt() % bucketHashSize);
 
                 if (!(*bucketHashPosition)) {
                     Q_ASSERT(!previousBucketNumber);
@@ -1510,8 +1512,9 @@ public:
     ///Returns zero if the item is not in the repository yet
     unsigned int findIndex(const ItemRequest& request) const
     {
-        return walkBucketChain(request.hash().toInt(), [this, &request](BucketId bucketIdx, const MyBucket* bucketPtr) {
-            const ushort indexInBucket = bucketPtr->findIndex(request);
+        const auto hash = request.hash();
+        return walkBucketChain(hash, [this, &request, &hash](BucketId bucketIdx, const MyBucket* bucketPtr) {
+            const ushort indexInBucket = bucketPtr->findIndex(request, hash);
             return indexInBucket ? createIndex(bucketIdx, indexInBucket) : createIndex();
         });
     }
@@ -1533,7 +1536,7 @@ public:
         std::tie(bucket, indexInBucket) = parseIndex(index);
         m_metaDataChanged = true;
 
-        const uint hash = itemFromIndex(index)->hash().toInt();
+        const auto hash = itemFromIndex(index)->hash();
 
         //Apart from removing the item itself, we may have to recreate the nextBucketForHash link, so we need the previous bucket
         MyBucket* previousBucketPtr = nullptr;
@@ -1560,14 +1563,14 @@ public:
         if (!previousBucketPtr) {
             // This bucket is linked in the m_firstBucketForHash array, find the next clashing bucket in the chain
             // There may be items in the chain that clash only with MyBucket::NextBucketHashSize, skipped here
-            m_firstBucketForHash[hash % bucketHashSize] =
+            m_firstBucketForHash[hash.toInt() % bucketHashSize] =
                 walkBucketChain(hash, [hash](BucketId bucketIdx, MyBucket* bucketPtr) {
-                    if (bucketPtr->hasClashingItem(hash, bucketHashSize)) {
+                    if (bucketPtr->hasClashingItem(hash.toInt(), bucketHashSize)) {
                         return bucketIdx;
                     }
                     return BucketId{};
                 });
-        } else if (!bucketPtr->hasClashingItem(hash, MyBucket::NextBucketHashSize)) {
+        } else if (!bucketPtr->hasClashingItem(hash.toInt(), MyBucket::NextBucketHashSize)) {
             // TODO: Skip clashing items reachable from m_firstBucketForHash
             // (see note in usePermissiveModuloWhenRemovingClashLinks() test)
 
@@ -1701,13 +1704,14 @@ public:
 
                 for (uint aa = 0; aa < MyBucket::NextBucketHashSize; ++aa) {
                     uint length = 0;
-                    auto next = bucket->nextBucketForHash(aa);
+                    // Force convert aa to HashValue
+                    auto next = bucket->nextBucketForHash(*reinterpret_cast<HashValue*>(&aa));
                     if (next) {
                         ++ret.totalBucketFollowerSlots;
                         while (next) {
                             ++length;
                             ++ret.averageNextBucketForHashSequenceLength;
-                            next = bucketForIndex(next)->nextBucketForHash(aa);
+                            next = bucketForIndex(next)->nextBucketForHash(*reinterpret_cast<HashValue*>(&aa));
                         }
                     }
                     if (length > ret.longestNextBucketChain) {
@@ -2044,9 +2048,9 @@ private:
      * Will return the value returned by the lambda, returning early if truthy
      */
     template<typename Visitor>
-    auto walkBucketChain(unsigned int hash, const Visitor& visitor) const -> decltype(visitor(BucketId{}, nullptr))
+    auto walkBucketChain(HashValue hash, const Visitor& visitor) const -> decltype(visitor(BucketId{}, nullptr))
     {
-        auto bucketIndex = m_firstBucketForHash[hash % bucketHashSize];
+        auto bucketIndex = m_firstBucketForHash[hash.toInt() % bucketHashSize];
 
         while (bucketIndex) {
             auto* bucketPtr = bucketForIndex(bucketIndex);
@@ -2352,7 +2356,7 @@ private:
     // Returns whether the given item is reachable through its hash
     bool itemReachable(const Item* item) const
     {
-        const uint hash = item->hash().toInt();
+        const auto hash = item->hash();
 
         return walkBucketChain(hash, [=](BucketId, const MyBucket* bucketPtr) {
             return bucketPtr->itemReachable(item, hash);
@@ -2459,7 +2463,7 @@ private:
 
     /// If mustFindBucket is zero, the whole chain is just walked. This is good for debugging for infinite recursion.
     /// @return whether @p mustFindBucket was found
-    bool walkBucketLinks(BucketId checkBucket, uint hash, BucketId mustFindBucket = 0) const
+    bool walkBucketLinks(BucketId checkBucket, HashValue hash, BucketId mustFindBucket = 0) const
     {
         bool found = false;
         while (checkBucket) {
@@ -2474,7 +2478,7 @@ private:
     /// Computes the bucket where the chains opened by the buckets @p mainHead and @p intersectorHead
     /// with hash @p hash meet each other.
     /// @return <predecessor of first shared bucket in mainHead, first shared bucket>
-    QPair<BucketId, BucketId> hashChainIntersection(BucketId mainHead, BucketId intersectorHead, uint hash) const
+    QPair<BucketId, BucketId> hashChainIntersection(BucketId mainHead, BucketId intersectorHead, HashValue hash) const
     {
         BucketId previous{0};
         BucketId current = mainHead;

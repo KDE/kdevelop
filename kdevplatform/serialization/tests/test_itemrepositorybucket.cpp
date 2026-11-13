@@ -39,9 +39,9 @@ private Q_SLOTS:
         bucket.initialize(0);
         TestItemPtr item(createItem(5, ItemRepositoryBucketSize / 2));
         auto index = bucket.index(TestItemRequest(*item), item->itemSize());
-        QCOMPARE_EQ(bucket.findIndex(*item), index);
-        bucket.deleteItem(index, item->hash().toInt(), repository);
-        QCOMPARE_EQ(bucket.findIndex(*item), 0);
+        QCOMPARE_EQ(bucket.findIndex(*item, item->hash()), index);
+        bucket.deleteItem(index, item->hash(), repository);
+        QCOMPARE_EQ(bucket.findIndex(*item, item->hash()), 0);
     }
 
     void testClashes()
@@ -62,12 +62,13 @@ private Q_SLOTS:
         QVERIFY(std::all_of(bucket.m_objectMap + 2, bucket.m_objectMap + Bucket::ObjectMapSize, [](const auto i) {
             return i == 0;
         }));
-        QCOMPARE_EQ(bucket.findIndex(TestItemRequest(*item1, true)), index1);
-        QCOMPARE_EQ(bucket.findIndex(TestItemRequest(*item2, true)), index2);
 
-        bucket.deleteItem(index1, item1->hash().toInt(), repository);
-        QCOMPARE_EQ(bucket.findIndex(TestItemRequest(*item2, true)), index2);
-        QCOMPARE_EQ(bucket.findIndex(TestItemRequest(*item1, true)), 0);
+        QCOMPARE_EQ(bucket.findIndex(TestItemRequest(*item1, true), hash1), index1);
+        QCOMPARE_EQ(bucket.findIndex(TestItemRequest(*item2, true), hash2), index2);
+
+        bucket.deleteItem(index1, item1->hash(), repository);
+        QCOMPARE_EQ(bucket.findIndex(TestItemRequest(*item2, true), hash2), index2);
+        QCOMPARE_EQ(bucket.findIndex(TestItemRequest(*item1, true), hash1), 0);
     }
 };
 
