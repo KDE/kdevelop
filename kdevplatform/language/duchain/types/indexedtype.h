@@ -8,7 +8,7 @@
 #define KDEVPLATFORM_INDEXEDTYPE_H
 
 #include "abstracttype.h"
-
+#include <util/hash.h>
 #include <serialization/referencecounting.h>
 
 namespace KDevelop {
@@ -95,10 +95,7 @@ public:
     }
 
     /// Access the type's hash value. \returns the hash value.
-    uint hash() const
-    {
-        return m_index >> 1;
-    }
+    uint hash() const;
 
     /// Access the type's index. \returns the index.
     uint index() const

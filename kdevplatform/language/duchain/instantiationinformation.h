@@ -8,6 +8,7 @@
 #define KDEVPLATFORM_INSTANTIATIONINFORMATION_H
 
 #include <language/languageexport.h>
+#include <util/hash.h>
 #include "types/abstracttype.h"
 #include "types/indexedtype.h"
 #include "appendedlist.h"
@@ -39,10 +40,7 @@ public:
 
     const InstantiationInformation& information() const;
 
-    uint hash() const
-    {
-        return m_index * 73;
-    }
+    uint hash() const;
 
     //Is always zero for the empty information
     uint index() const

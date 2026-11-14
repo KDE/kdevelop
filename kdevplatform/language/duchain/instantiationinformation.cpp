@@ -23,6 +23,7 @@ QualifiedIdentifier InstantiationInformation::applyToIdentifier(const QualifiedI
     if (id.count() > 1) {
         ret = id;
         ret.pop();
+        // FIXME: information() is not thread-safe!
         if (previousInstantiationInformation.index())
             ret = previousInstantiationInformation.information().applyToIdentifier(ret);
     }
@@ -60,6 +61,7 @@ void InstantiationInformation::addTemplateParameter(const KDevelop::AbstractType
 QString InstantiationInformation::toString(bool local) const
 {
     QString ret;
+    // FIXME: information() is not thread-safe!
     if (previousInstantiationInformation.index() && !local)
         ret = previousInstantiationInformation.information().toString() + QLatin1String("::");
     ret += QLatin1Char('<');
@@ -112,11 +114,16 @@ bool InstantiationInformation::operator==(const InstantiationInformation& rhs) c
 
 uint InstantiationInformation::hash() const
 {
-    HashValue kdevhash(previousInstantiationInformation.index());
+    auto hash = [this]() -> HashValue {
+        if (previousInstantiationInformation.index()) {
+            return HashFromValues(previousInstantiationInformation.hash());
+        }
+        return HashFromValues(0);
+    }();
     FOREACH_FUNCTION(const IndexedType &param, templateParameters) {
-        kdevhash << param.hash();
+        hash << param.hash();
     }
-    return kdevhash;
+    return hash;
 }
 
 using InstantiationInformationRepository
@@ -201,6 +208,15 @@ const InstantiationInformation& IndexedInstantiationInformation::information() c
     // TODO: it's probably unsafe to return the const& here, as the repo won't be locked during access anymore
     return *LockedItemRepository::read<IndexedInstantiationInformation>(
         [index](const InstantiationInformationRepository& repo) { return repo.itemFromIndex(index); });
+}
+
+uint IndexedInstantiationInformation::hash() const
+{
+    auto index = m_index ? m_index : standardInstantiationInformationIndex();
+    return LockedItemRepository::read<IndexedInstantiationInformation>(
+        [index](const InstantiationInformationRepository& repo) {
+            return repo.itemFromIndex(index)->hash();
+        });
 }
 
 IndexedInstantiationInformation InstantiationInformation::indexed() const
