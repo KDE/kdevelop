@@ -38,7 +38,13 @@ public:
     IndexedInstantiationInformation& operator=(const IndexedInstantiationInformation& rhs) noexcept;
     ~IndexedInstantiationInformation();
 
+    // FIXME: this method is not thread safe.
     const InstantiationInformation& information() const;
+
+    /**
+     * @see InstantiationInformation::applyToIdentifier()
+     */
+    QualifiedIdentifier applyToIdentifier(const QualifiedIdentifier& id) const;
 
     uint hash() const;
 

@@ -195,7 +195,7 @@ QualifiedIdentifier DeclarationId::qualifiedIdentifier() const
         QualifiedIdentifier baseIdentifier = m_indirectData.identifier.identifier();
         if (!m_specialization.index())
             return baseIdentifier;
-        return m_specialization.information().applyToIdentifier(baseIdentifier);
+        return m_specialization.applyToIdentifier(baseIdentifier);
     } else {
         Declaration* decl = declaration(nullptr);
         if (decl)

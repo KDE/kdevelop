@@ -17,66 +17,9 @@
 namespace KDevelop {
 DEFINE_LIST_MEMBER_HASH(InstantiationInformation, templateParameters, IndexedType)
 
-QualifiedIdentifier InstantiationInformation::applyToIdentifier(const QualifiedIdentifier& id) const
-{
-    QualifiedIdentifier ret;
-    if (id.count() > 1) {
-        ret = id;
-        ret.pop();
-        // FIXME: information() is not thread-safe!
-        if (previousInstantiationInformation.index())
-            ret = previousInstantiationInformation.information().applyToIdentifier(ret);
-    }
-
-    Identifier lastId(id.last());
-
-    KDevVarLengthArray<IndexedTypeIdentifier> oldTemplateIdentifiers;
-    for (uint a = 0; a < lastId.templateIdentifiersCount(); ++a)
-        oldTemplateIdentifiers.append(lastId.templateIdentifier(a));
-
-    lastId.clearTemplateIdentifiers();
-
-    for (uint a = 0; a < templateParametersSize(); ++a) {
-        if (templateParameters()[a].abstractType()) {
-            lastId.appendTemplateIdentifier(IndexedTypeIdentifier(templateParameters()[a].abstractType()->toString(),
-                                                                  true));
-        } else {
-            lastId.appendTemplateIdentifier(
-                ( uint ) oldTemplateIdentifiers.size() > a ? oldTemplateIdentifiers[a] : IndexedTypeIdentifier());
-        }
-    }
-
-    for (int a = templateParametersSize(); a < oldTemplateIdentifiers.size(); ++a)
-        lastId.appendTemplateIdentifier(oldTemplateIdentifiers[a]);
-
-    ret.push(lastId);
-    return ret;
-}
-
 void InstantiationInformation::addTemplateParameter(const KDevelop::AbstractType::Ptr& type)
 {
     templateParametersList().append(IndexedType(type));
-}
-
-QString InstantiationInformation::toString(bool local) const
-{
-    QString ret;
-    // FIXME: information() is not thread-safe!
-    if (previousInstantiationInformation.index() && !local)
-        ret = previousInstantiationInformation.information().toString() + QLatin1String("::");
-    ret += QLatin1Char('<');
-    QStringList types;
-    types.reserve(templateParametersSize());
-    for (uint a = 0; a < templateParametersSize(); ++a) {
-        if (templateParameters()[a].abstractType())
-            types.append(templateParameters()[a].abstractType()->toString());
-        else
-            // TODO: what should be here instead?
-            types.append(QString());
-    }
-
-    ret += QLatin1Char('<') + types.join(QLatin1String(", ")) + QLatin1Char('>');
-    return ret;
 }
 
 InstantiationInformation::InstantiationInformation() : m_refCount(0)
@@ -157,6 +100,71 @@ void initInstantiationInformationRepository()
     standardInstantiationInformationIndex();
 }
 
+QualifiedIdentifier InstantiationInformation::applyToIdentifier(const QualifiedIdentifier& id) const
+{
+    QualifiedIdentifier ret;
+    if (id.count() > 1) {
+        ret = id;
+        ret.pop();
+        if (previousInstantiationInformation.index()) {
+            auto index = previousInstantiationInformation.index();
+            ret = LockedItemRepository::read<IndexedInstantiationInformation>(
+                [index, &ret](const InstantiationInformationRepository& repo) {
+                    return repo.itemFromIndex(index)->applyToIdentifier(ret);
+                });
+        }
+    }
+
+    Identifier lastId(id.last());
+
+    KDevVarLengthArray<IndexedTypeIdentifier> oldTemplateIdentifiers;
+    for (uint a = 0; a < lastId.templateIdentifiersCount(); ++a)
+        oldTemplateIdentifiers.append(lastId.templateIdentifier(a));
+
+    lastId.clearTemplateIdentifiers();
+
+    for (uint a = 0; a < templateParametersSize(); ++a) {
+        if (templateParameters()[a].abstractType()) {
+            lastId.appendTemplateIdentifier(
+                IndexedTypeIdentifier(templateParameters()[a].abstractType()->toString(), true));
+        } else {
+            lastId.appendTemplateIdentifier((uint)oldTemplateIdentifiers.size() > a ? oldTemplateIdentifiers[a]
+                                                                                    : IndexedTypeIdentifier());
+        }
+    }
+
+    for (int a = templateParametersSize(); a < oldTemplateIdentifiers.size(); ++a)
+        lastId.appendTemplateIdentifier(oldTemplateIdentifiers[a]);
+
+    ret.push(lastId);
+    return ret;
+}
+
+QString InstantiationInformation::toString(bool local) const
+{
+    QString ret;
+    if (previousInstantiationInformation.index() && !local) {
+        auto index = previousInstantiationInformation.index();
+        ret = LockedItemRepository::read<IndexedInstantiationInformation>(
+            [index](const InstantiationInformationRepository& repo) {
+                return repo.itemFromIndex(index)->toString() + QLatin1String("::");
+            });
+    }
+    ret += QLatin1Char('<');
+    QStringList types;
+    types.reserve(templateParametersSize());
+    for (uint a = 0; a < templateParametersSize(); ++a) {
+        if (templateParameters()[a].abstractType())
+            types.append(templateParameters()[a].abstractType()->toString());
+        else
+            // TODO: what should be here instead?
+            types.append(QString());
+    }
+
+    ret += QLatin1Char('<') + types.join(QLatin1String(", ")) + QLatin1Char('>');
+    return ret;
+}
+
 IndexedInstantiationInformation::IndexedInstantiationInformation(uint index) : m_index(index)
 {
     if (m_index == standardInstantiationInformationIndex())
@@ -208,6 +216,15 @@ const InstantiationInformation& IndexedInstantiationInformation::information() c
     // TODO: it's probably unsafe to return the const& here, as the repo won't be locked during access anymore
     return *LockedItemRepository::read<IndexedInstantiationInformation>(
         [index](const InstantiationInformationRepository& repo) { return repo.itemFromIndex(index); });
+}
+
+QualifiedIdentifier IndexedInstantiationInformation::applyToIdentifier(const QualifiedIdentifier& id) const
+{
+    auto index = m_index ? m_index : standardInstantiationInformationIndex();
+    return LockedItemRepository::read<IndexedInstantiationInformation>(
+        [index, &id](const InstantiationInformationRepository& repo) {
+            return repo.itemFromIndex(index)->applyToIdentifier(id);
+        });
 }
 
 uint IndexedInstantiationInformation::hash() const
