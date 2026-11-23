@@ -16,6 +16,8 @@
 #include <type_traits>
 #include <utility>
 
+class QDebug;
+
 namespace KDevelop {
 
 class HashValue;
@@ -253,6 +255,11 @@ public:
         return m_hash;
     }
 };
+
+/**
+ * Prints the hash as 8 hexadecimal characters.
+ */
+KDEVPLATFORMUTIL_EXPORT QDebug operator<<(QDebug debug, const HashValue& p);
 
 /**
  * Compute a hash value from multiple values.

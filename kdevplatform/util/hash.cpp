@@ -4,6 +4,7 @@
     SPDX-License-Identifier: LGPL-2.1-or-later
 */
 #include "hash.h"
+#include <QDebug>
 
 namespace KDevelop {
 
@@ -54,5 +55,11 @@ std::uint32_t HashValue::hashRange(const void* data, std::size_t size) noexcept
 {
     // Murmur3 32-Bit hash, with finalization.
     return hashFinalize(hashProcess(data, size, InitialSeed), size);
+}
+
+QDebug operator<<(QDebug d, const HashValue& p)
+{
+    QDebugStateSaver saver(d);
+    return d.noquote() << QStringLiteral("%1").arg(p.toInt(), 8, 16, QLatin1Char('0'));
 }
 }

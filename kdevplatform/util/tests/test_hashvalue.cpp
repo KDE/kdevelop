@@ -85,6 +85,7 @@ void TestHashValue::testHashValues()
     // move assignable (same as copy..)
     h = std::move(h2);
     std::array<test1*, 2> ptrs;
+    qDebug() << h4;
     // Illegal, compiler errors:
     //HashValue nodefault;
     // Cannot hash:
