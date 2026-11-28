@@ -564,7 +564,7 @@ DeclarationId Declaration::id(bool forceDirect) const
 {
     ENSURE_CAN_READ
     if (inSymbolTable() && !forceDirect && !alwaysForceDirect())
-        return DeclarationId(qualifiedIdentifier(), additionalIdentity().toInt(), specialization());
+        return DeclarationId(qualifiedIdentifier(), additionalIdentity(), specialization());
     else
         return DeclarationId(IndexedDeclaration(const_cast<Declaration*>(this)), specialization());
 }

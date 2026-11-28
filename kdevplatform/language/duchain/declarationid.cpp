@@ -16,7 +16,7 @@
 #include <util/convenientfreelist.h>
 
 namespace KDevelop {
-DeclarationId::DeclarationId(const IndexedQualifiedIdentifier& id, uint additionalId,
+DeclarationId::DeclarationId(const IndexedQualifiedIdentifier& id, HashValue additionalId,
                              const IndexedInstantiationInformation& specialization)
     : m_indirectData{id, additionalId}
     , m_isDirect(false)
@@ -37,9 +37,9 @@ DeclarationId::DeclarationId(const DeclarationId& rhs)
     , m_specialization(rhs.m_specialization)
 {
     if (!m_isDirect) {
-        // IndexedQualifiedIdentifier doesn't like zero-initialization...
-        new (&m_indirectData.identifier) IndexedQualifiedIdentifier(rhs.m_indirectData.identifier);
-        m_indirectData.additionalIdentity = rhs.m_indirectData.additionalIdentity;
+        // make the m_indirectData the active union member.
+        // the IndexedQualifiedIdentifier::operator= doesn't work here, so use placement new.
+        new (&m_indirectData) Indirect{rhs.m_indirectData.identifier, rhs.m_indirectData.additionalIdentity};
     } else {
         m_directData = rhs.m_directData;
     }
@@ -57,13 +57,21 @@ DeclarationId& DeclarationId::operator=(const DeclarationId& rhs)
     if (&rhs == this)
         return *this;
 
-    m_isDirect = rhs.m_isDirect;
     m_specialization = rhs.m_specialization;
-    if (!m_isDirect) {
+    if (!m_isDirect && !rhs.m_isDirect) {
         m_indirectData = rhs.m_indirectData;
+    } else if (!m_isDirect && rhs.m_isDirect) {
+        // m_directData is not the active union member, destroy m_indirectData first.
+        m_indirectData.~Indirect();
+        m_directData = rhs.m_directData;
+    } else if (m_isDirect && !rhs.m_isDirect) {
+        // m_indirectData is not active union member, use placement new to construct it.
+        m_directData.~IndexedDeclaration();
+        new (&m_indirectData) Indirect{rhs.m_indirectData.identifier, rhs.m_indirectData.additionalIdentity};
     } else {
         m_directData = rhs.m_directData;
     }
+    m_isDirect = rhs.m_isDirect;
     return *this;
 }
 
@@ -92,7 +100,7 @@ KDevVarLengthArray<Declaration*> DeclarationId::declarations(const TopDUContext*
 
         auto visitDeclaration = [&](const IndexedDeclaration& indexedDecl) {
             auto decl = indexedDecl.data();
-            if (decl && m_indirectData.additionalIdentity == decl->additionalIdentity().toInt()) {
+            if (decl && m_indirectData.additionalIdentity == decl->additionalIdentity()) {
                 // Hit
                 ret.append(decl);
             }
@@ -143,7 +151,7 @@ Declaration* DeclarationId::declaration(const TopDUContext* top, bool instantiat
 
         auto visitDeclaration = [&](const IndexedDeclaration& indexedDecl) {
             auto decl = indexedDecl.data();
-            if (decl && m_indirectData.additionalIdentity == decl->additionalIdentity().toInt()) {
+            if (decl && m_indirectData.additionalIdentity == decl->additionalIdentity()) {
                 // Hit
                 ret = decl;
                 if (!ret->isForwardDeclaration()) {

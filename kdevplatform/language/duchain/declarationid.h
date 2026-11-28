@@ -27,7 +27,7 @@ class TopDUContext;
  *
  * There are two forms of DeclarationId, one indirect and one direct.  The direct form
  * holds a reference to the Declaration instance, whereas the indirect form stores the qualified
- * identifier and an additional index to disambiguate instances of multiple declarations with the same
+ * identifier and an additional hash to disambiguate instances of multiple declarations with the same
  * identifier.
  *
  * Both forms also have a specialization index. It can be used in a language-specific way to pick other
@@ -44,11 +44,11 @@ public:
      * have a direct reference to the Declaration, but will look it up as needed.
      *
      * \param id Identifier for this declaration id.
-     * \param additionalId Additional index to disambiguate
+     * \param additionalId Hash to disambiguate
      * \param specialization Specialization index (see class documentation).
      */
     explicit DeclarationId(const IndexedQualifiedIdentifier& id = IndexedQualifiedIdentifier(),
-                           uint additionalId = 0,
+                           HashValue additionalId = HashFromValues{0},
                            const IndexedInstantiationInformation& specialization = IndexedInstantiationInformation());
 
     /**
@@ -117,7 +117,7 @@ public:
         if (m_isDirect)
             return HashFromValues(m_directData.hash(), m_specialization.index());
         else
-            return HashFromValues(m_indirectData.identifier.index(), m_indirectData.additionalIdentity,
+            return HashFromValues(m_indirectData.additionalIdentity, m_indirectData.identifier.index(),
                                   m_specialization.index());
     }
 
@@ -174,7 +174,7 @@ private:
     {
         IndexedQualifiedIdentifier identifier;
         /// Hash from signature, or similar. Used to disambiguate multiple declarations of the same name.
-        uint additionalIdentity;
+        HashValue additionalIdentity;
 
         Indirect& operator=(const Indirect& rhs) = default;
     };
