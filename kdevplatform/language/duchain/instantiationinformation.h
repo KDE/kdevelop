@@ -84,7 +84,7 @@ public:
 
     bool isValid() const
     {
-        return previousInstantiationInformation.index() || templateParametersSize();
+        return surroundingContext.index() || templateParametersSize();
     }
 
     bool persistent() const
@@ -120,7 +120,11 @@ public:
     /**
      * Instantiation-information for the surrounding context(see IndexedInstantiationInformation).
      */
-    IndexedInstantiationInformation previousInstantiationInformation;
+    IndexedInstantiationInformation surroundingContext;
+    /**
+     * Cached hash of surroundingContext.
+     */
+    HashValue surroundingContextHash;
 
     START_APPENDED_LISTS(InstantiationInformation)
 

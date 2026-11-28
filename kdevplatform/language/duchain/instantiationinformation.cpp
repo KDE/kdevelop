@@ -22,14 +22,17 @@ void InstantiationInformation::addTemplateParameter(const KDevelop::AbstractType
     templateParametersList().append(IndexedType(type));
 }
 
-InstantiationInformation::InstantiationInformation() : m_refCount(0)
+InstantiationInformation::InstantiationInformation()
+    : surroundingContextHash(0) // "standardInstantiationInformation().hash()"
+    , m_refCount(0)
 {
     initializeAppendedLists();
 }
 
 InstantiationInformation::InstantiationInformation(const InstantiationInformation& rhs,
-                                                   bool dynamic) : previousInstantiationInformation(
-        rhs.previousInstantiationInformation)
+                                                   bool dynamic)
+    : surroundingContext(rhs.surroundingContext)
+    , surroundingContextHash(rhs.surroundingContext.index() ? rhs.surroundingContext.hash() : HashFromValues{0})
     , m_refCount(0)
 {
     initializeAppendedLists(dynamic);
@@ -43,26 +46,22 @@ InstantiationInformation::~InstantiationInformation()
 
 InstantiationInformation& InstantiationInformation::operator=(const InstantiationInformation& rhs)
 {
-    previousInstantiationInformation = rhs.previousInstantiationInformation;
+    surroundingContext = rhs.surroundingContext;
+    surroundingContextHash = rhs.surroundingContext.index() ? rhs.surroundingContext.hash() : HashFromValues{0};
     copyListsFrom(rhs);
     return *this;
 }
 
 bool InstantiationInformation::operator==(const InstantiationInformation& rhs) const
 {
-    if (!(previousInstantiationInformation == rhs.previousInstantiationInformation))
+    if (!(surroundingContext == rhs.surroundingContext))
         return false;
     return listsEqual(rhs);
 }
 
 HashValue InstantiationInformation::hash() const
 {
-    auto hash = [this]() -> HashValue {
-        if (previousInstantiationInformation.index()) {
-            return previousInstantiationInformation.hash();
-        }
-        return HashFromValues(0);
-    }();
+    auto hash = surroundingContextHash;
     FOREACH_FUNCTION(const IndexedType &param, templateParameters) {
         hash << param.hash();
     }
@@ -88,6 +87,8 @@ class ItemRepositoryFor<IndexedInstantiationInformation>
 
 uint standardInstantiationInformationIndex()
 {
+    // the idx initialization here relies on the ctor and the assignment operator
+    // not calling hash() as it would dead-lock otherwise.
     static uint idx = LockedItemRepository::write<IndexedInstantiationInformation>(
         [standardInstantiationInformation = InstantiationInformation()](InstantiationInformationRepository& repo) {
             return repo.index(standardInstantiationInformation);
@@ -106,8 +107,8 @@ QualifiedIdentifier InstantiationInformation::applyToIdentifier(const QualifiedI
     if (id.count() > 1) {
         ret = id;
         ret.pop();
-        if (previousInstantiationInformation.index()) {
-            auto index = previousInstantiationInformation.index();
+        if (surroundingContext.index()) {
+            auto index = surroundingContext.index();
             ret = LockedItemRepository::read<IndexedInstantiationInformation>(
                 [index, &ret](const InstantiationInformationRepository& repo) {
                     return repo.itemFromIndex(index)->applyToIdentifier(ret);
@@ -143,8 +144,8 @@ QualifiedIdentifier InstantiationInformation::applyToIdentifier(const QualifiedI
 QString InstantiationInformation::toString(bool local) const
 {
     QString ret;
-    if (previousInstantiationInformation.index() && !local) {
-        auto index = previousInstantiationInformation.index();
+    if (surroundingContext.index() && !local) {
+        auto index = surroundingContext.index();
         ret = LockedItemRepository::read<IndexedInstantiationInformation>(
             [index](const InstantiationInformationRepository& repo) {
                 return repo.itemFromIndex(index)->toString() + QLatin1String("::");
