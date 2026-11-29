@@ -167,6 +167,7 @@ QStringList mimeTypesList()
         QStringLiteral("text/vnd.nvidia.cuda.chdr"),
         QStringLiteral("text/x-csrc"),
         QStringLiteral("text/x-c++src"),
+        QStringLiteral("text/x-c++mod"),
         QStringLiteral("text/vnd.nvidia.cuda.csrc"),
         QStringLiteral("text/x-objcsrc")
     };

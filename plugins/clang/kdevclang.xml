@@ -78,4 +78,13 @@
         <sub-class-of type="text/x-c++hdr"/>
         <glob pattern="*.cuh"/>
     </mime-type>
+
+    <mime-type type="text/x-c++mod">
+        <comment>C++20 module source code</comment>
+        <sub-class-of type="text/x-c++src"/>
+        <glob pattern="*.cppm"/>
+        <glob pattern="*.ixx"/>
+        <glob pattern="*.mxx"/>
+        <glob pattern="*.cxxm"/>
+    </mime-type>
 </mime-info>
