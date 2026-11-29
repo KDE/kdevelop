@@ -24,8 +24,10 @@
 #include "../duchain/clangmoduleprecompilejob.h"
 #include "../duchain/clangmodulerepository.h"
 #include "../duchain/clangmodulescanner.h"
+#include "../duchain/documentfinderhelpers.h"
 #include "../duchain/parsesession.h"
 #include "../clangsettings/clangsettingsmanager.h"
+#include <QMimeDatabase>
 #include <ThreadWeaver/DependencyPolicy>
 #include <ThreadWeaver/Queue>
 
@@ -975,6 +977,22 @@ void TestModules::testDependencyScanner()
     QVERIFY(scanner.createDependencyScanJob(indexedConsumer));
 
     ClangModule::clearModules();
+}
+
+void TestModules::testModuleMimeTypes()
+{
+    QVERIFY(ClangHelpers::isSource(QStringLiteral("hello.cppm")));
+    QVERIFY(ClangHelpers::isSource(QStringLiteral("hello.ixx")));
+    QVERIFY(ClangHelpers::isSource(QStringLiteral("hello.mxx")));
+    QVERIFY(ClangHelpers::isSource(QStringLiteral("hello.cxxm")));
+
+    QVERIFY(DocumentFinderHelpers::mimeTypesList().contains(QStringLiteral("text/x-c++mod")));
+
+    QMimeDatabase db;
+    const QMimeType cppmMime = db.mimeTypeForFile(QStringLiteral("hello.cppm"), QMimeDatabase::MatchExtension);
+    if (cppmMime.name() == QLatin1String("text/x-c++mod")) {
+        QVERIFY(cppmMime.inherits(QStringLiteral("text/x-c++src")));
+    }
 }
 
 void TestModules::testParseModulesEndToEnd()
