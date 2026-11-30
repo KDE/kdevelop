@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:12+0000\n"
-"PO-Revision-Date: 2026-11-01 06:50+0100\n"
+"PO-Revision-Date: 2026-11-29 19:10+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -5287,7 +5287,7 @@ msgstr "Dodaj to datoteko v trenutni delovni nabor"
 #, kde-format
 msgctxt "@action:button"
 msgid "Stash"
-msgstr "Zaloga"
+msgstr "Skrivališče"
 
 #: shell/workingsets/workingsettooltipwidget.cpp:320
 #, kde-format

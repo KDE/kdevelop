@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-04-24 00:42+0000\n"
-"PO-Revision-Date: 2025-09-11 06:56+0200\n"
+"PO-Revision-Date: 2026-11-29 19:20+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
-"X-Generator: Poedit 3.7\n"
+"X-Generator: Poedit 3.10\n"
 
 #: committoolview.cpp:200 committoolview.cpp:201
 #, kde-format
@@ -224,25 +224,25 @@ msgstr "Ponovno osnuj"
 #, kde-format
 msgctxt "@title:menu"
 msgid "Git Stashes"
-msgstr "Zaloge Gita"
+msgstr "Skrivališča Gita"
 
 #: gitplugin.cpp:258
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Stash Manager"
-msgstr "Upravljalnik zalog"
+msgstr "Upravljalnik skrivališč"
 
 #: gitplugin.cpp:259
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Push Stash"
-msgstr "Objavi zalogo"
+msgstr "Objavi skrivališče"
 
 #: gitplugin.cpp:260
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Pop Stash"
-msgstr "Izvedi \"pop\" zaloge"
+msgstr "Dvigni skrivališče"
 
 #: gitplugin.cpp:385 gitplugin.cpp:396
 #, kde-format
@@ -291,13 +291,14 @@ msgstr "Ni datotek za odstraniti"
 #, kde-format
 msgid "There are pending changes, do you want to stash them first?"
 msgstr ""
-"Obstajajo čakajoče spremembe, ali jih želite najprej prestaviti v zalogo?"
+"Obstajajo čakajoče spremembe, ali jih želite najprej prestaviti v "
+"skrivališče?"
 
 #: gitplugin.cpp:903
 #, kde-format
 msgctxt "@action:button"
 msgid "Stash"
-msgstr "Stash"
+msgstr "Skrivališče"
 
 #: gitplugin.cpp:904
 #, kde-format
@@ -603,12 +604,12 @@ msgstr "Prosimo, da pred objavo priredite nekaj sprememb."
 #, kde-format
 msgctxt "@title:window"
 msgid "Stash Manager"
-msgstr "Upravljalnik zalog"
+msgstr "Upravljalnik skrivališč"
 
 #: stashmanagerdialog.cpp:120
 #, kde-format
 msgid "Are you sure you want to drop the stash '%1'?"
-msgstr "Ali resnično želite opustiti zalogo »%1«?"
+msgstr "Ali resnično želite opustiti skrivališče '%1'?"
 
 #. i18n: ectx: property (text), widget (QPushButton, drop)
 #: stashmanagerdialog.cpp:121 stashmanagerdialog.ui:26
@@ -621,7 +622,7 @@ msgstr "Opusti"
 #, kde-format
 msgctxt "@title:window"
 msgid "Git Stash"
-msgstr "Zaloge Gita"
+msgstr "Skrivališče Gita"
 
 #: stashmanagerdialog.cpp:130
 #, kde-format
@@ -645,14 +646,14 @@ msgstr "%1 ustvarjeno ob %2"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove the selected stash"
-msgstr "Odstrani izbrano zalogo"
+msgstr "Odstrani izbrano skrivališče"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, pop)
 #: stashmanagerdialog.ui:36
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Apply stash's patch and drop the stash"
-msgstr "Uveljavi popravek zaloge in opusti zalogo"
+msgstr "Uveljavi popravek skrivališča in opusti skrivališče"
 
 #. i18n: ectx: property (text), widget (QPushButton, pop)
 #: stashmanagerdialog.ui:39
@@ -666,7 +667,7 @@ msgstr "Pop"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the content of the stash"
-msgstr "Prikaži vsebino zaloge"
+msgstr "Prikaži vsebino skrivališča"
 
 #. i18n: ectx: property (text), widget (QPushButton, show)
 #: stashmanagerdialog.ui:52
@@ -680,7 +681,7 @@ msgstr "Pokaži"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Apply stash's patch"
-msgstr "Uveljavi popravek zaloge"
+msgstr "Uveljavi popravek skrivališča"
 
 #. i18n: ectx: property (text), widget (QPushButton, apply)
 #: stashmanagerdialog.ui:85
@@ -694,7 +695,7 @@ msgstr "Uveljavi"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Create a new branch and apply the stash there, then drop the stash"
-msgstr "Ustvari novo vejo, tam uveljavi zalogo, nato jo opusti"
+msgstr "Ustvari novo vejo, tam uveljavi skrivališče, nato ga opusti"
 
 #. i18n: ectx: property (text), widget (QPushButton, branch)
 #: stashmanagerdialog.ui:111
