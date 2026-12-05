@@ -1934,7 +1934,7 @@ void foo()
 ></keycombo
 ></entry>
     <entry
->Tez Dosya Aç: Bir dosya adının bir kısmını girin ve geçerli oturumun projelerinin dizin ağaçlarında diziyle eşleşen tüm dosyalar arasından seçim yapın; dosya daha sonra açılacaktır.</entry>
+>Tez Dosya Aç: Bir dosya adının bir kısmını girin ve geçerli oturumun projelerinin dizin ağaçlarında dizgeyle eşleşen tüm dosyalar arasından seçim yapın; dosya daha sonra açılacaktır.</entry>
   </row>
   <row>
     <entry
