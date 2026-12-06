@@ -727,7 +727,7 @@ double bar ()
 ></listitem>
 <listitem
 ><para
->Bu renklendirmeye ek olarak, &kate;’den bilindiği gibi normal düzenleyici sözdizim vurgulaması uygulanacaktır. Bir çakışma olması durumunda &kdevelop; yazılımının anlamsal vurgulaması her zaman düzenleyici vurgulamasını geçersiz kılacaktır.</para
+>Bu renklendirmeye ek olarak, &kate;’den bilindiği gibi normal düzenleyici söz dizimi vurgulaması uygulanacaktır. Bir çakışma olması durumunda &kdevelop; yazılımının anlamsal vurgulaması her zaman düzenleyici vurgulamasını geçersiz kılacaktır.</para
 ></listitem>
 </itemizedlist>
 </sect2>
@@ -2455,7 +2455,7 @@ void foo()
 >Bireysel Makefile hedeflerini yapmak</title>
 <para
 >Proje görünümünün üst kısmında, bir proje için diyelim ki belirli bir Makefile hedefini çalıştırmak istediğiniz proje için alt ağacı genişletin. Bu size (i) bu proje altındaki dizinler, (ii) bu proje için üst düzey dizindeki dosyalar, (iii) &kdevelop; yazılımının tanımlayabileceği Makefile hedefleri için simgeler verecektir. Bu kategoriler sağdaki resimde gösterilmektedir. Unutmayın ki &kdevelop;, <emphasis
->Makefile sözdizimini belirli bir dereceye kadar anlar</emphasis
+>Makefile söz dizimini belirli bir dereceye kadar anlar</emphasis
 > ve bu nedenle size bu Makefile içinde tanımlanan hedefleri sunabilir (ancak hedefler oluşturulmuşsa veya örtükse bu anlayışın sınırları vardır).</para>
 <para>
 <screenshot>
