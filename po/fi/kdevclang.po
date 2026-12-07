@@ -1,13 +1,13 @@
-# Copyright (C) YEAR This file is copyright:
+# Copyright (C) 2026 This file is copyright:
 # This file is distributed under the same license as the kdevelop package.
-# Tommi Nieminen <translator@legisign.org>, 2022.
+# SPDX-FileCopyrightText: 2022, 2026 Tommi Nieminen <translator@legisign.org>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: kdevelop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-04 01:01+0000\n"
-"PO-Revision-Date: 2022-08-19 14:42+0300\n"
+"PO-Revision-Date: 2026-11-26 11:58+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -15,18 +15,19 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 25.04.0\n"
 
 #: clangsettings/sessionsettings/sessionsettings.cpp:24
 #, kde-format
 msgctxt "@title:tab"
 msgid "C/C++ Helpers"
-msgstr ""
+msgstr "C/C++-avustajat"
 
 #: clangsettings/sessionsettings/sessionsettings.cpp:29
 #, kde-format
 msgctxt "@title:tab"
 msgid "Configure C/C++ Helpers"
-msgstr ""
+msgstr "C/C++-avustajien asetukset"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_4)
 #: clangsettings/sessionsettings/sessionsettings.ui:29
@@ -43,34 +44,36 @@ msgid ""
 "If disabled, macros will not be included in the code completion results. "
 "This can improve the responsiveness of code completion in some cases."
 msgstr ""
+"Jos on poissa käytöstä, makroja ei sisällytetä koodintäydennystuloksiin. "
+"Tämä voi joskus parantaa täydennyksen reagoivuutta."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_macros)
 #: clangsettings/sessionsettings/sessionsettings.ui:38
 #, kde-format
 msgctxt "@option:check"
 msgid "Add macros to code completion"
-msgstr ""
+msgstr "Lisää koodintäydennykseen makrot"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_lookAhead)
 #: clangsettings/sessionsettings/sessionsettings.ui:51
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable Look-ahead code completion"
-msgstr ""
+msgstr "Käytä etsivää koodintäydennystä"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
 #: clangsettings/sessionsettings/sessionsettings.ui:64
 #, kde-format
 msgctxt "@title:group"
 msgid "Assistants"
-msgstr ""
+msgstr "Avustajat"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_forwardDeclare)
 #: clangsettings/sessionsettings/sessionsettings.ui:70
 #, kde-format
 msgctxt "@option:check"
 msgid "Forward declare assistant"
-msgstr ""
+msgstr "Esittelyn edennysavustaja"
 
 #: clangsupport.cpp:171
 #, kde-format
@@ -80,6 +83,10 @@ msgid ""
 "this.\n"
 "See also: https://bugs.kde.org/show_bug.cgi?id=393779"
 msgstr ""
+"Clangin sisään rakennettu sisällytys ”%1” on virheellinen (cpuid.h-otsake "
+"puuttuu).\n"
+"Tämän korjaamiseksi koeta asettaa KDEV_CLANG_BUILTIN_DIR-ympäristömuuttuja.\n"
+"Ks. myös: https://bugs.kde.org/show_bug.cgi?id=393779"
 
 #: clangsupport.cpp:281
 #, kde-format
@@ -96,27 +103,27 @@ msgstr "Siirrä lähteeseen"
 #: codecompletion/context.cpp:149
 #, kde-format
 msgid "Override %1"
-msgstr ""
+msgstr "Korvaa %1"
 
 #: codecompletion/context.cpp:352
 #, kde-format
 msgid "Implement %1"
-msgstr ""
+msgstr "Toteuta %1"
 
 #: codecompletion/context.cpp:1416
 #, kde-format
 msgid "Special"
-msgstr ""
+msgstr "Erityiset"
 
 #: codecompletion/context.cpp:1417
 #, kde-format
 msgid "Look-ahead Matches"
-msgstr ""
+msgstr "Hakuosumat"
 
 #: codecompletion/context.cpp:1418
 #, kde-format
 msgid "Builtin"
-msgstr ""
+msgstr "Sisään rakennettu"
 
 #: codecompletion/context.cpp:1419
 #, kde-format
@@ -126,17 +133,17 @@ msgstr "Makrot"
 #: codecompletion/context.cpp:1464
 #, kde-format
 msgid "Abstract Override"
-msgstr ""
+msgstr "Abstrakti korvaus"
 
 #: codecompletion/context.cpp:1465
 #, kde-format
 msgid "Virtual Override"
-msgstr ""
+msgstr "Virtuaalinen korvaus"
 
 #: codecompletion/context.cpp:1480
 #, kde-format
 msgid "Implement Function"
-msgstr ""
+msgstr "Toteuta funktio"
 
 #: codegen/adaptsignatureaction.cpp:51
 #, kde-format
@@ -193,7 +200,7 @@ msgstr "Kohdistimen kohdalla ei ole esittelyä"
 #: codegen/clangrefactoring.cpp:145
 #, kde-format
 msgid "No source file available for %1."
-msgstr ""
+msgstr "%1: ei lähdettä saatavilla."
 
 #: codegen/clangrefactoring.cpp:157
 #, kde-format
@@ -203,12 +210,12 @@ msgstr ""
 #: codegen/clangrefactoring.cpp:161
 #, kde-format
 msgid "Declaration lost while updating."
-msgstr ""
+msgstr "Esittely hukkui päivitettäessä."
 
 #: codegen/clangrefactoring.cpp:167
 #, kde-format
 msgid "Cannot create definition for this declaration."
-msgstr ""
+msgstr "Tälle esittelylle ei voi luoda määritelmää."
 
 #: codegen/clangrefactoring.cpp:174
 #, kde-format
@@ -223,12 +230,12 @@ msgstr "Lisäys epäonnistui"
 #: codegen/clangrefactoring.cpp:211 codegen/clangrefactoring.cpp:219
 #, kde-format
 msgid "Applying changes failed: %1"
-msgstr ""
+msgstr "Muutosten käyttöönotto epäonnistui: %1"
 
 #: duchain/clangproblem.cpp:204
 #, kde-format
 msgid "Fix-it Hints"
-msgstr ""
+msgstr "Korjaamisvihjeet"
 
 #: duchain/clangproblem.cpp:246
 #, kde-format
@@ -271,7 +278,7 @@ msgctxt ""
 "%1: macro type, i.e.: 'Function macro' or just 'Macro'%2: the macro name and "
 "arguments"
 msgid "%1: %2"
-msgstr ""
+msgstr "%1: %2"
 
 #: duchain/macronavigationcontext.cpp:65
 #, kde-format
@@ -287,7 +294,7 @@ msgstr "Makro"
 #, kde-format
 msgctxt "%1: the link to the definition"
 msgid "Defined in: %1"
-msgstr ""
+msgstr "Missä määritelty: %1"
 
 #: duchain/macronavigationcontext.cpp:72
 #, kde-format
@@ -297,7 +304,7 @@ msgstr "Näytä käytöt"
 #: duchain/macronavigationcontext.cpp:75
 #, kde-format
 msgid "Body: "
-msgstr ""
+msgstr "Runko: "
 
 #: duchain/missingincludepathproblem.cpp:35
 #, kde-format
@@ -312,7 +319,7 @@ msgstr "Avaa projekti"
 #: duchain/parsesession.cpp:575
 #, kde-format
 msgid "Requested here: %1"
-msgstr ""
+msgstr "Pyydetty täällä: %1"
 
 #: duchain/parsesession.cpp:616
 #, kde-format
@@ -339,12 +346,12 @@ msgstr "Lisää ”%1”"
 #: duchain/unknowndeclarationproblem.cpp:434
 #, kde-format
 msgid "Forward declare as 'class'"
-msgstr ""
+msgstr "Edennä esittely ”class”ina"
 
 #: duchain/unknowndeclarationproblem.cpp:441
 #, kde-format
 msgid "Forward declare as 'struct'"
-msgstr ""
+msgstr "Edennä esittely ”struct”ina"
 
 #: util/clangutils.cpp:191
 #, kde-format

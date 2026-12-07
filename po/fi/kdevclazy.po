@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kdevelop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-08-07 00:43+0000\n"
-"PO-Revision-Date: 2026-10-30 12:30+0200\n"
+"PO-Revision-Date: 2026-11-26 12:05+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -50,13 +50,15 @@ msgstr "Taso 3"
 #, kde-format
 msgctxt "@item level of checks"
 msgid "Manual Level"
-msgstr ""
+msgstr "Oma taso"
 
 #: checksdb.cpp:37
 #, kde-format
 msgid ""
 "Very stable checks, 99.99% safe, mostly no false-positives, very desirable."
 msgstr ""
+"Hyvin vakaat tarkistukset, 99,99-prosenttisen turvallinen, enimmäkseen ei "
+"vääriä positiivisia, hyvin toivottava."
 
 #: checksdb.cpp:40
 #, kde-format
@@ -64,6 +66,8 @@ msgid ""
 "The default level. Very similar to level 0, slightly more false-positives "
 "but very few."
 msgstr ""
+"Oletustaso. Muistuttaa paljon tasoa 0, hieman enemmän mutta silti vähän "
+"vääriä positiivisia."
 
 #: checksdb.cpp:43
 #, kde-format
@@ -71,11 +75,13 @@ msgid ""
 "Also very few false-positives, but contains noisy checks which not everyone "
 "agree should be default."
 msgstr ""
+"Myös hyvin vähän vääriä positiivisia, mutta mukana äänekkäitä tarkistuksia, "
+"joita kaikki eivät toivo oletukseksi."
 
 #: checksdb.cpp:46
 #, kde-format
 msgid "Contains checks with high rate of false-positives."
-msgstr ""
+msgstr "Sisältää tarkistuksia, jotka tuottavat paljon vääriä positiivisia."
 
 #: checksdb.cpp:49
 #, kde-format
@@ -83,6 +89,9 @@ msgid ""
 "Checks here need to be enabled explicitly, as they don't belong to any "
 "level. Checks here are very stable and have very few false-positives."
 msgstr ""
+"Nämä tarkistukset on otettava käyttöön eksplisiittisesti, koska ne eivät "
+"kuulu millekään tasolle. Tarkistukset ovat hyvin vakaita ja tuottavat vähän "
+"vääriä positiivisia."
 
 #: checksdb.cpp:54
 #, kde-format
@@ -90,12 +99,14 @@ msgid ""
 "Unable to load Clazy checks information from '%1'. Please check your "
 "settings."
 msgstr ""
+"Clazyn tarkistustiedon lataaminen lähteestä ”%1” on mahdotonta. Tarkista "
+"asetukset."
 
 #: config/checksetmanagewidget.cpp:89
 #, kde-format
 msgctxt "@title:window"
 msgid "Enter Name of New Check Set"
-msgstr ""
+msgstr "Anna uudelle tarkistusjoukolle nimi"
 
 #: config/checksetmanagewidget.cpp:95
 #, kde-format
@@ -204,7 +215,7 @@ msgstr "Etsi…"
 #, kde-format
 msgctxt "@option:check"
 msgid "Break lines"
-msgstr ""
+msgstr "Katkaisurivit"
 
 #: config/globalconfigpage.cpp:28
 #, kde-format
@@ -354,13 +365,15 @@ msgctxt "@info:tooltip"
 msgid ""
 "For running clazy on Qt itself, optional, but honors specific guidelines."
 msgstr ""
+"Clazyn suorittamiseksi Qt:lle itselleen, vapaaehtoista mutta kunnioittaa "
+"määräohjeita."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_qtDeveloper)
 #: config/projectconfigpage.ui:101
 #, kde-format
 msgctxt "@option:check"
 msgid "Qt developer"
-msgstr ""
+msgstr "Qt-kehittäjä"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_visitImplicitCode)
 #: config/projectconfigpage.ui:109
@@ -377,7 +390,7 @@ msgstr ""
 #, kde-format
 msgctxt "@option:check"
 msgid "Visit implicit code"
-msgstr ""
+msgstr "Käy implisiittisessä koodissa"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_ignoreIncludedFiles)
 #: config/projectconfigpage.ui:129
@@ -388,13 +401,15 @@ msgid ""
 "includes.\n"
 "Useful for performance reasons."
 msgstr ""
+"Näytä varoitukset vain käännettävästä tiedostosta ja sivuuta sisällytetyt.\n"
+"Hyvä suorituskykysyistä."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ignoreIncludedFiles)
 #: config/projectconfigpage.ui:132
 #, kde-format
 msgctxt "@option:check"
 msgid "Ignore included files"
-msgstr ""
+msgstr "Sivuuta sisällytetyt tiedostot"
 
 #. i18n: ectx: property (text), widget (QLabel, headerFilterLabel)
 #: config/projectconfigpage.ui:141
@@ -412,20 +427,23 @@ msgid ""
 "from.\n"
 "Diagnostics from the main file of each translation unit are always displayed."
 msgstr ""
+"Niiden otsakkeiden nimiä vastaava säännöllinen lauseke, joista diagnostiikka "
+"tulostetaan.\n"
+"Kunkin käännösyksikön päätiedoston diagnostiikka näytetään aina."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_enableAllFixits)
 #: config/projectconfigpage.ui:172
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable all fix-its"
-msgstr ""
+msgstr "Käytä kaikkia korjauksia"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_noInplaceFixits)
 #: config/projectconfigpage.ui:179
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Fix-its will be applied to a separate file (for unit-test use only)."
-msgstr ""
+msgstr "Korjaukset tehdään erilliseen tiedostoon (vain yksikkötestikäyttöön)."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_noInplaceFixits)
 #: config/projectconfigpage.ui:182
@@ -443,6 +461,10 @@ msgid ""
 "parallel checking, which can lead to multiple fix-it applying for header "
 "files."
 msgstr ""
+"Varmuuskopioi koodisi ennen korjausten käyttöönottoa. Tulos on parempi myös, "
+"jos poistat\n"
+"rinnakkaistarkistuksen käytöstä, koska se voi otsaketiedostoissa johtaa "
+"moniin korjauksiin."
 
 #. i18n: ectx: attribute (title), widget (QWidget, extraTab)
 #: config/projectconfigpage.ui:209
