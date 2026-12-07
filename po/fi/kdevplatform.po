@@ -1,7 +1,7 @@
 # Copyright © 2011, 2012 This_file_is_part_of_KDE
 # This file is distributed under the same license as the kdevplatform package.
 # Lasse Liehu <lasse.liehu@gmail.com>, 2011, 2012, 2013, 2014, 2015, 2016, 2019.
-# SPDX-FileCopyrightText: 2024 Tommi Nieminen <translator@legisign.org>
+# SPDX-FileCopyrightText: 2024, 2026 Tommi Nieminen <translator@legisign.org>
 #
 # KDE Finnish translation sprint participants:
 # Author: Artnay
@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: kdevplatform\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:12+0000\n"
-"PO-Revision-Date: 2024-11-15 18:23+0200\n"
+"PO-Revision-Date: 2026-11-26 13:44+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -20,17 +20,17 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 23.08.5\n"
+"X-Generator: Lokalize 25.04.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Lasse Liehu"
+msgstr "Lasse Liehu, Tommi Nieminen"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "lasse.liehu@gmail.com"
+msgstr "lasse.liehu@gmail.com, translator@legisign.org"
 
 #: debugger/breakpoint/breakpoint.cpp:195
 #, kde-format
@@ -197,6 +197,8 @@ msgid ""
 "A breakpoint cannot be added to an untitled document. Please save the "
 "document first."
 msgstr ""
+"Katkaisupistettä ei voi lisätä nimettömään tiedostoon. Tallenna tiedosto "
+"ensin."
 
 #: debugger/breakpoint/breakpointwidget.cpp:59
 #, kde-format
@@ -489,7 +491,7 @@ msgstr "&Pysähdy muuttuessa"
 #, kde-format
 msgctxt "%1 - the name of a GDB variable, e.g. \"$1\""
 msgid "%1 (last function return value)"
-msgstr ""
+msgstr "%1 (viimeisimmän funktion paluuarvo)"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: documentation/documentationfindwidget.ui:42
@@ -2123,8 +2125,7 @@ msgstr ""
 "parhaillaan aktiivisessa käynnistysmäärityksessä."
 
 #: shell/debugcontroller.cpp:504
-#, fuzzy, kde-format
-#| msgid "&Continue"
+#, kde-format
 msgctxt "@action"
 msgid "&Continue"
 msgstr "&Jatka"
@@ -2178,8 +2179,7 @@ msgid "Untitled"
 msgstr "Nimetön"
 
 #: shell/documentcontroller.cpp:118
-#, fuzzy, kde-format
-#| msgid "Open File"
+#, kde-format
 msgctxt "@title:window"
 msgid "Open File"
 msgstr "Avaa tiedosto"
@@ -2217,80 +2217,66 @@ msgid "Do Not Open"
 msgstr "Älä avaa"
 
 #: shell/documentcontroller.cpp:609
-#, fuzzy, kde-format
-#| msgid "&Open..."
+#, kde-format
 msgctxt "@action"
 msgid "&Open..."
-msgstr "&Avaa…"
+msgstr "A&vaa…"
 
 #: shell/documentcontroller.cpp:612
-#, fuzzy, kde-format
-#| msgid "Open file"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Open file"
 msgstr "Avaa tiedosto"
 
 #: shell/documentcontroller.cpp:613
-#, fuzzy, kde-format
-#| msgid "Opens a file for editing."
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid "Opens a file for editing."
-msgstr "Avaa tiedoston muokkausta varten."
+msgstr "Avaa tiedoston muokattavaksi."
 
 #: shell/documentcontroller.cpp:617
-#, fuzzy, kde-format
-#| msgid ""
-#| "This lists files which you have opened recently, and allows you to easily "
-#| "open them again."
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "This lists files which you have opened recently, and allows you to easily "
 "open them again."
 msgstr ""
-"Tässä luettelossa näet tiedostot, jotka olet viimeksi avannut. Voit avata "
-"tästä haluamasi tiedoston."
+"Tässä luetellaan viime aikoina avatut tiedostot, jolloin ne voi helposti "
+"avata uudelleen."
 
 #: shell/documentcontroller.cpp:622
-#, fuzzy, kde-format
-#| msgid "Save Al&l"
+#, kde-format
 msgctxt "@action"
 msgid "Save Al&l"
-msgstr "Tallenna &kaikki"
+msgstr "T&allenna kaikki"
 
 #: shell/documentcontroller.cpp:624
-#, fuzzy, kde-format
-#| msgid "Save all open documents"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Save all open documents"
 msgstr "Tallenna kaikki avoimet tiedostot"
 
 #: shell/documentcontroller.cpp:625
-#, fuzzy, kde-format
-#| msgid ""
-#| "Save all open documents, prompting for additional information when "
-#| "necessary."
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Save all open documents, prompting for additional information when necessary."
-msgstr "Tallenna kaikki tiedostot, kysyen tarvittaessa lisätietoja."
+msgstr "Tallenna kaikki tiedostot ja pyydä tarvittaessa lisätietoa."
 
 #: shell/documentcontroller.cpp:631
-#, fuzzy, kde-format
-#| msgid "Reload All"
+#, kde-format
 msgctxt "@action"
 msgid "Reload All"
 msgstr "Lataa kaikki uudelleen"
 
 #: shell/documentcontroller.cpp:633
-#, fuzzy, kde-format
-#| msgid "Revert all open documents"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Revert all open documents"
 msgstr "Palauta kaikki avoimet tiedostot"
 
 #: shell/documentcontroller.cpp:634
-#, fuzzy, kde-format
-#| msgid "Revert all open documents, returning to the previously saved state."
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid "Revert all open documents, returning to the previously saved state."
 msgstr "Palauta kaikki avoimet tiedostot niiden aiemmin tallennettuun tilaan."
@@ -2418,11 +2404,10 @@ msgid "currently unset"
 msgstr ""
 
 #: shell/ktexteditorpluginintegration.cpp:492
-#, fuzzy, kde-format
-#| msgid "Message"
+#, kde-format
 msgctxt "@title:window"
 msgid "Messages"
-msgstr "Viesti"
+msgstr "Viestit"
 
 #: shell/launchconfigurationdialog.cpp:47
 #, kde-format
@@ -2560,11 +2545,10 @@ msgid "Lets you customize %1."
 msgstr "Antaa sinun mukauttaa ohjelmaa %1|/|Antaa sinun mukauttaa $[part %1]."
 
 #: shell/mainwindow_p.cpp:228
-#, fuzzy, kde-format
-#| msgid "Configure Notifications..."
+#, kde-format
 msgctxt "@action"
 msgid "Configure Notifications..."
-msgstr "Ilmoitusten asetukset…"
+msgstr "Ilmoitusasetukset…"
 
 #: shell/mainwindow_p.cpp:229
 #, kde-format
@@ -2579,18 +2563,16 @@ msgid "Shows a dialog that lets you configure notifications."
 msgstr "Näyttää ikkunan, josta voi muuttaa ilmoitusten asetuksia."
 
 #: shell/mainwindow_p.cpp:234
-#, fuzzy, kde-format
-#| msgid "Loaded Plugins"
+#, kde-format
 msgctxt "@action"
 msgid "Loaded Plugins"
 msgstr "Ladatut liitännäiset"
 
 #: shell/mainwindow_p.cpp:235
-#, fuzzy, kde-format
-#| msgid "Show a list of all loaded plugins"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Show a list of all loaded plugins"
-msgstr "Näytä luettelo ladatuista liitännäisistä"
+msgstr "Näytä luettelo kaikista ladatuista liitännäisistä"
 
 #: shell/mainwindow_p.cpp:236
 #, kde-format
@@ -2599,8 +2581,7 @@ msgid "Shows a dialog with information about all loaded plugins."
 msgstr "Näyttää ikkunan, jossa on tietoa kaikista ladatuista liitännäisistä."
 
 #: shell/mainwindow_p.cpp:239
-#, fuzzy, kde-format
-#| msgid "&Next Window"
+#, kde-format
 msgctxt "@action"
 msgid "&Next Window"
 msgstr "&Seuraava ikkuna"
@@ -2618,8 +2599,7 @@ msgid "Switches to the next window."
 msgstr "Vaihtaa seuraavaan ikkunaan."
 
 #: shell/mainwindow_p.cpp:247
-#, fuzzy, kde-format
-#| msgid "&Previous Window"
+#, kde-format
 msgctxt "@action"
 msgid "&Previous Window"
 msgstr "&Edellinen ikkuna"
@@ -3556,8 +3536,7 @@ msgid "Select which launch configuration to run when run is invoked."
 msgstr "Valitse suoritettava käynnistysmääritys."
 
 #: shell/runcontroller.cpp:623
-#, fuzzy, kde-format
-#| msgid "<%1> Unnamed job"
+#, kde-format
 msgctxt "@item:inmenu"
 msgid "<%1> Unnamed job"
 msgstr "<%1> Nimetön työ"
@@ -3572,8 +3551,7 @@ msgstr ""
 
 # %1: ”Execute”, ”Debug”, ”Profile” jne.
 #: shell/runcontroller.cpp:1043
-#, fuzzy, kde-format
-#| msgid "%1 As..."
+#, kde-format
 msgctxt "@title:menu"
 msgid "%1 As..."
 msgstr "%1 nimellä…"
@@ -3594,8 +3572,7 @@ msgid "Runtime: %1"
 msgstr "Ajonaikaisympäristö: %1"
 
 #: shell/savedialog.cpp:47
-#, fuzzy, kde-format
-#| msgid "Save Modified Files?"
+#, kde-format
 msgctxt "@title:window"
 msgid "Save Modified Files?"
 msgstr "Tallennetaanko muuttuneet tiedostot?"
@@ -3606,15 +3583,13 @@ msgid "The following files have been modified. Save them?"
 msgstr "Seuraavia tiedostoja on muutettu. Tallennetaanko ne?"
 
 #: shell/savedialog.cpp:70
-#, fuzzy, kde-format
-#| msgid "Save &None"
+#, kde-format
 msgctxt "@action:button"
 msgid "Save &None"
-msgstr "Älä tallenna &mitään"
+msgstr "&Älä tallenna mitään"
 
 #: shell/savedialog.cpp:71
-#, fuzzy, kde-format
-#| msgid "Discard all modifications"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Discard all modifications"
 msgstr "Hylkää kaikki muutokset"
@@ -3625,23 +3600,19 @@ msgid "(no projects)"
 msgstr "(ei projekteja)"
 
 #: shell/sessionchooserdialog.cpp:36
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Delete session"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Delete session"
 msgstr "Poista istunto"
 
 #: shell/sessionchooserdialog.cpp:49
-#, fuzzy, kde-format
-#| msgid "Pick a Session"
+#, kde-format
 msgctxt "@title:window"
 msgid "Pick a Session"
 msgstr "Valitse istunto"
 
 #: shell/sessionchooserdialog.cpp:62
-#, fuzzy, kde-format
-#| msgid "Run"
+#, kde-format
 msgctxt "@action:button"
 msgid "Run"
 msgstr "Suorita"
@@ -3876,9 +3847,7 @@ msgstr ""
 "istunto.</p>"
 
 #: shell/sessionlock.cpp:189
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Retry startup"
+#, kde-format
 msgctxt "@action:button"
 msgid "Retry Startup"
 msgstr "Yritä käynnistämistä uudelleen"
@@ -3938,8 +3907,7 @@ msgstr ""
 
 #. i18n: ectx: property (title), widget (QGroupBox, kcfg_enable)
 #: shell/settings/bgpreferences.ui:23
-#, fuzzy, kde-format
-#| msgid "Enable Background Parser"
+#, kde-format
 msgctxt "@title:group"
 msgid "Enable Background Parser"
 msgstr "Käytä taustajäsennintä"
@@ -3958,16 +3926,14 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: shell/settings/bgpreferences.ui:38
-#, fuzzy, kde-format
-#| msgid "Delay:"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Delay:"
 msgstr "Viive:"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_delay)
 #: shell/settings/bgpreferences.ui:48
-#, fuzzy, kde-format
-#| msgid " ms"
+#, kde-format
 msgctxt "@item:valuesuffix"
 msgid " ms"
 msgstr " ms"
@@ -3975,30 +3941,25 @@ msgstr " ms"
 #. i18n: ectx: property (toolTip), widget (QLabel, label_3)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, kcfg_threads)
 #: shell/settings/bgpreferences.ui:61 shell/settings/bgpreferences.ui:71
-#, fuzzy, kde-format
-#| msgid ""
-#| "The maximum number of parallel instances the background parser uses. If "
-#| "unsure, select 1 or 2."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "The maximum number of parallel instances the background parser uses. If "
 "unsure, select 1 or 2."
 msgstr ""
-"Taustajäsentimen käyttämien rinnakkaisinstanssien enimmäismäärä. Jos olet "
-"epävarma, valitse yksi tai kaksi."
+"Taustajäsentimen käyttämien rinnakkaisilmentymien enimmäismäärä. Jos olet "
+"epävarma, valitse 1–2."
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: shell/settings/bgpreferences.ui:64
-#, fuzzy, kde-format
-#| msgid "Maximum number of threads:"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Maximum number of threads:"
-msgstr "Säikeiden enimmäismäärä:"
+msgstr "Säikeitä enintään:"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_threads)
 #: shell/settings/bgpreferences.ui:74
-#, fuzzy, kde-format
-#| msgid " threads"
+#, kde-format
 msgctxt "@item:valuesuffix"
 msgid " threads"
 msgstr " säiettä"
@@ -4024,17 +3985,15 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, showPreviewCheckBox)
 #: shell/settings/editstyledialog.ui:45
-#, fuzzy, kde-format
-#| msgid "Preview"
+#, kde-format
 msgid "Show Preview"
-msgstr "Esikatselu"
+msgstr "Näytä esikatselu"
 
 #. i18n: ectx: property (text), widget (QLabel, lblPreview)
 #. i18n: ectx: property (text), widget (QLabel, previewLabel)
 #: shell/settings/editstyledialog.ui:69
 #: shell/sourceformatterselectionedit.ui:112
-#, fuzzy, kde-format
-#| msgid "Preview:"
+#, kde-format
 msgctxt "@label"
 msgid "Preview:"
 msgstr "Esikatselu:"
@@ -4050,11 +4009,9 @@ msgid "Configure Environment Variables"
 msgstr "Ympäristömuuttujien asetukset"
 
 #: shell/settings/environmentprofilelistmodel.cpp:48
-#, fuzzy, kde-format
-#| msgctxt "@item:inlistbox"
-#| msgid "Use default profile (currently: %1)"
+#, kde-format
 msgid "%1 (default profile)"
-msgstr "Käytä oletusprofiilia (nykyisellään: %1)"
+msgstr "%1 (oletusprofiili)"
 
 #: shell/settings/environmentprofilemodel.cpp:91
 #, kde-format
@@ -4136,15 +4093,12 @@ msgid "Batch edit mode"
 msgstr "Erämuokkaustila"
 
 #: shell/settings/languagepreferences.cpp:36
-#, fuzzy, kde-format
-#| msgctxt "@item:valuesuffix"
-#| msgid " file"
-#| msgid_plural " files"
+#, kde-format
 msgctxt "@item:valuesuffix"
 msgid "%v file"
 msgid_plural "%v files"
-msgstr[0] " tiedosto"
-msgstr[1] " tiedostoa"
+msgstr[0] "%v tiedosto"
+msgstr[1] "%v tiedostoa"
 
 #: shell/settings/languagepreferences.cpp:77
 #, kde-format
@@ -4254,8 +4208,7 @@ msgstr "Erikseen kutsuttaessa"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_completionDetail)
 #: shell/settings/languagepreferences.ui:111
-#, fuzzy, kde-format
-#| msgid "Always"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Always"
 msgstr "Aina"
@@ -4314,18 +4267,15 @@ msgstr "Luotu automaattisesti"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_globalColorSource)
 #: shell/settings/languagepreferences.ui:175
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Focus Editor"
+#, kde-format
 msgid "From Editor Theme"
-msgstr "Kohdista muokkaimeen"
+msgstr "Muokkainteemasta"
 
 #. i18n: ectx: property (text), widget (QLabel, label_9)
 #: shell/settings/languagepreferences.ui:186
-#, fuzzy, kde-format
-#| msgid "Global colorization intensity:"
+#, kde-format
 msgid "Global colors:"
-msgstr "Globaalin värityksen intensiteetti:"
+msgstr "Järjestelmänlaajuiset värit:"
 
 #. i18n: ectx: property (toolTip), widget (QSlider, kcfg_globalColorization)
 #. i18n: ectx: property (toolTip), widget (QLabel, globalColorizationLabel)
@@ -4341,11 +4291,10 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, globalColorizationLabel)
 #: shell/settings/languagepreferences.ui:221
-#, fuzzy, kde-format
-#| msgid "Global colorization intensity:"
+#, kde-format
 msgctxt "@label:slider"
 msgid "Global colorization intensity:"
-msgstr "Globaalin värityksen intensiteetti:"
+msgstr "Järjestelmävärien intensiteetti:"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_4)
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_highlightSemanticProblems)
@@ -4415,7 +4364,7 @@ msgstr ""
 #, kde-format
 msgctxt "@item:inlistbox inline problems shown"
 msgid "None"
-msgstr ""
+msgstr "Ei mitään"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_problemInlineNotesLevel)
 #: shell/settings/languagepreferences.ui:309
@@ -4429,14 +4378,14 @@ msgstr "Virheet"
 #, kde-format
 msgctxt "@item:inlistbox inline problems shown"
 msgid "Warnings and Errors"
-msgstr ""
+msgstr "Varoitukset ja virheet"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_problemInlineNotesLevel)
 #: shell/settings/languagepreferences.ui:319
 #, kde-format
 msgctxt "@item:inlistbox inline problems shown"
 msgid "Hints, Warnings and Errors"
-msgstr ""
+msgstr "Vihjeet, varoitukset ja virheet"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_3)
 #: shell/settings/languagepreferences.ui:327
@@ -4489,8 +4438,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: shell/settings/languagepreferences.ui:382
-#, fuzzy, kde-format
-#| msgid "Minimum project size for simplified parsing:"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Minimum project size for simplified parsing:"
 msgstr "Projektin vähimmäiskoko yksinkertaistettuun jäsentämiseen:"
@@ -4500,7 +4448,7 @@ msgstr "Projektin vähimmäiskoko yksinkertaistettuun jäsentämiseen:"
 #, kde-format
 msgctxt "@title:group"
 msgid "Storage and Memory Use"
-msgstr ""
+msgstr "Talletustilan- ja muistinkäyttö"
 
 #. i18n: ectx: property (text), widget (QLabel, label_precompiledPreambleStorage)
 #: shell/settings/languagepreferences.ui:421
@@ -4592,13 +4540,13 @@ msgstr "Testaaminen"
 #, kde-format
 msgctxt "@title:group"
 msgid "Analyzers"
-msgstr ""
+msgstr "Analysoijat"
 
 #: shell/settings/pluginpreferences.cpp:44
 #, kde-format
 msgctxt "@title:group"
 msgid "Runtimes"
-msgstr ""
+msgstr "Ajonaikaisympäristöt"
 
 #: shell/settings/pluginpreferences.cpp:45
 #, kde-format
@@ -4685,11 +4633,10 @@ msgstr "Valitse perushakemisto, jonne uudet projektit luodaan"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: shell/settings/projectpreferences.ui:25
-#, fuzzy, kde-format
-#| msgid "Projects base directory:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Projects base directory:"
-msgstr "Projektien perushakemisto:"
+msgstr "Projektien pohjakansio:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_parseAllProjectSources)
 #: shell/settings/projectpreferences.ui:47
@@ -4726,7 +4673,7 @@ msgstr "Tallenna kaikki tiedostot ennen kääntämistä"
 #: shell/settings/runtimespreferences.cpp:23
 #, kde-format
 msgid "Runtimes"
-msgstr ""
+msgstr "Ajonaikaisympäristöt"
 
 #: shell/settings/runtimespreferences.cpp:33
 #, fuzzy, kde-format
@@ -4747,30 +4694,25 @@ msgstr "Lähdekoodin muotoilun asetukset"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
 #: shell/settings/sourceformattersettings.ui:20
-#, fuzzy, kde-format
-#| msgid "General"
+#, kde-format
 msgctxt "@title:group"
 msgid "General"
-msgstr "Yleistä"
+msgstr "Perusasetukset"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkKateOverrideIndentation)
 #: shell/settings/sourceformattersettings.ui:26
-#, fuzzy, kde-format
-#| msgid ""
-#| "Override the editor indentation mode according to the formatting style "
-#| "for documents without Kate modeline."
+#, kde-format
 msgctxt "@info:tolltip"
 msgid ""
 "Override the editor indentation mode according to the formatting style for "
 "documents without Kate modeline."
 msgstr ""
-"Ohita muokkaimen sisennystapa muotoilutyylin mukaisesti tiedostoille ilman "
-"Kate-tilariviä"
+"Ohita muotoilutyylin mukaisesti muokkaimen sisennystapa tiedostoissa, joilla "
+"ei ole Kate-tilariviä."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkKateOverrideIndentation)
 #: shell/settings/sourceformattersettings.ui:29
-#, fuzzy, kde-format
-#| msgid "Override Kate Indentation Mode"
+#, kde-format
 msgctxt "@option:check"
 msgid "Override Kate Indentation Mode"
 msgstr "Ohita Katen sisennystapa"
@@ -4959,11 +4901,10 @@ msgstr "Näyttää tai piilottaa välilehtipalkin muokkainnäkymän yllä"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_TabBarVisibility)
 #: shell/settings/uiconfig.ui:119
-#, fuzzy, kde-format
-#| msgid "Show tabs"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show tabs"
-msgstr "Näytä välilehdet"
+msgstr "Näytä sarkaimet"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_CloseButtonsOnTabs)
 #: shell/settings/uiconfig.ui:129
@@ -4986,8 +4927,7 @@ msgstr "Näytä sulkemispainikkeet välilehdissä"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
 #: shell/settings/uiconfig.ui:145
-#, fuzzy, kde-format
-#| msgid "Coloring"
+#, kde-format
 msgctxt "@title:group"
 msgid "Coloring"
 msgstr "Väritys"
@@ -5016,11 +4956,10 @@ msgstr "Väritä elementit projektiyhteyden perusteella"
 
 #. i18n: ectx: property (title), widget (QGroupBox, projectTreeGroupBox)
 #: shell/settings/uiconfig.ui:167
-#, fuzzy, kde-format
-#| msgid "Project %1"
+#, kde-format
 msgctxt "@title:group"
 msgid "Project Tree"
-msgstr "Projekti %1"
+msgstr "Projektipuu"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_RecursiveProjectTreeCollapse)
 #: shell/settings/uiconfig.ui:173
@@ -5043,25 +4982,22 @@ msgid "Configure User Interface"
 msgstr "Käyttöliittymän asetukset"
 
 #: shell/sourceformattercontroller.cpp:226
-#, fuzzy, kde-format
-#| msgid "&Reformat Source"
+#, kde-format
 msgctxt "@action"
 msgid "&Reformat Source"
 msgstr "&Muotoile lähdekoodi"
 
 #: shell/sourceformattercontroller.cpp:230
-#, fuzzy, kde-format
-#| msgid "Reformat Line"
+#, kde-format
 msgctxt "@action"
 msgid "Reformat Line"
 msgstr "Muotoile rivi"
 
 #: shell/sourceformattercontroller.cpp:234
-#, fuzzy, kde-format
-#| msgid "Reformat files?"
+#, kde-format
 msgctxt "@action"
 msgid "Reformat Files..."
-msgstr "Muotoillaanko tiedostot?"
+msgstr "Muotoile tiedostoja…"
 
 #: shell/sourceformattercontroller.cpp:235
 #, fuzzy, kde-format
@@ -5123,6 +5059,8 @@ msgid ""
 "Reformats selected text or the entire file if nothing is selected, using the "
 "configured source formatter."
 msgstr ""
+"Muotoilee asetetulla lähdekoodimuotoilijalla uudelleen valitun tekstin tai "
+"koko tiedoston, ellei mitään ole valittu."
 
 #: shell/sourceformattercontroller.cpp:630
 #, fuzzy, kde-format
@@ -5144,11 +5082,10 @@ msgstr ""
 "b>-kirjastoa käyttäen."
 
 #: shell/sourceformattercontroller.cpp:867
-#, fuzzy, kde-format
-#| msgid "Reformat files?"
+#, kde-format
 msgctxt "@title:window"
 msgid "Reformat Files?"
-msgstr "Muotoillaanko tiedostot?"
+msgstr "Muotoillaanko tiedostot uudelleen?"
 
 #: shell/sourceformattercontroller.cpp:868
 #, kde-format
@@ -5156,31 +5093,27 @@ msgid "Reformat all files in the selected folder?"
 msgstr "Muotoillaanko kaikki valitun kansion tiedostot?"
 
 #: shell/sourceformattercontroller.cpp:872
-#, fuzzy, kde-format
-#| msgid "Reformat Line"
+#, kde-format
 msgctxt "@action:button"
 msgid "Reformat"
-msgstr "Muotoile rivi"
+msgstr "Muotoile uudelleen"
 
 #: shell/sourceformatterjob.cpp:36
-#, fuzzy, kde-format
-#| msgid "Reformat Line"
+#, kde-format
 msgid "Reformatting"
-msgstr "Muotoile rivi"
+msgstr "Muotoillaan uudelleen"
 
 #: shell/sourceformatterjob.cpp:47
-#, fuzzy, kde-format
-#| msgid "Reformat files?"
+#, kde-format
 msgid "Reformat Files"
-msgstr "Muotoillaanko tiedostot?"
+msgstr "Muotoile tiedostot uudelleen"
 
 #: shell/sourceformatterjob.cpp:58
-#, fuzzy, kde-format
-#| msgid "Reformat files?"
+#, kde-format
 msgid "Reformatting one file"
 msgid_plural "Reformatting %1 files"
-msgstr[0] "Muotoillaanko tiedostot?"
-msgstr[1] "Muotoillaanko tiedostot?"
+msgstr[0] "Muotoillaan uudelleen yhtä tiedostoa"
+msgstr[1] "Muotoillaan uudelleen %1 tiedostoa"
 
 #: shell/sourceformatterselectionedit.cpp:1077
 #, kde-format
@@ -5194,11 +5127,10 @@ msgstr ""
 "Haluatko varmasti poistaa sen?"
 
 #: shell/sourceformatterselectionedit.cpp:1079
-#, fuzzy, kde-format
-#| msgid "Delete Working Set"
+#, kde-format
 msgctxt "@title:window"
 msgid "Deleting Style"
-msgstr "Poista työjoukko"
+msgstr "Poistetaan tyyliä"
 
 #: shell/sourceformatterselectionedit.cpp:1139
 #, kde-format
@@ -5207,8 +5139,7 @@ msgstr "Uusi %1"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: shell/sourceformatterselectionedit.ui:29
-#, fuzzy, kde-format
-#| msgid "Language:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Language:"
 msgstr "Kieli:"
@@ -5217,7 +5148,7 @@ msgstr "Kieli:"
 #: shell/sourceformatterselectionedit.ui:44
 #, kde-format
 msgid "How to configure formatting styles"
-msgstr ""
+msgstr "Miten muotoilutyylejä asetetaan"
 
 #. i18n: ectx: property (whatsThis), widget (QToolButton, usageHelpButton)
 #: shell/sourceformatterselectionedit.ui:49
@@ -5239,8 +5170,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: shell/sourceformatterselectionedit.ui:134
-#, fuzzy, kde-format
-#| msgid "Formatter:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Formatter:"
 msgstr "Muotoilija:"
@@ -5249,28 +5179,25 @@ msgstr "Muotoilija:"
 #: shell/sourceformatterselectionedit.ui:152
 #, kde-format
 msgid "Description of a selected formatter"
-msgstr ""
+msgstr "Valitun muotoilijan kuvaus"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: shell/sourceformatterselectionedit.ui:183
-#, fuzzy, kde-format
-#| msgid "Style:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Style:"
 msgstr "Tyyli:"
 
 #. i18n: ectx: property (text), widget (QPushButton, btnNewStyle)
 #: shell/sourceformatterselectionedit.ui:201
-#, fuzzy, kde-format
-#| msgid "New"
+#, kde-format
 msgctxt "@action:button"
 msgid "New"
 msgstr "Uusi"
 
 #. i18n: ectx: property (text), widget (QPushButton, btnEditStyle)
 #: shell/sourceformatterselectionedit.ui:208
-#, fuzzy, kde-format
-#| msgid "Edit..."
+#, kde-format
 msgctxt "@action:button"
 msgid "Edit..."
 msgstr "Muokkaa…"
@@ -5280,7 +5207,7 @@ msgstr "Muokkaa…"
 #: shell/sourceformatterselectionedit.ui:215
 #: shell/workingsets/workingsettooltipwidget.cpp:94
 #: vcs/dvcs/ui/branchmanager.ui:44
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:button"
 msgid "Delete"
 msgstr "Poista"
@@ -5308,29 +5235,25 @@ msgid " Line: %1 Col: %2 "
 msgstr " Rivi: %1 Sar: %2 "
 
 #: shell/uicontroller.cpp:81
-#, fuzzy, kde-format
-#| msgid "Code"
+#, kde-format
 msgctxt "area"
 msgid "Code"
 msgstr "Koodi"
 
 #: shell/uicontroller.cpp:92
-#, fuzzy, kde-format
-#| msgid "Debug"
+#, kde-format
 msgctxt "area"
 msgid "Debug"
 msgstr "Virheenpaikannus"
 
 #: shell/uicontroller.cpp:101
-#, fuzzy, kde-format
-#| msgid "Review"
+#, kde-format
 msgctxt "area"
 msgid "Review"
-msgstr "Katselmointi"
+msgstr "Tarkastelu"
 
 #: shell/uicontroller.cpp:500
-#, fuzzy, kde-format
-#| msgid "Select Tool View to Add"
+#, kde-format
 msgctxt "@title:window"
 msgid "Select Tool View to Add"
 msgstr "Valitse lisättävä työkalunäkymä"
@@ -5353,49 +5276,40 @@ msgid "Remove this working set. The contained documents are not affected."
 msgstr "Poista tämä työjoukko. Ei vaikuta siihen kuuluviin tiedostoihin."
 
 #: shell/workingsets/workingsettooltipwidget.cpp:121
-#, fuzzy, kde-format
-#| msgid "Documents:"
+#, kde-format
 msgctxt "@label"
 msgid "Documents:"
 msgstr "Tiedostot:"
 
 #: shell/workingsets/workingsettooltipwidget.cpp:129
-#, fuzzy, kde-format
-#| msgid "Add All"
+#, kde-format
 msgctxt "@action:button"
 msgid "Add All"
 msgstr "Lisää kaikki"
 
 #: shell/workingsets/workingsettooltipwidget.cpp:130
-#, fuzzy, kde-format
-#| msgid ""
-#| "Add all documents that are part of this working set to the currently "
-#| "active working set."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Add all documents that are part of this working set to the currently active "
 "working set"
 msgstr ""
-"Lisää kaikki tähän työjoukkoon kuuluvat tiedostot aktiiviseen työjoukkoon."
+"Lisää kaikki tähän työjoukkoon kuuluvat tiedostot aktiiviseen työjoukkoon"
 
 #: shell/workingsets/workingsettooltipwidget.cpp:137
-#, fuzzy, kde-format
-#| msgid "Remove All"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove All"
 msgstr "Poista kaikki"
 
 #: shell/workingsets/workingsettooltipwidget.cpp:138
-#, fuzzy, kde-format
-#| msgid ""
-#| "Remove all documents that are part of this working set from the currently "
-#| "active working set."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Remove all documents that are part of this working set from the currently "
 "active working set"
 msgstr ""
-"Poista kaikki tähän työjoukkoon kuuluvat tiedostot aktiivisesta työjoukosta."
+"Poista kaikki tähän työjoukkoon kuuluvat tiedostot aktiivisesta työjoukosta"
 
 #: shell/workingsets/workingsettooltipwidget.cpp:169
 #, kde-format
@@ -5404,29 +5318,25 @@ msgid "Click to open and activate this document."
 msgstr "Avaa ja aktivoi tämä tiedosto napsauttamalla"
 
 #: shell/workingsets/workingsettooltipwidget.cpp:280
-#, fuzzy, kde-format
-#| msgid "Remove this file from the current working set"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove this file from the current working set"
 msgstr "Poista tämä tiedosto nykyisestä työjoukosta"
 
 #: shell/workingsets/workingsettooltipwidget.cpp:285
-#, fuzzy, kde-format
-#| msgid "Add this file to the current working set"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add this file to the current working set"
 msgstr "Lisää tämä tiedosto nykyiseen työjoukkoon"
 
 #: shell/workingsets/workingsettooltipwidget.cpp:314
-#, fuzzy, kde-format
-#| msgid "Stash"
+#, kde-format
 msgctxt "@action:button"
 msgid "Stash"
-msgstr "Piilota"
+msgstr "Jemmaa"
 
 #: shell/workingsets/workingsettooltipwidget.cpp:320
-#, fuzzy, kde-format
-#| msgid "Load"
+#, kde-format
 msgctxt "@action:button"
 msgid "Load"
 msgstr "Lataa"
@@ -5437,51 +5347,46 @@ msgid "Line: 00000 Col: 000"
 msgstr "Rivi: 00000 Sar: 000"
 
 #: sublime/container.cpp:386
-#, fuzzy, kde-format
-#| msgid "Show sorted list of opened documents"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Show sorted list of opened documents"
-msgstr "Näytä järjestetty luettelo avoimista tiedostoista"
+msgstr "Näytä avoimet tiedostot lajiteltuna"
 
 #: sublime/container.cpp:398
 #, kde-format
 msgctxt "@info"
 msgid "(Press Ctrl+Tab to switch)"
-msgstr ""
+msgstr "(Vaihda painamalla Ctrl+Sarkain)"
 
 #: sublime/container.cpp:779
-#, fuzzy, kde-format
-#| msgid "Copy Filename"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Filename"
 msgstr "Kopioi tiedostonimi"
 
 #: sublime/container.cpp:782
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Close"
 msgstr "Sulje"
 
 #: sublime/container.cpp:784
-#, fuzzy, kde-format
-#| msgid "Close All Ot&hers"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Close All Other"
-msgstr "Sulje kaikki &muut"
+msgstr "Sulje kaikki muut"
 
 #: sublime/container.cpp:786
-#, fuzzy, kde-format
-#| msgid "Clos&e All"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Close All"
-msgstr "S&ulje kaikki"
+msgstr "Sulje kaikki"
 
 #: sublime/idealbuttonbarwidget.cpp:48
-#, fuzzy, kde-format
-#| msgid "Toggle '%1' tool view."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Toggle '%1' tool view"
-msgstr "Näytä/piilota työkalunäkymä ”%1”."
+msgstr "Näytä tai piilota työkalunäkymä ”%1”"
 
 #: sublime/idealbuttonbarwidget.cpp:352
 #, kde-format
@@ -5491,8 +5396,7 @@ msgstr "Lisää työkalunäkymiä hiiren oikealla painikkeella"
 
 # Näkee, kuinka kehittäjät selkeästi osaavat DRY:n eli ”Don’t repeat yourself”. Todella tärkeä ohjelmistokehityksessä, mutta tässä käytettynä on tosi kivaa lokalisoitavaa. Tämä suomennos toimii oikein lähes kaikissa, jollei kaikissa, tapauksissa.
 #: sublime/idealcontroller.cpp:88
-#, fuzzy, kde-format
-#| msgid "%1 Tool Bar"
+#, kde-format
 msgctxt "@title:window"
 msgid "%1 Toolbar"
 msgstr "%1työkalurivi"
@@ -5513,50 +5417,40 @@ msgid "Bottom Button Bar"
 msgstr "Alapainikepalkki"
 
 #: sublime/idealdockwidget.cpp:121
-#, fuzzy, kde-format
-#| msgid "Toolview Position"
+#, kde-format
 msgctxt "@title:menu"
 msgid "Tool View Position"
 msgstr "Työkalunäkymän sijainti"
 
 #: sublime/idealdockwidget.cpp:125
-#, fuzzy, kde-format
-#| msgctxt "toolview position"
-#| msgid "Left"
+#, kde-format
 msgctxt "@option:radio tool view position"
 msgid "Left"
-msgstr "Vasemmalla"
+msgstr "vasemmalla"
 
 #: sublime/idealdockwidget.cpp:126
-#, fuzzy, kde-format
-#| msgctxt "toolview position"
-#| msgid "Bottom"
+#, kde-format
 msgctxt "@option:radio tool view position"
 msgid "Bottom"
-msgstr "Alhaalla"
+msgstr "alhaalla"
 
 #: sublime/idealdockwidget.cpp:127
-#, fuzzy, kde-format
-#| msgctxt "toolview position"
-#| msgid "Right"
+#, kde-format
 msgctxt "@option:radio tool view position"
 msgid "Right"
-msgstr "Oikealla"
+msgstr "oikealla"
 
 #: sublime/idealdockwidget.cpp:128
-#, fuzzy, kde-format
-#| msgctxt "toolview position"
-#| msgid "Detached"
+#, kde-format
 msgctxt "@option:radio tool view position"
 msgid "Detached"
-msgstr "Irrotettu"
+msgstr "irrallinen"
 
 #: sublime/idealdockwidget.cpp:150
-#, fuzzy, kde-format
-#| msgid "Assign Shortcut..."
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Assign Shortcut..."
-msgstr "Liitä pikanäppäin…"
+msgstr "Kytke pikanäppäin…"
 
 #: sublime/idealdockwidget.cpp:151
 #, fuzzy, kde-format
@@ -5580,8 +5474,7 @@ msgid "Assign Shortcut For '%1' Tool View"
 msgstr "Liitä pikanäppäin työkalunäkymälle ”%1”"
 
 #: sublime/mainwindow_p.cpp:49
-#, fuzzy, kde-format
-#| msgid "Concentration Mode"
+#, kde-format
 msgctxt "@option:check"
 msgid "Concentration Mode"
 msgstr "Keskittymistila"
@@ -5596,25 +5489,22 @@ msgstr ""
 "tärkeimpään."
 
 #: sublime/mainwindow_p.cpp:60
-#, fuzzy, kde-format
-#| msgid "Show Left Dock"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show Left Dock"
-msgstr "Näytä vasemman laidan telakka"
+msgstr "Näytä vasen telakka"
 
 #: sublime/mainwindow_p.cpp:64
-#, fuzzy, kde-format
-#| msgid "Show Right Dock"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show Right Dock"
-msgstr "Näytä oikean laidan telakka"
+msgstr "Näytä oikea telakka"
 
 #: sublime/mainwindow_p.cpp:68
-#, fuzzy, kde-format
-#| msgid "Show Bottom Dock"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show Bottom Dock"
-msgstr "Näytä alalaidan telakka"
+msgstr "Näytä alatelakka"
 
 #: sublime/mainwindow_p.cpp:72
 #, kde-format
@@ -5623,45 +5513,40 @@ msgid "Focus Editor"
 msgstr "Kohdista muokkaimeen"
 
 #: sublime/mainwindow_p.cpp:77
-#, fuzzy, kde-format
-#| msgid "Hide/Restore Docks"
+#, kde-format
 msgctxt "@action"
 msgid "Hide/Restore Docks"
-msgstr "Piilota/palauta telakat"
+msgstr "Piilota tai palauta telakat"
 
 #: sublime/mainwindow_p.cpp:82
-#, fuzzy, kde-format
-#| msgid "Next Tool View"
+#, kde-format
 msgctxt "@action"
 msgid "Next Tool View"
 msgstr "Seuraava työkalunäkymä"
 
 #: sublime/mainwindow_p.cpp:88
-#, fuzzy, kde-format
-#| msgid "Previous Tool View"
+#, kde-format
 msgctxt "@action"
 msgid "Previous Tool View"
 msgstr "Edellinen työkalunäkymä"
 
 #: sublime/mainwindow_p.cpp:94
-#, fuzzy, kde-format
-#| msgid "Tool Views"
+#, kde-format
 msgctxt "@title:menu"
 msgid "Tool Views"
 msgstr "Työkalunäkymät"
 
 #: sublime/mainwindow_p.cpp:644
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action"
 msgid "Close"
 msgstr "Sulje"
 
 #: sublime/mainwindow_p.cpp:645
-#, fuzzy, kde-format
-#| msgid "Commit Message:"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Close message"
-msgstr "Muutosviesti:"
+msgstr "Sulje viesti"
 
 #: util/duchainify/main.cpp:268
 #, kde-format
@@ -5807,38 +5692,37 @@ msgid ""
 "You don't have write permissions for the following files; add write "
 "permissions for owner before saving?"
 msgstr ""
+"Seuraaviin tiedostoihin ei ole kirjoitusoikeutta; lisätään omistajalle "
+"kirjoitusoikeudet ennen tallentamista?"
 
 #: util/shellutils.cpp:178
 #, kde-format
 msgctxt "@title:window"
 msgid "Some Files are Write-Protected"
-msgstr ""
+msgstr "Jotkin tiedostot on suojattu kirjoittamiselta"
 
 #: util/shellutils.cpp:179
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Start New Session"
+#, kde-format
 msgctxt "@action:button"
 msgid "Set Write Permissions"
-msgstr "Aloita uusi istunto"
+msgstr "Aloita kirjoitusoikeudet"
 
 #: util/shellutils.cpp:180
-#, fuzzy, kde-format
-#| msgid "Ignore"
+#, kde-format
 msgctxt "@action:button"
 msgid "Ignore"
-msgstr "Jätä huomiotta"
+msgstr "Sivuuta"
 
 #: util/shellutils.cpp:192
 #, kde-format
 msgid "Failed adding write permissions for some files."
-msgstr ""
+msgstr "Kirjoitusoikeuksien lisääminen joihinkin tiedostoihin epäonnistui."
 
 #: util/shellutils.cpp:193
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed Setting Permissions"
-msgstr ""
+msgstr "Käyttöoikeuksien asettaminen epäonnistui"
 
 #: util/shellutils.cpp:232
 #, kde-format
@@ -5927,25 +5811,21 @@ msgid "Command exited with value %1."
 msgstr "Komento päättyi paluuarvolla %1."
 
 #: vcs/dvcs/dvcsjob.cpp:370
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "error"
+#, kde-format
 msgid "error: %1"
-msgstr "virhe"
+msgstr "virhe: %1"
 
 #: vcs/dvcs/dvcsplugin.cpp:96
-#, fuzzy, kde-format
-#| msgid "Branches..."
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Branches..."
 msgstr "Haarat…"
 
 #: vcs/dvcs/ui/branchmanager.cpp:40
-#, fuzzy, kde-format
-#| msgid "Branch Manager"
+#, kde-format
 msgctxt "@title:window"
 msgid "Branch Manager"
-msgstr "Haarojen hallinta"
+msgstr "Haarojen hallinnointi"
 
 #: vcs/dvcs/ui/branchmanager.cpp:114
 #, kde-format
@@ -5955,15 +5835,13 @@ msgstr ""
 "Sinun täytyy valita perushaara luettelosta ennen uuden haaran luomista."
 
 #: vcs/dvcs/ui/branchmanager.cpp:119
-#, fuzzy, kde-format
-#| msgid "New branch"
+#, kde-format
 msgctxt "@title:window"
 msgid "New Branch"
 msgstr "Uusi haara"
 
 #: vcs/dvcs/ui/branchmanager.cpp:119
-#, fuzzy, kde-format
-#| msgid "Name of the new branch:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Name of the new branch:"
 msgstr "Uuden haaran nimi:"
@@ -5978,22 +5856,18 @@ msgstr ""
 "Valitse toinen nimi."
 
 #: vcs/dvcs/ui/branchmanager.cpp:140
-#, fuzzy, kde-format
-#| msgid ""
-#| "Currently at the branch \"%1\".\n"
-#| "To remove it, please change to another branch."
+#, kde-format
 msgid ""
 "Currently at the branch \"%1\".\n"
 "To delete it, please change to another branch."
 msgstr ""
-"Ollaan parhaillaan haarassa ”%1”.\n"
-"Vaihda toisen haaraan, jotta voit poistaa sen."
+"Ollaan haarassa ”%1”.\n"
+"Vaihda toiseen haaraan, jotta tämän voi poistaa."
 
 #: vcs/dvcs/ui/branchmanager.cpp:147
-#, fuzzy, kde-format
-#| msgid "Are you sure you want to irreversibly remove the branch '%1'?"
+#, kde-format
 msgid "Are you sure you want to irreversibly delete the branch '%1'?"
-msgstr "Haluatko varmasti poistaa haaran %1 pysyvästi?"
+msgstr "Haluatko varmasti poistaa haaran ”%1” pysyvästi?"
 
 #: vcs/dvcs/ui/branchmanager.cpp:167 vcs/dvcs/ui/branchmanager.cpp:246
 #, kde-format
@@ -6020,21 +5894,18 @@ msgid "Could not create a patch for the current version."
 msgstr "Nykyiselle versiolle ei voitu luoda korjausta."
 
 #: vcs/dvcs/ui/branchmanager.cpp:269
-#, fuzzy, kde-format
-#| msgid "Unable to get difference."
+#, kde-format
 msgctxt "@titlew:indow"
 msgid "Unable to Retrieve Diff"
-msgstr "Eroja ei saatu haettua."
+msgstr "Eroja ei saatu haettua"
 
 #: vcs/dvcs/ui/branchmanager.cpp:276
-#, fuzzy, kde-format
-#| msgid "There are no differences."
+#, kde-format
 msgid "There are no committed differences."
-msgstr "Ei eroja."
+msgstr "Toimitettuja eroja ei ole"
 
 #: vcs/dvcs/ui/branchmanager.cpp:277 vcs/vcspluginhelper.cpp:279
-#, fuzzy, kde-format
-#| msgid "VCS support"
+#, kde-format
 msgctxt "@title:window"
 msgid "VCS Support"
 msgstr "VCS-tuki"
@@ -6049,24 +5920,21 @@ msgstr "Luo uusi haara, joka perustuu valittuun haaraan"
 
 #. i18n: ectx: property (text), widget (QPushButton, newButton)
 #: vcs/dvcs/ui/branchmanager.ui:34
-#, fuzzy, kde-format
-#| msgid "New"
+#, kde-format
 msgctxt "@action:button new branch"
 msgid "New"
 msgstr "Uusi"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, deleteButton)
 #: vcs/dvcs/ui/branchmanager.ui:41
-#, fuzzy, kde-format
-#| msgid "The same as git branch -D"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "The same as git branch -D"
-msgstr "Sama kuin git branch -D"
+msgstr "Sama kuin ”git branch -D”"
 
 #. i18n: ectx: property (text), widget (QPushButton, renameButton)
 #: vcs/dvcs/ui/branchmanager.ui:51 vcs/models/brancheslistmodel.cpp:69
-#, fuzzy, kde-format
-#| msgid "Rename"
+#, kde-format
 msgctxt "@action:button"
 msgid "Rename"
 msgstr "Muuta nimeä"
@@ -6089,44 +5957,39 @@ msgstr "Vertaa haaraan"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, checkoutButton)
 #: vcs/dvcs/ui/branchmanager.ui:103
-#, fuzzy, kde-format
-#| msgid "Checkout to the selected branch"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Checkout to the selected branch"
-msgstr "Checkout-toiminto valittuun haaraan"
+msgstr "Lataa (checkout) valittu haara"
 
 #. i18n: ectx: property (text), widget (QPushButton, checkoutButton)
 #: vcs/dvcs/ui/branchmanager.ui:106
-#, fuzzy, kde-format
-#| msgid "Checkout"
+#, kde-format
 msgctxt "@action:button checkout a version"
 msgid "Checkout"
-msgstr "Checkout"
+msgstr "Lataa"
 
 #. i18n: ectx: property (text), widget (QPushButton, mergeButton)
 #: vcs/dvcs/ui/branchmanager.ui:116
-#, fuzzy, kde-format
-#| msgid "Merge"
+#, kde-format
 msgctxt "@action:button merge a branch"
 msgid "Merge"
 msgstr "Yhdistä"
 
 #. i18n: ectx: property (text), widget (QLabel, labelUrl)
 #: vcs/dvcs/ui/dvcsimportmetadatawidget.ui:19
-#, fuzzy, kde-format
-#| msgid "Source Directory:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Source directory:"
-msgstr "Lähdekoodihakemisto:"
+msgstr "Lähdekansio:"
 
 #. i18n: ectx: property (text), widget (QLabel)
 #: vcs/dvcs/ui/dvcsimportmetadatawidget.ui:29
 #: vcs/widgets/vcsdiffpatchsources.cpp:49
-#, fuzzy, kde-format
-#| msgid "Commit Message:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Commit message:"
-msgstr "Muutosviesti:"
+msgstr "Toimitusviesti:"
 
 #: vcs/models/brancheslistmodel.cpp:63
 #, kde-format
@@ -6139,261 +6002,220 @@ msgid "Are you sure you want to rename \"%1\" to \"%2\"?"
 msgstr "Haluatko varmasti muuttaa ”%1” nimeksi ”%2”?"
 
 #: vcs/models/vcsannotationmodel.cpp:116
-#, fuzzy, kde-format
-#| msgid "Author"
+#, kde-format
 msgid "Author:"
-msgstr "Tekijä"
+msgstr "Tekijä:"
 
 #: vcs/models/vcsannotationmodel.cpp:117
-#, fuzzy, kde-format
-#| msgid "Date"
+#, kde-format
 msgid "Date:"
-msgstr "Päiväys"
+msgstr "Päiväys:"
 
 #: vcs/models/vcsannotationmodel.cpp:118
-#, fuzzy, kde-format
-#| msgid "Commit Message:"
+#, kde-format
 msgid "Commit message:"
-msgstr "Muutosviesti:"
+msgstr "Toimitusviesti:"
 
 #: vcs/models/vcseventmodel.cpp:88
-#, fuzzy, kde-format
-#| msgid "Revision"
+#, kde-format
 msgctxt "@title:column"
 msgid "Revision"
 msgstr "Versio"
 
 #: vcs/models/vcseventmodel.cpp:90
-#, fuzzy, kde-format
-#| msgid "Message"
+#, kde-format
 msgctxt "@title:column"
 msgid "Message"
 msgstr "Viesti"
 
 #: vcs/models/vcseventmodel.cpp:92
-#, fuzzy, kde-format
-#| msgid "Author"
+#, kde-format
 msgctxt "@title:column"
 msgid "Author"
 msgstr "Tekijä"
 
 #: vcs/models/vcseventmodel.cpp:94
-#, fuzzy, kde-format
-#| msgid "Date"
+#, kde-format
 msgctxt "@title:column"
 msgid "Date"
 msgstr "Päiväys"
 
 #: vcs/models/vcsfilechangesmodel.cpp:32
-#, fuzzy, kde-format
-#| msgid "Added"
+#, kde-format
 msgctxt "@item file was added to versioncontrolsystem"
 msgid "Added"
 msgstr "Lisätty"
 
 #: vcs/models/vcsfilechangesmodel.cpp:34
-#, fuzzy, kde-format
-#| msgid "Deleted"
+#, kde-format
 msgctxt "@item file was deleted from versioncontrolsystem"
 msgid "Deleted"
 msgstr "Poistettu"
 
 #: vcs/models/vcsfilechangesmodel.cpp:36
-#, fuzzy, kde-format
-#| msgctxt "file is confilicting (versioncontrolsystem)"
-#| msgid "Has Conflicts"
+#, kde-format
 msgctxt "@item file is conflicting (versioncontrolsystem)"
 msgid "Has Conflicts"
-msgstr "Ristiriitoja"
+msgstr "On ristiriitoja"
 
 #: vcs/models/vcsfilechangesmodel.cpp:38
-#, fuzzy, kde-format
-#| msgid "Modified"
+#, kde-format
 msgctxt "@item version controlled file was modified"
 msgid "Modified"
 msgstr "Muutettu"
 
 #: vcs/models/vcsfilechangesmodel.cpp:40
-#, fuzzy, kde-format
-#| msgctxt "file is up to date in versioncontrolsystem"
-#| msgid "Up To Date"
+#, kde-format
 msgctxt "@item file is up to date in versioncontrolsystem"
 msgid "Up To Date"
 msgstr "Ajan tasalla"
 
 #: vcs/models/vcsfilechangesmodel.cpp:43
-#, fuzzy, kde-format
-#| msgid "Unknown"
+#, kde-format
 msgctxt "@item file is not known to versioncontrolsystem"
 msgid "Unknown"
 msgstr "Tuntematon"
 
 #: vcs/models/vcsfilechangesmodel.cpp:45
-#, fuzzy, kde-format
-#| msgctxt "Unknown VCS file status, probably a backend error"
-#| msgid "?"
+#, kde-format
 msgctxt "@item Unknown VCS file status, probably a backend error"
 msgid "?"
 msgstr "?"
 
 #: vcs/models/vcsfilechangesmodel.cpp:137
-#, fuzzy, kde-format
-#| msgid "Filename"
+#, kde-format
 msgctxt "@title:column"
 msgid "Filename"
 msgstr "Tiedostonimi"
 
 #: vcs/models/vcsfilechangesmodel.cpp:138
-#, fuzzy, kde-format
-#| msgid "Status"
+#, kde-format
 msgctxt "@title:column"
 msgid "Status"
 msgstr "Tila"
 
 #: vcs/models/vcsitemeventmodel.cpp:46
-#, fuzzy, kde-format
-#| msgid "Added"
+#, kde-format
 msgctxt "@item"
 msgid "Added"
 msgstr "Lisätty"
 
 #: vcs/models/vcsitemeventmodel.cpp:48
-#, fuzzy, kde-format
-#| msgid "Deleted"
+#, kde-format
 msgctxt "@item"
 msgid "Deleted"
 msgstr "Poistettu"
 
 #: vcs/models/vcsitemeventmodel.cpp:50
-#, fuzzy, kde-format
-#| msgid "Modified"
+#, kde-format
 msgctxt "@item"
 msgid "Modified"
 msgstr "Muutettu"
 
 #: vcs/models/vcsitemeventmodel.cpp:52
-#, fuzzy, kde-format
-#| msgid "Copied"
+#, kde-format
 msgctxt "@item"
 msgid "Copied"
 msgstr "Kopioitu"
 
 #: vcs/models/vcsitemeventmodel.cpp:54
-#, fuzzy, kde-format
-#| msgid "Replaced"
+#, kde-format
 msgctxt "@item"
 msgid "Replaced"
 msgstr "Korvattu"
 
 #: vcs/models/vcsitemeventmodel.cpp:61
-#, fuzzy, kde-format
-#| msgctxt "separes an action list"
-#| msgid ", "
+#, kde-format
 msgctxt "separates an action list"
 msgid ", "
 msgstr ", "
 
 #: vcs/models/vcsitemeventmodel.cpp:85
-#, fuzzy, kde-format
-#| msgid "Location"
+#, kde-format
 msgctxt "@title:column"
 msgid "Location"
 msgstr "Sijainti"
 
 #: vcs/models/vcsitemeventmodel.cpp:86
-#, fuzzy, kde-format
-#| msgid "Actions"
+#, kde-format
 msgctxt "@title:column"
 msgid "Actions"
 msgstr "Toiminnot"
 
 #: vcs/models/vcsitemeventmodel.cpp:87
-#, fuzzy, kde-format
-#| msgid "Source Location"
+#, kde-format
 msgctxt "@title:column"
 msgid "Source Location"
 msgstr "Lähteen sijainti"
 
 #: vcs/models/vcsitemeventmodel.cpp:88
-#, fuzzy, kde-format
-#| msgid "Source Revision"
+#, kde-format
 msgctxt "@title:column"
 msgid "Source Revision"
 msgstr "Lähteen versio"
 
 #: vcs/vcspluginhelper.cpp:83
-#, fuzzy, kde-format
-#| msgid "Commit..."
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Commit..."
-msgstr "Kommitoi…"
+msgstr "Toimita…"
 
 #: vcs/vcspluginhelper.cpp:84
-#, fuzzy, kde-format
-#| msgid "Update"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Update"
 msgstr "Päivitä"
 
 #: vcs/vcspluginhelper.cpp:85
-#, fuzzy, kde-format
-#| msgid "Add"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Add"
 msgstr "Lisää"
 
 #: vcs/vcspluginhelper.cpp:86
-#, fuzzy, kde-format
-#| msgid "Show Differences..."
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Differences..."
 msgstr "Näytä erot…"
 
 #: vcs/vcspluginhelper.cpp:87
-#, fuzzy, kde-format
-#| msgid "Revert"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Revert"
 msgstr "Palauta"
 
 #: vcs/vcspluginhelper.cpp:88 vcs/vcspluginhelper.cpp:456
-#, fuzzy, kde-format
-#| msgid "History..."
+#, kde-format
 msgctxt "@action:inmenu revision history"
 msgid "History..."
 msgstr "Historia…"
 
 #: vcs/vcspluginhelper.cpp:89
-#, fuzzy, kde-format
-#| msgid "Annotation..."
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Annotation..."
 msgstr "Merkinnät…"
 
 #: vcs/vcspluginhelper.cpp:90
-#, fuzzy, kde-format
-#| msgid "Show Diff..."
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Diff..."
 msgstr "Näytä erot…"
 
 #: vcs/vcspluginhelper.cpp:91
-#, fuzzy, kde-format
-#| msgid "Show Diff (all files)..."
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Diff (All Files)..."
 msgstr "Näytä erot (kaikki tiedostot)…"
 
 #: vcs/vcspluginhelper.cpp:92
-#, fuzzy, kde-format
-#| msgid "Push"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Push"
 msgstr "Lähetä muutokset (push)"
 
 #: vcs/vcspluginhelper.cpp:93
-#, fuzzy, kde-format
-#| msgid "Pull"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Pull"
 msgstr "Nouda muutokset (pull)"
@@ -6404,16 +6226,13 @@ msgid "There are no differences."
 msgstr "Ei eroja."
 
 #: vcs/vcspluginhelper.cpp:285
-#, fuzzy, kde-format
-#| msgid "Unable to get difference."
+#, kde-format
 msgctxt "@title:window"
 msgid "Unable to Get Differences"
-msgstr "Eroja ei saatu haettua."
+msgstr "Eroja ei saatu noudettua"
 
 #: vcs/vcspluginhelper.cpp:356
-#, fuzzy, kde-format
-#| msgctxt "%1: path or URL, %2: name of a version control system"
-#| msgid "%2 History (%1)"
+#, kde-format
 msgctxt "@title:window %1: path or URL, %2: name of a version control system"
 msgid "%2 History (%1)"
 msgstr "%2-historia (%1)"
@@ -6439,18 +6258,16 @@ msgstr ""
 "%1"
 
 #: vcs/vcspluginhelper.cpp:451 vcs/widgets/vcseventwidget.cpp:46
-#, fuzzy, kde-format
-#| msgid "Copy Revision"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Revision Id"
-msgstr "Kopioi versio"
+msgstr "Kopioi versiotunniste"
 
 #: vcs/widgets/standardvcslocationwidget.cpp:23
-#, fuzzy, kde-format
-#| msgid "Enter the repository URL..."
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter the repository URL..."
-msgstr "Kirjoita versionhallinnan osoite…"
+msgstr "Anna tietovaraston verkko-osoite…"
 
 #: vcs/widgets/vcsannotationitemdelegate.cpp:53
 #, kde-format
@@ -6490,19 +6307,17 @@ msgstr "Tekijä: %1"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, VcsCommitDialog)
 #: vcs/widgets/vcscommitdialog.ui:17
-#, fuzzy, kde-format
-#| msgid "Select Files to commit"
+#, kde-format
 msgctxt "@title:window"
 msgid "Select Files to Commit"
-msgstr "Valitse tiedostot, joiden muutokset toteutetaan"
+msgstr "Valitse toimitettavat tiedostot"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: vcs/widgets/vcscommitdialog.ui:23
-#, fuzzy, kde-format
-#| msgid "Commit Files:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Commit files:"
-msgstr "Toteuta muutokset tiedostoihin:"
+msgstr "Toimita tiedostot:"
 
 #: vcs/widgets/vcsdiffpatchsources.cpp:53
 #, kde-format
@@ -6522,11 +6337,10 @@ msgid "Unable to commit"
 msgstr "Muutoksen toteuttaminen epäonnistui"
 
 #: vcs/widgets/vcsdiffpatchsources.cpp:111
-#, fuzzy, kde-format
-#| msgid "Commit unsuccessful"
+#, kde-format
 msgctxt "@title:window"
 msgid "Commit Unsuccessful"
-msgstr "Muutos epäonnistui"
+msgstr "Toimitus epäonnistui"
 
 #: vcs/widgets/vcsdiffpatchsources.cpp:224
 #, kde-format
@@ -6548,54 +6362,47 @@ msgstr ""
 " <pre>%2</pre></qt>"
 
 #: vcs/widgets/vcsdiffpatchsources.cpp:259
-#, fuzzy, kde-format
-#| msgid "About to commit to repository"
+#, kde-format
 msgctxt "@title:window"
 msgid "About to Commit to Repository"
-msgstr "Suorittamassa commit-toimintoa versionhallintaan"
+msgstr "Toimitetaan tietovarastoon"
 
 #: vcs/widgets/vcsdiffwidget.cpp:86
-#, fuzzy, kde-format
-#| msgid "Difference between revision %1 and %2:"
+#, kde-format
 msgctxt "@label"
 msgid "Difference between revision %1 and %2:"
-msgstr "Versioiden %1 ja %2 erot:"
+msgstr "Versioiden %1 ja %2 väliset erot:"
 
 #. i18n: ectx: property (text), widget (QLabel, revLabel)
 #: vcs/widgets/vcsdiffwidget.ui:28
-#, fuzzy, kde-format
-#| msgid "Difference between revisions"
+#, kde-format
 msgctxt "@label"
 msgid "Difference between revisions:"
-msgstr "Muutokset versioiden välillä"
+msgstr "Versioiden väliset erot:"
 
 #: vcs/widgets/vcseventwidget.cpp:78
-#, fuzzy, kde-format
-#| msgid "Diff to previous revision"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Diff to Previous Revision"
 msgstr "Erot edelliseen versioon"
 
 #: vcs/widgets/vcseventwidget.cpp:81
-#, fuzzy, kde-format
-#| msgid "Diff between revisions"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Diff between Revisions"
-msgstr "Erot versioiden välillä"
+msgstr "Versioiden väliset erot"
 
 #: vcs/widgets/vcseventwidget.cpp:138
-#, fuzzy, kde-format
-#| msgid "Difference To Previous"
+#, kde-format
 msgctxt "@title:window"
 msgid "Difference To Previous"
 msgstr "Erot edelliseen"
 
 #: vcs/widgets/vcseventwidget.cpp:167
-#, fuzzy, kde-format
-#| msgid "Difference between Revisions"
+#, kde-format
 msgctxt "@title:window"
 msgid "Difference between Revisions"
-msgstr "Erot versioiden välillä"
+msgstr "Versioiden väliset erot"
 
 #~ msgctxt "@title:window"
 #~ msgid "Debug"
