@@ -43,6 +43,9 @@ public:
 
     void clearMatchQualities();
 
+    /// Prepare for deleting, clears all state and deletes the expanding widgets.
+    void destroy();
+
     ///Unexpand all rows and clear all cached information about them(this includes deleting the expanding-widgets)
     void clearExpanding();
 

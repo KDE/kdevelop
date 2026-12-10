@@ -33,7 +33,10 @@ ExpandingWidgetModel::ExpandingWidgetModel(QWidget* parent) :
 
 ExpandingWidgetModel::~ExpandingWidgetModel()
 {
-    clearExpanding();
+    // https://bugs.kde.org/show_bug.cgi?id=529297
+    // clearExpanding() emits dataChanged() which would call a pure virtual
+    // method of the partially destroyed object.
+    destroy();
 }
 
 static QColor doAlternate(const QColor& color)
@@ -127,21 +130,25 @@ QModelIndex ExpandingWidgetModel::partiallyExpandedRow() const
     }
 }
 
-void ExpandingWidgetModel::clearExpanding()
+void ExpandingWidgetModel::destroy()
 {
     clearMatchQualities();
-    QMap<QModelIndex, ExpandingWidgetModel::ExpandingType> oldExpandState = m_expandState;
     for (auto& widget : std::as_const(m_expandingWidgets)) {
         delete widget;
     }
-
     m_expandingWidgets.clear();
     m_expandState.clear();
     m_partiallyExpanded.clear();
+}
 
-    for (QMap<QModelIndex, ExpandingWidgetModel::ExpandingType>::const_iterator it = oldExpandState.constBegin(); it != oldExpandState.constEnd(); ++it) {
-        if (it.value() == Expanded) {
-            emit dataChanged(it.key(), it.key());
+void ExpandingWidgetModel::clearExpanding()
+{
+    auto oldExpandState = std::as_const(m_expandState);
+    destroy();
+
+    for (auto kv : std::as_const(oldExpandState).asKeyValueRange()) {
+        if (kv.second == Expanded) {
+            emit dataChanged(kv.first, kv.first);
         }
     }
 }
