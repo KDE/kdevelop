@@ -33,10 +33,6 @@ void TestPluginEnabling::loadPlugin(const QString& pluginId, bool shouldBeEnable
     KConfigGroup grp = Core::self()->activeSession()->config()->group(QStringLiteral("Plugins"));
 
     const QString pluginEnabledKey = pluginId + QLatin1String("Enabled");
-    // logic in kdevelop
-    const bool enabled = grp.hasKey(pluginEnabledKey) ? grp.readEntry(pluginEnabledKey, true) : false;
-
-    QCOMPARE(enabled, shouldBeEnabled);
 
     // check plugin loading
     QCOMPARE((m_pluginCtrl->loadPlugin(pluginId) != nullptr), shouldBeEnabled);

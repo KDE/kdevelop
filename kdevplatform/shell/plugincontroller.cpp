@@ -257,11 +257,13 @@ public:
     enum EnableState {
         DisabledByEnv,
         DisabledBySetting,
+        DisabledByShell,
         DisabledByDefault,
         DisabledByUnknown,
 
         FirstEnabledState,
         EnabledBySetting = FirstEnabledState,
+        EnabledByShell,
         EnabledByDefault,
         AlwaysEnabled
     };
@@ -280,19 +282,27 @@ public:
         if (!isUserSelectable( info ))
             return AlwaysEnabled;
 
+        // Check whether we get a list of enabled plugins from the shell. If yes, isEnabledByDefault shall be ignored.
+        EnableState ret = DisabledByUnknown;
+        if (const auto defaultPlugins = ShellExtension::getInstance()->defaultPlugins(); !defaultPlugins.isEmpty()) {
+            // The shell passed a list of plugins, load those explicitly specified
+            ret = defaultPlugins.contains(info.pluginId())
+                ? EnabledByShell
+                : DisabledByShell; // Note that shell defaults have been passed
+        }
+
         // read stored user preference
         const KConfigGroup grp = Core::self()->activeSession()->config()->group( KEY_Plugins() );
         if (grp.hasKey(KEY_PluginEnabled(info))) {
             return grp.readEntry(KEY_PluginEnabled(info), true) ? EnabledBySetting : DisabledBySetting;
-        } else if (const auto &defaults = ShellExtension::getInstance()->defaultPlugins(); !defaults.isEmpty()){
-            return defaults.contains(info.pluginId()) ? EnabledBySetting : DisabledBySetting;
         }
-        else {
+
+        // No shell defaults passed, load plugin defaults
+        if (ret == DisabledByUnknown) {
             return info.isEnabledByDefault() ? EnabledByDefault : DisabledByDefault;
         }
 
-        // should not happen
-        return DisabledByUnknown;
+        return ret;
     }
 
     /**
@@ -430,54 +440,6 @@ void PluginController::initialize()
     QElapsedTimer timer;
     timer.start();
 
-    QMap<QString, bool> pluginMap;
-    if( ShellExtension::getInstance()->defaultPlugins().isEmpty() )
-    {
-        for (const KPluginMetaData& pi : std::as_const(d->plugins)) {
-            QJsonValue enabledByDefaultValue = pi.rawData()[KEY_KPlugin()].toObject()[KEY_EnabledByDefault()];
-            // plugins enabled until explicitly specified otherwise
-            const bool enabledByDefault = (enabledByDefaultValue.isNull() || enabledByDefaultValue.toBool());
-            pluginMap.insert(pi.pluginId(), enabledByDefault);
-        }
-    } else
-    {
-        // Get the default from the ShellExtension
-        const auto defaultPlugins = ShellExtension::getInstance()->defaultPlugins();
-        for (const QString& s : defaultPlugins) {
-            pluginMap.insert( s, true );
-        }
-    }
-
-    KConfigGroup grp = Core::self()->activeSession()->config()->group( KEY_Plugins() );
-    QMap<QString, QString> entries = grp.entryMap();
-
-    QMap<QString, QString>::Iterator it;
-    for ( it = entries.begin(); it != entries.end(); ++it )
-    {
-        const QString key = it.key();
-        if (key.endsWith(KEY_Suffix_Enabled())) {
-            const QString pluginid = key.left(key.length() - 7);
-            const bool defValue = pluginMap.value( pluginid, false );
-            const bool enabled = grp.readEntry(key, defValue);
-            pluginMap.insert( pluginid, enabled );
-        }
-    }
-
-    // store current known set of enabled plugins
-    for (const KPluginMetaData& pi : std::as_const(d->plugins)) {
-        if (isUserSelectable(pi)) {
-            auto it = pluginMap.constFind(pi.pluginId());
-            if (it != pluginMap.constEnd() && (it.value())) {
-                grp.writeEntry(KEY_PluginEnabled(pi), true);
-            }
-        } else {
-            // Backward compat: Remove any now-obsolete entries
-            grp.deleteEntry(pi.pluginId() + QLatin1String("Disabled"));
-        }
-    }
-    // Synchronize so we're writing out to the file.
-    grp.sync();
-
     // load global plugins
     for (const KPluginMetaData& pi : std::as_const(d->plugins)) {
         if (isGlobalPlugin(pi)) {
@@ -577,19 +539,17 @@ IPlugin* PluginController::loadPluginInternal(const KPluginMetaData& info)
     const auto enabledState = d->enabledState(info);
     if (enabledState < PluginControllerPrivate::FirstEnabledState) {
         // Do not load disabled plugins
-        qCDebug(SHELL) << "Not loading plugin named" << pluginId
-                       << ((enabledState == PluginControllerPrivate::DisabledByEnv)
-                               ? "because disabled by KDEV_DISABLE_PLUGINS."
-                               : (enabledState == PluginControllerPrivate::DisabledBySetting)
-                               ? "because disabled by setting."
-                               : (enabledState == PluginControllerPrivate::DisabledByDefault)
-                               ? "because disabled by default."
-                               :
-                               /* else, should not happen */
-                               "because disabled for unknown reason.");
+        qCDebug(SHELL)
+            << "Not loading plugin named" << pluginId
+            << ((enabledState == PluginControllerPrivate::DisabledByEnv) ? "because disabled by KDEV_DISABLE_PLUGINS."
+                    : (enabledState == PluginControllerPrivate::DisabledBySetting) ? "because disabled by setting."
+                    : (enabledState == PluginControllerPrivate::DisabledByDefault) ? "because disabled by default."
+                    : (enabledState == PluginControllerPrivate::DisabledByShell)   ? "because not requested by shell"
+                                                                                   :
+                                                                                   /* else, should not happen */
+                    "because disabled for unknown reason.");
         return nullptr;
     }
-
     if ( !hasMandatoryProperties( info ) ) {
         qCWarning(SHELL) << "Unable to load plugin named" << pluginId << "because not all mandatory properties are set.";
         return nullptr;
@@ -859,26 +819,19 @@ void PluginController::updateLoadedPlugins()
     QStringList defaultPlugins = ShellExtension::getInstance()->defaultPlugins();
     KConfigGroup grp = Core::self()->activeSession()->config()->group( KEY_Plugins() );
     for (const KPluginMetaData& info : std::as_const(d->plugins)) {
-        if( isGlobalPlugin( info ) )
-        {
-            bool enabled =
-                info.isEnabledByDefault() || (defaultPlugins.isEmpty() || defaultPlugins.contains(info.pluginId()));
-            if (grp.hasKey(KEY_PluginEnabled(info))) {
-                enabled = grp.readEntry(KEY_PluginEnabled(info), true);
+        if (!isGlobalPlugin(info))
+            continue;
+
+        bool enabled = d->isEnabled(info);
+        bool loaded = d->loadedPlugins.contains(info);
+        if (loaded && !enabled) {
+            qCDebug(SHELL) << "unloading" << info.pluginId();
+            if (!unloadPlugin(info.pluginId())) {
+                // Plugin might not be unloadable right now. Mark it as disabled for next start.
+                grp.writeEntry(KEY_PluginEnabled(info), false);
             }
-            enabled = enabled && isUserSelectable(info);
-            bool loaded = d->loadedPlugins.contains( info );
-            if( loaded && !enabled )
-            {
-                qCDebug(SHELL) << "unloading" << info.pluginId();
-                if( !unloadPlugin( info.pluginId() ) )
-                {
-                    grp.writeEntry(KEY_PluginEnabled(info), false);
-                }
-            } else if( !loaded && enabled )
-            {
-                loadPluginInternal(info);
-            }
+        } else if (!loaded && enabled) {
+            loadPluginInternal(info);
         }
         // TODO: what about project plugins? what about dependency plugins?
     }
@@ -891,27 +844,6 @@ void PluginController::resetToDefaults()
     KSharedConfigPtr cfg = Core::self()->activeSession()->config();
     cfg->deleteGroup( KEY_Plugins() );
     cfg->sync();
-    KConfigGroup grp = cfg->group( KEY_Plugins() );
-    QStringList plugins = ShellExtension::getInstance()->defaultPlugins();
-    if( plugins.isEmpty() )
-    {
-        for (const KPluginMetaData& info : std::as_const(d->plugins)) {
-            if (!isUserSelectable(info)) {
-                continue;
-            }
-
-            QJsonValue enabledByDefault = info.rawData()[KEY_KPlugin()].toObject()[KEY_EnabledByDefault()];
-            // plugins enabled until explicitly specified otherwise
-            if (enabledByDefault.isNull() || enabledByDefault.toBool()) {
-                grp.writeEntry(KEY_PluginEnabled(info), true);
-            }
-        }
-    } else {
-        for (const QString& s : std::as_const(plugins)) {
-            grp.writeEntry(s + KEY_Suffix_Enabled(), true);
-        }
-    }
-    grp.sync();
 }
 
 }
