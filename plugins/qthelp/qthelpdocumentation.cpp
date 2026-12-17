@@ -6,6 +6,7 @@
     SPDX-License-Identifier: LGPL-2.0-or-later
 */
 
+#include "config-kdevelop.h"
 #include "qthelpdocumentation.h"
 
 #include <QBuffer>
@@ -20,8 +21,10 @@
 #include <QRegularExpression>
 #include <QActionGroup>
 #include <QThread>
+#if BUILD_DOC_VIEWER
 #include <QWebEngineUrlRequestJob>
 #include <QWebEngineUrlSchemeHandler>
+#endif
 
 #include <KLocalizedString>
 
@@ -332,6 +335,7 @@ QString QtHelpDocumentation::description() const
 
 namespace {
 
+#if BUILD_DOC_VIEWER
 class QtHelpSchemeHandler : public QWebEngineUrlSchemeHandler
 {
     Q_OBJECT
@@ -375,6 +379,7 @@ public:
 private:
     const QtHelpProviderAbstract* const m_provider;
 };
+#endif
 
 } // unnamed namespace
 
@@ -385,6 +390,7 @@ QWidget* QtHelpDocumentation::documentationWidget(DocumentationFindWidget* findW
     } else {
         auto* view = new StandardDocumentationView(findWidget, parent);
         view->initZoom(m_provider->name());
+#if BUILD_DOC_VIEWER
         view->setDelegateLinks(true);
         view->installUrlSchemeHandler(QByteArrayLiteral("qthelp"), new QtHelpSchemeHandler(m_provider, this));
         view->setContextMenuPolicy(Qt::CustomContextMenu);
@@ -393,6 +399,9 @@ QWidget* QtHelpDocumentation::documentationWidget(DocumentationFindWidget* findW
 
         view->load(currentUrl());
         return view;
+#else
+        return new QLabel(i18n("KDevelop was built without the documentation viewer"), parent);
+#endif
     }
 }
 

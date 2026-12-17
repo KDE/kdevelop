@@ -67,6 +67,7 @@ include(ECMGenerateHeaders)
 include(ECMQtDeclareLoggingCategory)
 include(ECMDeprecationSettings)
 include(GenerateExportHeader)
+include(CMakeDependentOption)
 include(CMakePackageConfigHelpers)
 include(FeatureSummary)
 include(WriteBasicConfigVersionFile)
@@ -116,6 +117,15 @@ if(BUILD_DOC)
         DESCRIPTION "Tools to generate documentation"
         TYPE REQUIRED
     )
+endif()
+
+cmake_dependent_option(BUILD_DOC_VIEWER "Build integrated documentation viewer" ON "UNIX;NOT HAIKU" OFF)
+if(BUILD_DOC_VIEWER)
+    find_package(Qt6WebEngineWidgets CONFIG)
+    set_package_properties(Qt6WebEngineWidgets PROPERTIES
+        PURPOSE "QtWebEngine, for integrated documentation"
+        URL "https://qt.io/"
+        TYPE REQUIRED)
 endif()
 
 set(HAVE_KSYSGUARD FALSE)

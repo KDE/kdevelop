@@ -5,6 +5,7 @@
     SPDX-License-Identifier: LGPL-2.0-or-later
 */
 
+#include "config-kdevelop.h"
 #include "standarddocumentationview.h"
 #include "documentationfindwidget.h"
 #include "debug.h"
@@ -21,16 +22,21 @@
 #include <QMenu>
 #include <QUrl>
 #include <QFile>
+#if BUILD_DOC_VIEWER
 #include <QWebEngineView>
 #include <QWebEnginePage>
 #include <QWebEngineUrlScheme>
 #include <QWebEngineProfile>
 #include <QWebEngineScript>
 #include <QWebEngineScriptCollection>
+#endif
 
 using namespace KDevelop;
 
+#if BUILD_DOC_VIEWER
+
 namespace {
+
 auto qtHelpSchemeName() { return QByteArrayLiteral("qthelp"); }
 
 class StandardDocumentationPage : public QWebEnginePage
@@ -140,48 +146,36 @@ KDevelop::StandardDocumentationView::~StandardDocumentationView()
     disconnect(d->m_view, nullptr, this, nullptr);
 }
 
-void StandardDocumentationView::search ( const QString& text, DocumentationFindWidget::FindOptions options )
+#else
+
+void StandardDocumentationView::registerCustomUrlSchemes()
 {
-    Q_D(StandardDocumentationView);
-
-    QWebEnginePage::FindFlags ff = {};
-    if(options & DocumentationFindWidget::Previous)
-        ff |= QWebEnginePage::FindBackward;
-
-    if(options & DocumentationFindWidget::MatchCase)
-        ff |= QWebEnginePage::FindCaseSensitively;
-
-    d->m_view->page()->findText(text, ff);
 }
 
-void StandardDocumentationView::searchIncremental(const QString& text, DocumentationFindWidget::FindOptions options)
+class KDevelop::StandardDocumentationViewPrivate
 {
-    Q_D(StandardDocumentationView);
+public:
+    ZoomController* m_zoomController = nullptr;
+    IDocumentation::Ptr m_doc;
 
-    QWebEnginePage::FindFlags findFlags;
+    ~StandardDocumentationViewPrivate()
+    {
+    }
+};
 
-    if (options & DocumentationFindWidget::MatchCase)
-        findFlags |= QWebEnginePage::FindCaseSensitively;
-
-    // calling with changed text with added or removed chars at end will result in current
-    // selection kept, if also matching new text
-    // behaviour on changed case sensitivity though is advancing to next match even if current
-    // would be still matching. as there is no control about currently shown match, nothing
-    // we can do about it. thankfully case sensitivity does not happen too often, so should
-    // not be too grave UX
-    // at least with webengine 5.9.1 there is a bug when switching from no-casesensitivy to
-    // casesensitivity, that global matches are not updated and the ones with non-matching casing
-    // still active. no workaround so far.
-    d->m_view->page()->findText(text, findFlags);
+StandardDocumentationView::StandardDocumentationView(DocumentationFindWidget* findWidget, QWidget* parent)
+    : QWidget(parent)
+    , d_ptr(new StandardDocumentationViewPrivate)
+{
+    findWidget->setEnabled(true);
+    // The stub search(), searchIncremental() and finishSearch() are not connected to.
 }
 
-void StandardDocumentationView::finishSearch()
+KDevelop::StandardDocumentationView::~StandardDocumentationView()
 {
-    Q_D(StandardDocumentationView);
-
-    // passing empty string to reset search, as told in API docs
-    d->m_view->page()->findText(QString());
 }
+
+#endif
 
 void StandardDocumentationView::initZoom(const QString& configSubGroup)
 {
@@ -230,6 +224,83 @@ void KDevelop::StandardDocumentationView::setOverrideCssFile(const QString& cssF
     }
     const auto cssCode = file.readAll();
     setOverrideCssCode(cssCode);
+}
+
+void StandardDocumentationView::contextMenuEvent(QContextMenuEvent* event)
+{
+    auto menu = createStandardContextMenu();
+    if (!menu) {
+        return;
+    }
+
+    menu->setAttribute(Qt::WA_DeleteOnClose);
+    menu->popup(event->globalPos());
+}
+
+void StandardDocumentationView::keyReleaseEvent(QKeyEvent* event)
+{
+    // Handle keyReleaseEvent instead of the usual keyPressEvent as a workaround
+    // for the conflicting reset font size Ctrl+0 shortcut added into KTextEditor
+    // in version 5.60. This new global shortcut prevents the Qt::Key_0 part of the
+    // shortcut from reaching KeyPress events, but it doesn't affect KeyRelease events.
+    // The end result is that Ctrl+0 always resets font size in the text editor
+    // because its shortcut is global. In addition, Ctrl+0 resets zoom factor in
+    // the current documentation provider if Documentation tool view has focus.
+    // Unfortunately there is no way to reset documentation zoom factor without
+    // simultaneously resetting font size in the text editor.
+    // An alternative workaround - creating one more Ctrl+0 shortcut -
+    // inevitably leads to conflicts with the KTextEditor's global shortcut.
+    Q_D(StandardDocumentationView);
+
+    if (d->m_zoomController && d->m_zoomController->handleKeyPressEvent(event)) {
+        return;
+    }
+    QWidget::keyReleaseEvent(event);
+}
+
+#if BUILD_DOC_VIEWER
+
+void StandardDocumentationView::search(const QString& text, DocumentationFindWidget::FindOptions options)
+{
+    Q_D(StandardDocumentationView);
+
+    QWebEnginePage::FindFlags ff = {};
+    if (options & DocumentationFindWidget::Previous)
+        ff |= QWebEnginePage::FindBackward;
+
+    if (options & DocumentationFindWidget::MatchCase)
+        ff |= QWebEnginePage::FindCaseSensitively;
+
+    d->m_view->page()->findText(text, ff);
+}
+
+void StandardDocumentationView::searchIncremental(const QString& text, DocumentationFindWidget::FindOptions options)
+{
+    Q_D(StandardDocumentationView);
+
+    QWebEnginePage::FindFlags findFlags;
+
+    if (options & DocumentationFindWidget::MatchCase)
+        findFlags |= QWebEnginePage::FindCaseSensitively;
+
+    // calling with changed text with added or removed chars at end will result in current
+    // selection kept, if also matching new text
+    // behaviour on changed case sensitivity though is advancing to next match even if current
+    // would be still matching. as there is no control about currently shown match, nothing
+    // we can do about it. thankfully case sensitivity does not happen too often, so should
+    // not be too grave UX
+    // at least with webengine 5.9.1 there is a bug when switching from no-casesensitivy to
+    // casesensitivity, that global matches are not updated and the ones with non-matching casing
+    // still active. no workaround so far.
+    d->m_view->page()->findText(text, findFlags);
+}
+
+void StandardDocumentationView::finishSearch()
+{
+    Q_D(StandardDocumentationView);
+
+    // passing empty string to reset search, as told in API docs
+    d->m_view->page()->findText(QString());
 }
 
 void StandardDocumentationView::setOverrideCssCode(const QByteArray& cssCode)
@@ -364,17 +435,6 @@ bool StandardDocumentationView::eventFilter(QObject* object, QEvent* event)
     return QWidget::eventFilter(object, event);
 }
 
-void StandardDocumentationView::contextMenuEvent(QContextMenuEvent* event)
-{
-    auto menu = createStandardContextMenu();
-    if (!menu) {
-        return;
-    }
-
-    menu->setAttribute(Qt::WA_DeleteOnClose);
-    menu->popup(event->globalPos());
-}
-
 void StandardDocumentationView::updateZoomFactor(double zoomFactor)
 {
     Q_D(StandardDocumentationView);
@@ -382,26 +442,55 @@ void StandardDocumentationView::updateZoomFactor(double zoomFactor)
     d->m_view->setZoomFactor(zoomFactor);
 }
 
-void StandardDocumentationView::keyReleaseEvent(QKeyEvent* event)
-{
-    // Handle keyReleaseEvent instead of the usual keyPressEvent as a workaround
-    // for the conflicting reset font size Ctrl+0 shortcut added into KTextEditor
-    // in version 5.60. This new global shortcut prevents the Qt::Key_0 part of the
-    // shortcut from reaching KeyPress events, but it doesn't affect KeyRelease events.
-    // The end result is that Ctrl+0 always resets font size in the text editor
-    // because its shortcut is global. In addition, Ctrl+0 resets zoom factor in
-    // the current documentation provider if Documentation tool view has focus.
-    // Unfortunately there is no way to reset documentation zoom factor without
-    // simultaneously resetting font size in the text editor.
-    // An alternative workaround - creating one more Ctrl+0 shortcut -
-    // inevitably leads to conflicts with the KTextEditor's global shortcut.
-    Q_D(StandardDocumentationView);
+#else
 
-    if (d->m_zoomController && d->m_zoomController->handleKeyPressEvent(event)) {
-        return;
-    }
-    QWidget::keyReleaseEvent(event);
+void StandardDocumentationView::search(const QString&, DocumentationFindWidget::FindOptions)
+{
 }
+
+void StandardDocumentationView::searchIncremental(const QString&, DocumentationFindWidget::FindOptions)
+{
+}
+
+void StandardDocumentationView::finishSearch()
+{
+}
+
+void StandardDocumentationView::setOverrideCssCode(const QByteArray&)
+{
+}
+
+void KDevelop::StandardDocumentationView::load(const QUrl&)
+{
+}
+
+void KDevelop::StandardDocumentationView::setHtml(const QString&)
+{
+}
+
+void KDevelop::StandardDocumentationView::installUrlSchemeHandler(const QByteArray&, QWebEngineUrlSchemeHandler*)
+{
+}
+
+void KDevelop::StandardDocumentationView::setDelegateLinks(bool)
+{
+}
+
+QMenu* StandardDocumentationView::createStandardContextMenu()
+{
+    return nullptr;
+}
+
+bool StandardDocumentationView::eventFilter(QObject*, QEvent*)
+{
+    return false;
+}
+
+void StandardDocumentationView::updateZoomFactor(double)
+{
+}
+
+#endif
 
 #include "standarddocumentationview.moc"
 #include "moc_standarddocumentationview.cpp"

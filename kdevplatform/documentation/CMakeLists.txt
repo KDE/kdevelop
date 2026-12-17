@@ -1,11 +1,5 @@
 add_definitions(-DTRANSLATION_DOMAIN=\"kdevplatform\")
 
-find_package(Qt6WebEngineWidgets CONFIG)
-set_package_properties(Qt6WebEngineWidgets PROPERTIES
-    PURPOSE "QtWebEngine, for integrated documentation"
-    URL "https://qt.io/"
-    TYPE REQUIRED)
-
 set(KDevPlatformDocumentation_LIB_SRCS
     standarddocumentationview.cpp
     documentationfindwidget.cpp
@@ -23,10 +17,14 @@ kdevplatform_add_library(KDevPlatformDocumentation SOURCES ${KDevPlatformDocumen
 target_link_libraries(KDevPlatformDocumentation
 PUBLIC
     KDev::Interfaces
-    Qt::WebEngineWidgets
 PRIVATE
     KDev::Util
 )
+if(BUILD_DOC_VIEWER)
+    target_link_libraries(KDevPlatformDocumentation PUBLIC Qt::WebEngineWidgets)
+else()
+    message(WARNING "Integrated documentation viewer will not function without QtWebEngine")
+endif()
 
 install(FILES
     documentationfindwidget.h

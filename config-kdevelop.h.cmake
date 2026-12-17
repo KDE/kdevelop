@@ -7,4 +7,6 @@
 
 #cmakedefine01 HAVE_KSYSGUARD
 
+#cmakedefine01 BUILD_DOC_VIEWER
+
 #endif // CONFIG_KDEVELOP_H
