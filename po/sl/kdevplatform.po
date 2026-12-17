@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:55+0000\n"
+"POT-Creation-Date: 2026-12-17 00:58+0000\n"
 "PO-Revision-Date: 2026-11-29 19:10+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -624,45 +624,45 @@ msgstr "Preimenuj"
 msgid "Rename file from \"%1\" to \"%2\"."
 msgstr "Preimenuj datoteko iz \"%1\" v \"%2\"."
 
-#: language/backgroundparser/backgroundparser.cpp:309
+#: language/backgroundparser/backgroundparser.cpp:326
 #, kde-format
 msgid "Parsing: %1"
 msgstr "Razčlenjevanje: %1"
 
-#: language/backgroundparser/backgroundparser.cpp:615
+#: language/backgroundparser/backgroundparser.cpp:634
 #: shell/settings/bgpreferences.cpp:68
 #, kde-format
 msgid "Background Parser"
 msgstr "Razčlenjevalnik v ozadju"
 
-#: language/backgroundparser/parsejob.cpp:313
+#: language/backgroundparser/parsejob.cpp:324
 #, kde-format
 msgctxt "%1: filename"
 msgid "Skipped file that is too large: '%1'"
 msgstr "Datoteka je bila preskočena, ker je prevelika: '%1'"
 
-#: language/backgroundparser/parsejob.cpp:315
+#: language/backgroundparser/parsejob.cpp:326
 #, kde-format
 msgctxt "%1: file size, %2: limit file size"
 msgid "The file is %1 and exceeds the limit of %2."
 msgstr "Datoteka je %1 in presega omejitev %2."
 
-#: language/backgroundparser/parsejob.cpp:327
+#: language/backgroundparser/parsejob.cpp:338
 #, kde-format
 msgid "Could not open file '%1'"
 msgstr "Ni bilo mogoče odpreti datoteke '%1'"
 
-#: language/backgroundparser/parsejob.cpp:330
+#: language/backgroundparser/parsejob.cpp:341
 #, kde-format
 msgid "File could not be read from disk."
 msgstr "Datoteke ni bilo mogoče prebrati iz diska."
 
-#: language/backgroundparser/parsejob.cpp:333
+#: language/backgroundparser/parsejob.cpp:344
 #, kde-format
 msgid "File could not be opened."
 msgstr "Datoteke ni bilo mogoče odpreti."
 
-#: language/backgroundparser/parsejob.cpp:336
+#: language/backgroundparser/parsejob.cpp:347
 #, kde-format
 msgid "File could not be read from disk due to permissions."
 msgstr "Datoteke ni bilo mogoče prebrati iz diska zaradi dovoljenj."
@@ -855,12 +855,12 @@ msgstr "Izgubljen vzdevek %1"
 msgid "invalid member-function %1 type %2"
 msgstr "neveljavna članska funkcija %1 vrste %2"
 
-#: language/duchain/declarationid.cpp:204
+#: language/duchain/declarationid.cpp:212
 #, kde-format
 msgid "(unknown direct declaration)"
 msgstr "(neznana neposredna deklaracija)"
 
-#: language/duchain/declarationid.cpp:207
+#: language/duchain/declarationid.cpp:215
 #, kde-format
 msgid "(missing)"
 msgstr "(manjkajoče)"
@@ -1740,7 +1740,7 @@ msgctxt "@info:tooltip"
 msgid "Move the selected dependency down in the list"
 msgstr "Premakne izbrano odvisnost navzdol po seznamu"
 
-#: serialization/itemrepository.h:318 serialization/itemrepository.h:1890
+#: serialization/itemrepository.h:321 serialization/itemrepository.h:1898
 #, kde-format
 msgid "Failed writing to %1, probably the disk is full"
 msgstr "Zapisovanje v %1 je spodletelo, verjetno je disk poln"

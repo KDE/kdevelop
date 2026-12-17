@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-05-10 00:42+0000\n"
+"POT-Creation-Date: 2026-12-17 00:58+0000\n"
 "PO-Revision-Date: 2026-05-10 08:05+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -243,7 +243,7 @@ msgstr "neveljavna datoteka API CMake projektnih podatkov"
 msgid "CMake Content Page"
 msgstr "Stran vsebine CMake"
 
-#: cmakemanager.cpp:692
+#: cmakemanager.cpp:690
 #, kde-format
 msgid ""
 "Configured project '%1' with outdated CMake data. As a result, KDevelop's "
@@ -258,7 +258,7 @@ msgstr ""
 "Da bi odpravili to težavo, z desno tipko miške kliknite element projekta v "
 "pogledu orodja projektov in kliknite 'Ponovno naloži'."
 
-#: cmakemanager.cpp:703
+#: cmakemanager.cpp:701
 #, kde-format
 msgid ""
 "Failed to configure project '%1' (error message: %2). As a result, "

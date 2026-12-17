@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdevelop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:55+0000\n"
+"POT-Creation-Date: 2026-12-17 00:58+0000\n"
 "PO-Revision-Date: 2026-11-22 00:10+0100\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -610,45 +610,45 @@ msgstr "이름 바꾸기"
 msgid "Rename file from \"%1\" to \"%2\"."
 msgstr "파일의 이름을 \"%1\"에서 \"%2\"(으)로 바꿉니다."
 
-#: language/backgroundparser/backgroundparser.cpp:309
+#: language/backgroundparser/backgroundparser.cpp:326
 #, kde-format
 msgid "Parsing: %1"
 msgstr "처리 중: %1"
 
-#: language/backgroundparser/backgroundparser.cpp:615
+#: language/backgroundparser/backgroundparser.cpp:634
 #: shell/settings/bgpreferences.cpp:68
 #, kde-format
 msgid "Background Parser"
 msgstr "백그라운드 파서"
 
-#: language/backgroundparser/parsejob.cpp:313
+#: language/backgroundparser/parsejob.cpp:324
 #, kde-format
 msgctxt "%1: filename"
 msgid "Skipped file that is too large: '%1'"
 msgstr "너무 큰 파일을 건너뜀: '%1'"
 
-#: language/backgroundparser/parsejob.cpp:315
+#: language/backgroundparser/parsejob.cpp:326
 #, kde-format
 msgctxt "%1: file size, %2: limit file size"
 msgid "The file is %1 and exceeds the limit of %2."
 msgstr "파일 크기가 %1이며 한계 %2를 초과합니다."
 
-#: language/backgroundparser/parsejob.cpp:327
+#: language/backgroundparser/parsejob.cpp:338
 #, kde-format
 msgid "Could not open file '%1'"
 msgstr "'%1' 파일을 열 수 없음"
 
-#: language/backgroundparser/parsejob.cpp:330
+#: language/backgroundparser/parsejob.cpp:341
 #, kde-format
 msgid "File could not be read from disk."
 msgstr "파일에서 읽을 수 없습니다."
 
-#: language/backgroundparser/parsejob.cpp:333
+#: language/backgroundparser/parsejob.cpp:344
 #, kde-format
 msgid "File could not be opened."
 msgstr "파일을 열 수 없습니다."
 
-#: language/backgroundparser/parsejob.cpp:336
+#: language/backgroundparser/parsejob.cpp:347
 #, kde-format
 msgid "File could not be read from disk due to permissions."
 msgstr "권한이 없어서 디스크에서 파일을 읽을 수 없습니다."
@@ -836,12 +836,12 @@ msgstr "별명 %1을(를) 잃어버림"
 msgid "invalid member-function %1 type %2"
 msgstr "잘못된 멤버 함수 %1 형식 %2"
 
-#: language/duchain/declarationid.cpp:204
+#: language/duchain/declarationid.cpp:212
 #, kde-format
 msgid "(unknown direct declaration)"
 msgstr "(알 수 없는 직접 선언)"
 
-#: language/duchain/declarationid.cpp:207
+#: language/duchain/declarationid.cpp:215
 #, kde-format
 msgid "(missing)"
 msgstr "(없음)"
@@ -1707,7 +1707,7 @@ msgctxt "@info:tooltip"
 msgid "Move the selected dependency down in the list"
 msgstr "선택한 의존성을 목록에서 아래로 이동"
 
-#: serialization/itemrepository.h:318 serialization/itemrepository.h:1890
+#: serialization/itemrepository.h:321 serialization/itemrepository.h:1898
 #, kde-format
 msgid "Failed writing to %1, probably the disk is full"
 msgstr "%1에 쓸 수 없음, 디스크 공간이 부족할 수 있음"

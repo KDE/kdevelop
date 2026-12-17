@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdevcmake\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-05-10 00:42+0000\n"
+"POT-Creation-Date: 2026-12-17 00:58+0000\n"
 "PO-Revision-Date: 2026-11-10 22:47+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -243,7 +243,7 @@ msgstr "neplatná data API projektu v souboru CMake"
 msgid "CMake Content Page"
 msgstr "Stránka s obsahem CMake"
 
-#: cmakemanager.cpp:692
+#: cmakemanager.cpp:690
 #, kde-format
 msgid ""
 "Configured project '%1' with outdated CMake data. As a result, KDevelop's "
@@ -258,7 +258,7 @@ msgstr ""
 "Chcete-li tento problém vyřešit, klikněte pravým tlačítkem myši na položku "
 "projektu v nástrojovém zobrazení projektů a vyberte možnost 'Načíst znovu'."
 
-#: cmakemanager.cpp:703
+#: cmakemanager.cpp:701
 #, kde-format
 msgid ""
 "Failed to configure project '%1' (error message: %2). As a result, "

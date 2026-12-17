@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdevplatform\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:55+0000\n"
+"POT-Creation-Date: 2026-12-17 00:58+0000\n"
 "PO-Revision-Date: 2025-06-22 11:37+0200\n"
 "Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.gal>\n"
 "Language-Team: Proxecto Trasno (proxecto@trasno.gal)\n"
@@ -628,45 +628,45 @@ msgstr "Renomear"
 msgid "Rename file from \"%1\" to \"%2\"."
 msgstr "Renomear o ficheiro «%1» como «%2»."
 
-#: language/backgroundparser/backgroundparser.cpp:309
+#: language/backgroundparser/backgroundparser.cpp:326
 #, kde-format
 msgid "Parsing: %1"
 msgstr "Analizando: %1"
 
-#: language/backgroundparser/backgroundparser.cpp:615
+#: language/backgroundparser/backgroundparser.cpp:634
 #: shell/settings/bgpreferences.cpp:68
 #, kde-format
 msgid "Background Parser"
 msgstr "Analizador en segundo plano"
 
-#: language/backgroundparser/parsejob.cpp:313
+#: language/backgroundparser/parsejob.cpp:324
 #, kde-format
 msgctxt "%1: filename"
 msgid "Skipped file that is too large: '%1'"
 msgstr "Omitiuse un ficheiro que é grande de máis: «%1»"
 
-#: language/backgroundparser/parsejob.cpp:315
+#: language/backgroundparser/parsejob.cpp:326
 #, kde-format
 msgctxt "%1: file size, %2: limit file size"
 msgid "The file is %1 and exceeds the limit of %2."
 msgstr "Este ficheiro é %1 é excede o límite de %2."
 
-#: language/backgroundparser/parsejob.cpp:327
+#: language/backgroundparser/parsejob.cpp:338
 #, kde-format
 msgid "Could not open file '%1'"
 msgstr "Non foi posíbel abrir o ficheiro «%1»"
 
-#: language/backgroundparser/parsejob.cpp:330
+#: language/backgroundparser/parsejob.cpp:341
 #, kde-format
 msgid "File could not be read from disk."
 msgstr "Non foi posíbel ler o ficheiro do disco."
 
-#: language/backgroundparser/parsejob.cpp:333
+#: language/backgroundparser/parsejob.cpp:344
 #, kde-format
 msgid "File could not be opened."
 msgstr "Non foi posíbel abrir o ficheiro."
 
-#: language/backgroundparser/parsejob.cpp:336
+#: language/backgroundparser/parsejob.cpp:347
 #, kde-format
 msgid "File could not be read from disk due to permissions."
 msgstr "Non foi posíbel ler o ficheiro do disco por causa dos permisos."
@@ -856,12 +856,12 @@ msgstr "Perdeuse o alias %1"
 msgid "invalid member-function %1 type %2"
 msgstr "función membro %1 de tipo %2 incorrecta"
 
-#: language/duchain/declarationid.cpp:204
+#: language/duchain/declarationid.cpp:212
 #, kde-format
 msgid "(unknown direct declaration)"
 msgstr "(declaración directa descoñecida)"
 
-#: language/duchain/declarationid.cpp:207
+#: language/duchain/declarationid.cpp:215
 #, kde-format
 msgid "(missing)"
 msgstr "(falta)"
@@ -1736,7 +1736,7 @@ msgctxt "@info:tooltip"
 msgid "Move the selected dependency down in the list"
 msgstr "Baixar a dependencia seleccionada na lista."
 
-#: serialization/itemrepository.h:318 serialization/itemrepository.h:1890
+#: serialization/itemrepository.h:321 serialization/itemrepository.h:1898
 #, kde-format
 msgid "Failed writing to %1, probably the disk is full"
 msgstr "A escritura en %1 fallou; probabelmente o disco estea cheo"

@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdevplatform\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:55+0000\n"
+"POT-Creation-Date: 2026-12-17 00:58+0000\n"
 "PO-Revision-Date: 2026-10-01 04:04+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -610,45 +610,45 @@ msgstr "重新命名"
 msgid "Rename file from \"%1\" to \"%2\"."
 msgstr "將 %1 重新命名為 %2。"
 
-#: language/backgroundparser/backgroundparser.cpp:309
+#: language/backgroundparser/backgroundparser.cpp:326
 #, kde-format
 msgid "Parsing: %1"
 msgstr "剖析中：%1"
 
-#: language/backgroundparser/backgroundparser.cpp:615
+#: language/backgroundparser/backgroundparser.cpp:634
 #: shell/settings/bgpreferences.cpp:68
 #, kde-format
 msgid "Background Parser"
 msgstr "背景剖析器"
 
-#: language/backgroundparser/parsejob.cpp:313
+#: language/backgroundparser/parsejob.cpp:324
 #, kde-format
 msgctxt "%1: filename"
 msgid "Skipped file that is too large: '%1'"
 msgstr "被略過的過大檔案：'%1'"
 
-#: language/backgroundparser/parsejob.cpp:315
+#: language/backgroundparser/parsejob.cpp:326
 #, kde-format
 msgctxt "%1: file size, %2: limit file size"
 msgid "The file is %1 and exceeds the limit of %2."
 msgstr "此檔案大小為 %1，限制為 %2。"
 
-#: language/backgroundparser/parsejob.cpp:327
+#: language/backgroundparser/parsejob.cpp:338
 #, kde-format
 msgid "Could not open file '%1'"
 msgstr "無法開啟檔案 %1"
 
-#: language/backgroundparser/parsejob.cpp:330
+#: language/backgroundparser/parsejob.cpp:341
 #, kde-format
 msgid "File could not be read from disk."
 msgstr "無法從磁碟中讀取檔案。"
 
-#: language/backgroundparser/parsejob.cpp:333
+#: language/backgroundparser/parsejob.cpp:344
 #, kde-format
 msgid "File could not be opened."
 msgstr "無法開啟檔案。"
 
-#: language/backgroundparser/parsejob.cpp:336
+#: language/backgroundparser/parsejob.cpp:347
 #, kde-format
 msgid "File could not be read from disk due to permissions."
 msgstr "因為權限問題，無法從磁碟中讀取檔案。"
@@ -835,12 +835,12 @@ msgstr "缺乏別名 %1"
 msgid "invalid member-function %1 type %2"
 msgstr "無效成員函式 %1 型態 %2"
 
-#: language/duchain/declarationid.cpp:204
+#: language/duchain/declarationid.cpp:212
 #, kde-format
 msgid "(unknown direct declaration)"
 msgstr "（未知的直接宣告）"
 
-#: language/duchain/declarationid.cpp:207
+#: language/duchain/declarationid.cpp:215
 #, kde-format
 msgid "(missing)"
 msgstr "（遺失）"
@@ -1703,7 +1703,7 @@ msgctxt "@info:tooltip"
 msgid "Move the selected dependency down in the list"
 msgstr "將所選的相依性在清單中向下移動"
 
-#: serialization/itemrepository.h:318 serialization/itemrepository.h:1890
+#: serialization/itemrepository.h:321 serialization/itemrepository.h:1898
 #, kde-format
 msgid "Failed writing to %1, probably the disk is full"
 msgstr "寫入 %1 時失敗，可能磁碟已滿"

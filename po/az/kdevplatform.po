@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdevelop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:55+0000\n"
+"POT-Creation-Date: 2026-12-17 00:58+0000\n"
 "PO-Revision-Date: 2025-12-12 22:01+0400\n"
 "Last-Translator: Kheyyam <xxmn77@gmail.com>\n"
 "Language-Team: Azerbaijani <kde-i18n-doc@kde.org>\n"
@@ -616,45 +616,45 @@ msgstr "Adını dəyişin"
 msgid "Rename file from \"%1\" to \"%2\"."
 msgstr "Faylın \"%1\" adını \"%2\" kimi dəyişin."
 
-#: language/backgroundparser/backgroundparser.cpp:309
+#: language/backgroundparser/backgroundparser.cpp:326
 #, kde-format
 msgid "Parsing: %1"
 msgstr "Təhlil olunur: %1"
 
-#: language/backgroundparser/backgroundparser.cpp:615
+#: language/backgroundparser/backgroundparser.cpp:634
 #: shell/settings/bgpreferences.cpp:68
 #, kde-format
 msgid "Background Parser"
 msgstr "Kodun arxa planda təhlili"
 
-#: language/backgroundparser/parsejob.cpp:313
+#: language/backgroundparser/parsejob.cpp:324
 #, kde-format
 msgctxt "%1: filename"
 msgid "Skipped file that is too large: '%1'"
 msgstr "Buraxılmış fayl çox genişdir: '%1'"
 
-#: language/backgroundparser/parsejob.cpp:315
+#: language/backgroundparser/parsejob.cpp:326
 #, kde-format
 msgctxt "%1: file size, %2: limit file size"
 msgid "The file is %1 and exceeds the limit of %2."
 msgstr "Fayl ölçüsü %1'dır və %2 limitini aşır."
 
-#: language/backgroundparser/parsejob.cpp:327
+#: language/backgroundparser/parsejob.cpp:338
 #, kde-format
 msgid "Could not open file '%1'"
 msgstr "'%1' faylı aşıla bilmədi"
 
-#: language/backgroundparser/parsejob.cpp:330
+#: language/backgroundparser/parsejob.cpp:341
 #, kde-format
 msgid "File could not be read from disk."
 msgstr ".Fayl diskdən oxuna bilmədi"
 
-#: language/backgroundparser/parsejob.cpp:333
+#: language/backgroundparser/parsejob.cpp:344
 #, kde-format
 msgid "File could not be opened."
 msgstr "Fayl açıla bilmədi."
 
-#: language/backgroundparser/parsejob.cpp:336
+#: language/backgroundparser/parsejob.cpp:347
 #, kde-format
 msgid "File could not be read from disk due to permissions."
 msgstr "İcazələr olmadığına görə fayl diskdən oxuna bilmədi."
@@ -848,12 +848,12 @@ msgstr "İtirilmiş ləqəb %1"
 msgid "invalid member-function %1 type %2"
 msgstr "etibarsız üzv funksiyası %1 növ %2"
 
-#: language/duchain/declarationid.cpp:204
+#: language/duchain/declarationid.cpp:212
 #, kde-format
 msgid "(unknown direct declaration)"
 msgstr "(bilinməyən birbaşa bildiriş)"
 
-#: language/duchain/declarationid.cpp:207
+#: language/duchain/declarationid.cpp:215
 #, kde-format
 msgid "(missing)"
 msgstr "*(çatışmır)"
@@ -1725,7 +1725,7 @@ msgctxt "@info:tooltip"
 msgid "Move the selected dependency down in the list"
 msgstr "Seçilmiş asılılıqları siyahının aşağısına köçürün"
 
-#: serialization/itemrepository.h:318 serialization/itemrepository.h:1890
+#: serialization/itemrepository.h:321 serialization/itemrepository.h:1898
 #, kde-format
 msgid "Failed writing to %1, probably the disk is full"
 msgstr "%1 mövqeyinə yazıla bilmədi, ola bilsin ki, disk dolub"

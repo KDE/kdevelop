@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-04 01:01+0000\n"
+"POT-Creation-Date: 2026-12-17 00:58+0000\n"
 "PO-Revision-Date: 2022-03-04 11:36+0300\n"
 "Last-Translator: Olesya Gerasimenko <translation-team@basealt.ru>\n"
 "Language-Team: Basealt Translation Team\n"
@@ -92,13 +92,13 @@ msgstr ""
 "KDEV_CLANG_BUILTIN_DIR вручную.\n"
 "Смотрите также https://bugs.kde.org/show_bug.cgi?id=393779"
 
-#: clangsupport.cpp:281
+#: clangsupport.cpp:279
 #, kde-format
 msgctxt "@action"
 msgid "Rename Declaration"
 msgstr "Переименовать объявление"
 
-#: clangsupport.cpp:288
+#: clangsupport.cpp:286
 #, kde-format
 msgctxt "@action"
 msgid "Move into Source"

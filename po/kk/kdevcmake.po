@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-05-10 00:42+0000\n"
+"POT-Creation-Date: 2026-12-17 00:58+0000\n"
 "PO-Revision-Date: 2013-05-31 02:17+0600\n"
 "Last-Translator: Sairan Kikkarin <sairan@computer.org>\n"
 "Language-Team: Kazakh <kde-i18n-doc@kde.org>\n"
@@ -256,7 +256,7 @@ msgstr ""
 msgid "CMake Content Page"
 msgstr "CMake мазмұны беті"
 
-#: cmakemanager.cpp:692
+#: cmakemanager.cpp:690
 #, kde-format
 msgid ""
 "Configured project '%1' with outdated CMake data. As a result, KDevelop's "
@@ -266,7 +266,7 @@ msgid ""
 "view and click 'Reload'."
 msgstr ""
 
-#: cmakemanager.cpp:703
+#: cmakemanager.cpp:701
 #, kde-format
 msgid ""
 "Failed to configure project '%1' (error message: %2). As a result, "

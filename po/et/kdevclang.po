@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-04 01:01+0000\n"
+"POT-Creation-Date: 2026-12-17 00:58+0000\n"
 "PO-Revision-Date: 2020-01-16 20:31+0200\n"
 "Last-Translator: Marek Laane <qiilaq69@gmail.com>\n"
 "Language-Team: Estonian <kde-et@lists.linux.ee>\n"
@@ -96,14 +96,14 @@ msgid ""
 "See also: https://bugs.kde.org/show_bug.cgi?id=393779"
 msgstr ""
 
-#: clangsupport.cpp:281
+#: clangsupport.cpp:279
 #, fuzzy, kde-format
 #| msgid "Rename Declaration"
 msgctxt "@action"
 msgid "Rename Declaration"
 msgstr "Muuda deklaratsiooni nime"
 
-#: clangsupport.cpp:288
+#: clangsupport.cpp:286
 #, fuzzy, kde-format
 #| msgid "Move into Source"
 msgctxt "@action"

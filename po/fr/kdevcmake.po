@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdevcmake\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-05-10 00:42+0000\n"
+"POT-Creation-Date: 2026-12-17 00:58+0000\n"
 "PO-Revision-Date: 2026-05-11 14:42+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
@@ -257,7 +257,7 @@ msgstr "Données de projet « API » non valables dans le fichier « CMake �
 msgid "CMake Content Page"
 msgstr "Page de contenu de CMake"
 
-#: cmakemanager.cpp:692
+#: cmakemanager.cpp:690
 #, kde-format
 msgid ""
 "Configured project '%1' with outdated CMake data. As a result, KDevelop's "
@@ -273,7 +273,7 @@ msgstr ""
 "Pour corriger ce problème, veuillez vous effectuer un clic droit sur "
 "l'élément du projet dans la vue des projets et cliquer sur « Recharger »."
 
-#: cmakemanager.cpp:703
+#: cmakemanager.cpp:701
 #, kde-format
 msgid ""
 "Failed to configure project '%1' (error message: %2). As a result, "

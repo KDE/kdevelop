@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdevelop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-05-10 00:42+0000\n"
+"POT-Creation-Date: 2026-12-17 00:58+0000\n"
 "PO-Revision-Date: 2024-12-20 21:52+0530\n"
 "Last-Translator: kali <skkalwar999@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -242,7 +242,7 @@ msgstr "अमान्य CMake सञ्चिका एपिआइ परि
 msgid "CMake Content Page"
 msgstr "CMake सामग्री पृष्ठ"
 
-#: cmakemanager.cpp:692
+#: cmakemanager.cpp:690
 #, kde-format
 msgid ""
 "Configured project '%1' with outdated CMake data. As a result, KDevelop's "
@@ -257,7 +257,7 @@ msgstr ""
 "एतत् समस्यां निवारयितुं कृपया projects tool view इत्यस्मिन् project item इत्यत्र राइट्-"
 "क्लिक् कृत्वा 'Reload' इत्यत्र क्लिक् कुर्वन्तु ।"
 
-#: cmakemanager.cpp:703
+#: cmakemanager.cpp:701
 #, kde-format
 msgid ""
 "Failed to configure project '%1' (error message: %2). As a result, "
