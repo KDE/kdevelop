@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdevelop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-07-06 00:43+0000\n"
+"POT-Creation-Date: 2026-12-18 01:01+0000\n"
 "PO-Revision-Date: 2024-08-21 00:35+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -199,12 +199,17 @@ msgctxt "@info:placeholder"
 msgid "Select a Qt Help file..."
 msgstr "Qt 도움말 파일 선택..."
 
-#: qthelpdocumentation.cpp:384
+#: qthelpdocumentation.cpp:389
 #, kde-format
 msgid "Could not find any documentation for '%1'"
 msgstr "'%1'의 문서를 찾을 수 없습니다."
 
-#: qthelpdocumentation.cpp:478
+#: qthelpdocumentation.cpp:403
+#, kde-format
+msgid "KDevelop was built without the documentation viewer"
+msgstr ""
+
+#: qthelpdocumentation.cpp:487
 #, kde-format
 msgid "%1 Home Page"
 msgstr "%1 홈페이지"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdevqthelp\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-07-06 00:43+0000\n"
+"POT-Creation-Date: 2026-12-18 01:01+0000\n"
 "PO-Revision-Date: 2025-05-17 02:21+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -204,12 +204,17 @@ msgctxt "@info:placeholder"
 msgid "Select a Qt Help file..."
 msgstr "Seleccione un archivo de ayuda de Qt…"
 
-#: qthelpdocumentation.cpp:384
+#: qthelpdocumentation.cpp:389
 #, kde-format
 msgid "Could not find any documentation for '%1'"
 msgstr "No se puede encontrar ninguna documentación para «%1»"
 
-#: qthelpdocumentation.cpp:478
+#: qthelpdocumentation.cpp:403
+#, kde-format
+msgid "KDevelop was built without the documentation viewer"
+msgstr ""
+
+#: qthelpdocumentation.cpp:487
 #, kde-format
 msgid "%1 Home Page"
 msgstr "Página de inicio de %1"
