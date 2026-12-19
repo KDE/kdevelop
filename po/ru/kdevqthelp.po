@@ -13,8 +13,8 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-18 01:01+0000\n"
-"PO-Revision-Date: 2026-02-10 20:30+0200\n"
-"Last-Translator: Alexander Yavorskiy <kekcuha@gmail.com>\n"
+"PO-Revision-Date: 2026-12-18 07:47+0200\n"
+"Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
@@ -222,7 +222,7 @@ msgstr "Найти документацию по запросу «%1» не уд
 #: qthelpdocumentation.cpp:403
 #, kde-format
 msgid "KDevelop was built without the documentation viewer"
-msgstr ""
+msgstr "KDevelop собран без средства просмотра документации"
 
 #: qthelpdocumentation.cpp:487
 #, kde-format

@@ -4,13 +4,13 @@
 #
 # Luiz Fernando Ranghetti <elchevive@opensuse.org>, 2009, 2017, 2019, 2020, 2023.
 # André Marcelo Alvarenga <alvarenga@kde.org>, 2009, 2010, 2011, 2012, 2013, 2014, 2016.
-# SPDX-FileCopyrightText: 2010, 2025 Marcus Vinícius de Andrade Gama <marcus.gama@kde.org>
+# SPDX-FileCopyrightText: 2010, 2025-2026 Marcus Vinícius de Andrade Gama <marcus.gama@kde.org>
 msgid ""
 msgstr ""
 "Project-Id-Version: kdevqthelp\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-18 01:01+0000\n"
-"PO-Revision-Date: 2025-08-07 06:50-0300\n"
+"PO-Revision-Date: 2026-12-18 08:44-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.04.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: qthelpconfig.cpp:46
 #, kde-format
@@ -214,7 +214,7 @@ msgstr "Não foi possível localizar uma documentação para '%1'"
 #: qthelpdocumentation.cpp:403
 #, kde-format
 msgid "KDevelop was built without the documentation viewer"
-msgstr ""
+msgstr "O KDevelop foi compilado sem o visualizador de documentação"
 
 #: qthelpdocumentation.cpp:487
 #, kde-format

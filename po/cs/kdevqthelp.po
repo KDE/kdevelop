@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kdevqthelp\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-18 01:01+0000\n"
-"PO-Revision-Date: 2026-11-10 22:48+0100\n"
+"PO-Revision-Date: 2026-12-18 10:33+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: qthelpconfig.cpp:46
 #, kde-format
@@ -211,7 +211,7 @@ msgstr "Pro '%1' nebyla nalezena žádná dokumentace"
 #: qthelpdocumentation.cpp:403
 #, kde-format
 msgid "KDevelop was built without the documentation viewer"
-msgstr ""
+msgstr "KDevelop byl sestaven bez prohlížeče dokumentace"
 
 #: qthelpdocumentation.cpp:487
 #, kde-format
