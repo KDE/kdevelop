@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kdevelop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-08-07 00:43+0000\n"
-"PO-Revision-Date: 2026-11-11 20:48+0200\n"
+"PO-Revision-Date: 2026-12-19 09:00+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -273,7 +273,7 @@ msgstr "Документация:"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Path to clazy documentation directory."
-msgstr "Путь к каталогу c документацией Clazy"
+msgstr "Путь к каталогу с документацией Clazy"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_parallelJobsEnabled)
 #: config/globalconfigpage.ui:85
@@ -474,7 +474,7 @@ msgid ""
 "parallel checking, which can lead to multiple fix-it applying for header "
 "files."
 msgstr ""
-"Создайте резевную копию кода перед применением исправлений. Для получения "
+"Создайте резервную копию кода перед применением исправлений. Для получения "
 "наилучших результатов также отключите \n"
 "параллельную проверку, которая может вызвать повторное применение "
 "исправлений к файлам заголовков."
@@ -617,4 +617,4 @@ msgstr "Путь к документации Clazy «%1» не существу�
 #: jobparameters.cpp:82
 #, kde-format
 msgid "Clazy documentation path '%1' is not a directory."
-msgstr "Путь к каталогу c документацией Clazy «%1» не указывает на каталог."
+msgstr "Путь к каталогу с документацией Clazy «%1» не указывает на каталог."
