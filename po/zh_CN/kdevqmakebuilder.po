@@ -29,12 +29,14 @@ msgid ""
 "The %1 directory is about to be removed in KDevelop's list.\n"
 "Do you want KDevelop to delete it in the file system as well?"
 msgstr ""
+"%1 目录将在 KDevelop 的列表中被删除。\n"
+"您想要KDevelop 同时在文件系统中删除它吗？"
 
 #: qmakebuilderpreferences.cpp:143
 #, kde-format
 msgctxt "@action:button"
 msgid "Do Not Delete"
-msgstr ""
+msgstr "不删除"
 
 #: qmakebuilderpreferences.cpp:148
 #, kde-format

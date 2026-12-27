@@ -39,6 +39,8 @@ msgid ""
 "<br />Your <code>lldb-mi</code> sent the following reply to a CLI command "
 "<code>version</code>:<br />"
 msgstr ""
+"无法检测到您的 <code>lldb-mi</code> 所使用的 LLDB 版本。<br />您的 "
+"<code>lldb-mi</code> 发送了以下回复给CLI 命令 <code>版本</code>:<br />"
 
 #: debugsession.cpp:356
 #, kde-format
@@ -46,6 +48,8 @@ msgid ""
 "Your <code>lldb-mi</code> must use LLDB version %1 or later.<br />But it is "
 "currently using LLDB version %2"
 msgstr ""
+"您的 <code>lldb-mi</code> 必须使用 LLDB 版本 %1 或更高版本。<br />但它当前使"
+"用的 LLDB 版本为 %2"
 
 #. i18n: ectx: ToolBar (debugToolBar)
 #: kdevlldbui.rc:19
