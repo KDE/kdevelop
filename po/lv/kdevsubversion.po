@@ -1,0 +1,484 @@
+# Latvian translation for kdevelop.
+# This file is distributed under the same license as the kdevelop package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kdevelop\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:51+0000\n"
+"PO-Revision-Date: 2026-12-27 15:33+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#: kdevsvnplugin.cpp:334
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy..."
+msgstr "Kopēt…"
+
+#: kdevsvnplugin.cpp:341
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Move..."
+msgstr "Pārvietot…"
+
+#: kdevsvnplugin.cpp:356 kdevsvnplugin.cpp:392
+#, kde-format
+msgid "Please select only one item for this operation"
+msgstr "Šai darbībai atlasiet tikai vienu vienumu"
+
+#: kdevsvnplugin.cpp:370
+#, kde-format
+msgctxt "@label"
+msgid "Destination file/directory"
+msgstr "Galamērķa datne/mape"
+
+#: kdevsvnplugin.cpp:382
+#, kde-format
+msgid "Copying only works on local files"
+msgstr "Kopēšana darbojas tikai ar lokālām datnēm"
+
+#: kdevsvnplugin.cpp:406
+#, kde-format
+msgid "Destination file/directory"
+msgstr "Galamērķa datne/mape"
+
+#: kdevsvnplugin.cpp:418
+#, kde-format
+msgid "Moving only works on local files/dirs"
+msgstr "Pārvietošana darbojas tikai ar lokālām datnēm/mapēm"
+
+#: kdevsvnplugin.cpp:425
+#, kde-format
+msgid "Subversion"
+msgstr "Subversion"
+
+#: svnaddjob.cpp:73
+#, kde-format
+msgid "Subversion Add"
+msgstr "Pievienot (Subversion)"
+
+#: svnaddjob.cpp:84
+#, kde-format
+msgid "Not enough information to add file"
+msgstr "Nepietiek informācijas, lai pievienotu datni"
+
+#: svnblamejob.cpp:130
+#, kde-format
+msgid "Subversion Annotate"
+msgstr "Anotēt (Subversion)"
+
+#: svnblamejob.cpp:143
+#, kde-format
+msgid "Not enough information to blame location"
+msgstr "Nepietiek informācijas, lai anotētu atrašanās vietu"
+
+#: svncheckoutjob.cpp:84
+#, kde-format
+msgid "Subversion Checkout"
+msgstr "Izgūt (Subversion)"
+
+#: svncheckoutjob.cpp:95
+#, kde-format
+msgid "Not enough information to checkout"
+msgstr "Nepietiek informācijas, lai izgūtu"
+
+#: svncommitjob.cpp:108
+#, kde-format
+msgid "Subversion Commit"
+msgstr "Iesniegt (Subversion)"
+
+#: svncommitjob.cpp:119
+#, kde-format
+msgid "Not enough information to execute commit"
+msgstr "Nepietiek informācijas, lai iesniegtu"
+
+#: svncommitjob.cpp:121
+#, kde-format
+msgid "Committing..."
+msgstr "Iesniedz…"
+
+#: svncopyjob.cpp:71
+#, kde-format
+msgid "Subversion Copy"
+msgstr "Kopēt (Subversion)"
+
+#: svncopyjob.cpp:82
+#, kde-format
+msgid "Not enough information to copy file"
+msgstr "Nepietiek informācijas, lai kopētu datni"
+
+#: svndiffjob.cpp:255
+#, kde-format
+msgid "Subversion Diff"
+msgstr "Atšķirības (Subversion)"
+
+#: svndiffjob.cpp:271
+#, kde-format
+msgid "Not enough information given to execute diff"
+msgstr "Nepietiek informācijas, lai noteiktu atšķirības"
+
+#: svnimportjob.cpp:86
+#, kde-format
+msgid "Subversion Import"
+msgstr "Importēt (Subversion)"
+
+#: svnimportjob.cpp:98
+#, kde-format
+msgid "Not enough information to import"
+msgstr "Nepietiek informācijas, lai importētu"
+
+#: svninfojob.cpp:82
+#, kde-format
+msgid "Subversion Info"
+msgstr "Informācija (Subversion)"
+
+#: svninfojob.cpp:113
+#, kde-format
+msgid "Not enough information to execute info job"
+msgstr "Nepietiek informācijas, lai izpildītu informācijas darbu"
+
+#: svninternaljobbase.cpp:87
+#, kde-format
+msgctxt "A file was marked to be added to svn"
+msgid "Added %1"
+msgstr "Pievienota %1"
+
+#: svninternaljobbase.cpp:90
+#, kde-format
+msgctxt "A file was marked for deletion from svn"
+msgid "Deleted %1"
+msgstr "Izdzēsta %1"
+
+#: svninternaljobbase.cpp:94
+#, kde-format
+msgctxt "A file was deleted during an svn update operation"
+msgid "Deleted %1"
+msgstr "Izdzēsta %1"
+
+#: svninternaljobbase.cpp:97
+#, kde-format
+msgctxt "A file was added during an svn update operation"
+msgid "Added %1"
+msgstr "Pievienota %1"
+
+#: svninternaljobbase.cpp:137
+#, kde-format
+msgid "Revision %1"
+msgstr "Revīzija %1"
+
+#: svninternaljobbase.cpp:140
+#, kde-format
+msgid "Updating externals: %1"
+msgstr "Atjaunina ārējās atsauces: %1"
+
+#: svninternaljobbase.cpp:148
+#, kde-format
+msgid "Sending %1"
+msgstr "Nosūta %1"
+
+#: svninternaljobbase.cpp:152
+#, kde-format
+msgid "Adding %1 using mimetype %2."
+msgstr "Pievieno %1 ar MIME tipu %2."
+
+#: svninternaljobbase.cpp:154
+#, kde-format
+msgid "Adding %1."
+msgstr "Pievieno %1."
+
+#: svninternaljobbase.cpp:158
+#, kde-format
+msgid "Deleting %1."
+msgstr "Dzēš %1."
+
+#: svninternaljobbase.cpp:161
+#, kde-format
+msgid "Replacing %1."
+msgstr "Aizstāj %1."
+
+#: svninternaljobbase.cpp:166
+#, kde-format
+msgid "Transmitting file data "
+msgstr "Pārraida datnes datus "
+
+#: svninternaljobbase.cpp:172
+#, kde-format
+msgid "Blame finished for revision %1, path %2"
+msgstr "Anotēšana pabeigta revīzijai %1, ceļš %2"
+
+#: svninternaljobbase.cpp:175
+#, kde-format
+msgid "Reverted working copy %1"
+msgstr "Darba kopija %1 atsaukta"
+
+#: svninternaljobbase.cpp:178
+#, kde-format
+msgid "Reverting failed on working copy %1"
+msgstr "Neizdevās atsaukt darba kopiju %1"
+
+#: svninternaljobbase.cpp:181
+#, kde-format
+msgid "Copied %1"
+msgstr "Nokopēta %1"
+
+#: svninternaljobbase.cpp:236
+#, kde-format
+msgid "Certificate is not yet valid."
+msgstr "Sertifikāts vēl nav derīgs."
+
+#: svninternaljobbase.cpp:240
+#, kde-format
+msgid "Certificate has expired."
+msgstr "Sertifikātam beidzies derīguma termiņš."
+
+#: svninternaljobbase.cpp:244
+#, kde-format
+msgid "Certificate's CN (hostname) doesn't match the remote hostname."
+msgstr ""
+"Sertifikāta CN (resursdatora nosaukums) neatbilst attālā resursdatora "
+"nosaukumam."
+
+#: svninternaljobbase.cpp:248
+#, kde-format
+msgid "Certificate authority is unknown."
+msgstr "Sertificēšanas iestāde nav zināma."
+
+#: svninternaljobbase.cpp:252
+#, kde-format
+msgid "Other unknown error."
+msgstr "Cita nezināma kļūda."
+
+#: svnjobbase.cpp:114
+#, kde-format
+msgid "Enter Login for: %1"
+msgstr "Ievadiet pierakstīšanās datus: %1"
+
+#: svnjobbase.cpp:188
+#, kde-format
+msgid "Completed"
+msgstr "Pabeigts"
+
+#: svnjobbase.cpp:203
+#, kde-format
+msgid ""
+"Error executing Job:\n"
+"%1"
+msgstr ""
+"Kļūda, izpildot darbu:\n"
+"%1"
+
+#: svnlogjob.cpp:105
+#, kde-format
+msgid "Subversion Log"
+msgstr "Žurnāls (Subversion)"
+
+#: svnlogjob.cpp:119
+#, kde-format
+msgid "Not enough information to log location"
+msgstr "Nepietiek informācijas, lai parādītu atrašanās vietas žurnālu"
+
+#: svnmovejob.cpp:83
+#, kde-format
+msgid "Subversion Move"
+msgstr "Pārvietot (Subversion)"
+
+#: svnmovejob.cpp:94
+#, kde-format
+msgid "Not enough information to move file"
+msgstr "Nepietiek informācijas, lai pārvietotu datni"
+
+#: svnremovejob.cpp:76
+#, kde-format
+msgid "Subversion Remove"
+msgstr "Noņemt (Subversion)"
+
+#: svnremovejob.cpp:87
+#, kde-format
+msgid "Not enough information to execute remove job"
+msgstr "Nepietiek informācijas, lai izpildītu noņemšanas darbu"
+
+#: svnrevertjob.cpp:74
+#, kde-format
+msgid "Subversion Revert"
+msgstr "Atsaukt (Subversion)"
+
+#: svnrevertjob.cpp:85
+#, kde-format
+msgid "Not enough information to execute revert"
+msgstr "Nepietiek informācijas, lai atsauktu"
+
+#: svnssldialog.cpp:28
+#, kde-format
+msgctxt "@title:window"
+msgid "SSL Server Certificate"
+msgstr "SSL servera sertifikāts"
+
+#: svnssldialog.cpp:30
+#, kde-format
+msgctxt "@action:button"
+msgid "Trust Permanently"
+msgstr "Uzticēties pastāvīgi"
+
+#: svnssldialog.cpp:31
+#, kde-format
+msgctxt "@action:button"
+msgid "Trust Temporarily"
+msgstr "Uzticēties īslaicīgi"
+
+#: svnssldialog.cpp:62
+#, kde-format
+msgctxt "@title:window"
+msgid "SSL Server Certificate: %1"
+msgstr "SSL servera sertifikāts: %1"
+
+#: svnstatusjob.cpp:117
+#, kde-format
+msgid "Subversion Status"
+msgstr "Statuss (Subversion)"
+
+#: svnstatusjob.cpp:130
+#, kde-format
+msgid "Not enough information to execute status job"
+msgstr "Nepietiek informācijas, lai izpildītu statusa darbu"
+
+#: svnupdatejob.cpp:107
+#, kde-format
+msgid "Subversion Update"
+msgstr "Atjaunināt (Subversion)"
+
+#: svnupdatejob.cpp:119
+#, kde-format
+msgid "Not enough Information to execute update"
+msgstr "Nepietiek informācijas, lai atjauninātu"
+
+#. i18n: ectx: property (text), widget (QLabel, labelForSrc)
+#: ui/importmetadatawidget.ui:20
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Source directory:"
+msgstr "Avota mape:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: ui/importmetadatawidget.ui:27
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Repository:"
+msgstr "Repozitorijs:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, dest)
+#: ui/importmetadatawidget.ui:34
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Repository location"
+msgstr "Repozitorija atrašanās vieta"
+
+#. i18n: ectx: property (whatsThis), widget (QLineEdit, dest)
+#: ui/importmetadatawidget.ui:37
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Choose the repository into which the source directory is imported"
+msgstr "Izvēlieties repozitoriju, kurā importēt avota mapi"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: ui/importmetadatawidget.ui:57
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Commit message:"
+msgstr "Iesnieguma ziņojums:"
+
+#. i18n: ectx: property (text), widget (QLabel, msgLabel)
+#: ui/ssltrustdialog.ui:17
+#, kde-format
+msgid ""
+"There were errors validating the server certificate.\n"
+"Do you want to trust this certificate?"
+msgstr ""
+"Pārbaudot servera sertifikātu, radās kļūdas.\n"
+"Vai vēlaties uzticēties šim sertifikātam?"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: ui/ssltrustdialog.ui:30
+#, kde-format
+msgid "Reasons why the validation failed"
+msgstr "Pārbaudes neveiksmes iemesli"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: ui/ssltrustdialog.ui:52
+#, kde-format
+msgctxt "@title:group"
+msgid "Certificate Information"
+msgstr "Sertifikāta informācija"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: ui/ssltrustdialog.ui:64
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Hostname:"
+msgstr "Resursdatora nosaukums:"
+
+#. i18n: ectx: property (text), widget (QLabel, hostname)
+#: ui/ssltrustdialog.ui:77
+#, kde-format
+msgid "someserver"
+msgstr "someserver"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: ui/ssltrustdialog.ui:84
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Issuer:"
+msgstr "Izdevējs:"
+
+#. i18n: ectx: property (text), widget (QLabel, issuer)
+#: ui/ssltrustdialog.ui:97
+#, kde-format
+msgid "someissuer"
+msgstr "someissuer"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: ui/ssltrustdialog.ui:104
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Valid from:"
+msgstr "Derīgs no:"
+
+#. i18n: ectx: property (text), widget (QLabel, validFrom)
+#: ui/ssltrustdialog.ui:117
+#, kde-format
+msgid "validfrom"
+msgstr "validfrom"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: ui/ssltrustdialog.ui:124
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Valid until:"
+msgstr "Derīgs līdz:"
+
+#. i18n: ectx: property (text), widget (QLabel, validUntil)
+#: ui/ssltrustdialog.ui:137
+#, kde-format
+msgid "validuntil"
+msgstr "validuntil"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: ui/ssltrustdialog.ui:144
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Fingerprint:"
+msgstr "Pirkstu nospiedums:"
+
+#. i18n: ectx: property (text), widget (QLabel, fingerprint)
+#: ui/ssltrustdialog.ui:157
+#, kde-format
+msgid "fingerprint"
+msgstr "fingerprint"

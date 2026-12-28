@@ -1,0 +1,110 @@
+# Latvian translation for kdevelop.
+# This file is distributed under the same license as the kdevelop package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kdevelop\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-07-06 00:43+0000\n"
+"PO-Revision-Date: 2026-12-27 15:33+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#: cmakebuilder.cpp:106
+#, kde-format
+msgid "Could not find the make builder. Check your installation"
+msgstr "Neizdevās atrast make būvētāju. Pārbaudiet instalāciju"
+
+#: cmakebuilder.cpp:133 cmakebuilder.cpp:159 cmakebuilder.cpp:186
+#, kde-format
+msgid "Could not find a builder for %1"
+msgstr "Neizdevās atrast būvētāju %1"
+
+#: cmakebuilder.cpp:199
+#, kde-format
+msgid "No build directory configured, cannot install"
+msgstr "Nav konfigurēta būvēšanas mape, nevar instalēt"
+
+#: cmakebuilder.cpp:209
+#, kde-format
+msgid "No build directory configured, cannot configure"
+msgstr "Nav konfigurēta būvēšanas mape, nevar konfigurēt"
+
+#: cmakebuilderpreferences.cpp:40
+#, kde-format
+msgctxt "@title:tab"
+msgid "CMake"
+msgstr "CMake"
+
+#: cmakebuilderpreferences.cpp:45
+#, kde-format
+msgctxt "@title:tab"
+msgid "Configure Global CMake Settings"
+msgstr "Konfigurēt globālos CMake iestatījumus"
+
+#. i18n: ectx: property (text), widget (QLabel, label1)
+#: cmakebuilderpreferences.ui:20
+#, kde-format
+msgctxt "@label:chooser"
+msgid "Default CMake executable:"
+msgstr "Noklusējuma CMake izpildāmā datne:"
+
+#. i18n: ectx: property (text), widget (QLabel, label2)
+#: cmakebuilderpreferences.ui:37
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Default generator:"
+msgstr "Noklusējuma ģenerators:"
+
+#: cmakejob.cpp:38 prunejob.cpp:25
+#, kde-format
+msgid "CMake"
+msgstr "CMake"
+
+#: cmakejob.cpp:56
+#, kde-format
+msgid "Internal error: no project specified to configure."
+msgstr "Iekšēja kļūda: nav norādīts konfigurējamais projekts."
+
+#: cmakejob.cpp:63
+#, kde-format
+msgid "Failed to create build directory %1."
+msgstr "Neizdevās izveidot būvēšanas mapi %1."
+
+#: cmakejob.cpp:139
+#, kde-format
+msgid "CMake: %1"
+msgstr "CMake: %1"
+
+#: prunejob.cpp:39
+#, kde-format
+msgid "No build directory configured, cannot clear the build directory"
+msgstr "Nav konfigurēta būvēšanas mape, nevar iztīrīt būvēšanas mapi"
+
+#: prunejob.cpp:45
+#, kde-format
+msgid "Wrong build directory, cannot clear the build directory"
+msgstr "Nepareiza būvēšanas mape, nevar iztīrīt būvēšanas mapi"
+
+#: prunejob.cpp:57
+#, kde-format
+msgid "%1> rm -rf %2"
+msgstr "%1> rm -rf %2"
+
+#: prunejob.cpp:72
+#, kde-format
+msgid "** Prune successful **"
+msgstr "** Būvējuma dzēšana izdevās **"
+
+#: prunejob.cpp:74
+#, kde-format
+msgid "** Prune failed: %1 **"
+msgstr "** Būvējuma dzēšana neizdevās: %1 **"

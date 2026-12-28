@@ -1,0 +1,6326 @@
+# Latvian translation for kdevelop.
+# This file is distributed under the same license as the kdevelop package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kdevelop\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-17 00:58+0000\n"
+"PO-Revision-Date: 2026-12-27 15:33+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Rihards Priedītis"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "rprieditis@gmail.com"
+
+#: debugger/breakpoint/breakpoint.cpp:195
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Error"
+msgstr "Kļūda"
+
+#: debugger/breakpoint/breakpoint.cpp:201
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Dirty"
+msgstr "Nesinhronizēts"
+
+#: debugger/breakpoint/breakpoint.cpp:203
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Pending"
+msgstr "Gaidošs"
+
+#: debugger/breakpoint/breakpoint.cpp:205
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Clean"
+msgstr "Sinhronizēts"
+
+#: debugger/breakpoint/breakpoint.cpp:238
+#, kde-format
+msgctxt "location (address)"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: debugger/breakpoint/breakpointdetails.cpp:48
+#: debugger/breakpoint/breakpointdetails.cpp:127
+#, kde-format
+msgid "Not hit yet"
+msgstr "Vēl nav sasniegts"
+
+#: debugger/breakpoint/breakpointdetails.cpp:52
+#, kde-format
+msgid "Ignore"
+msgstr "Ignorēt nākamās"
+
+#: debugger/breakpoint/breakpointdetails.cpp:60
+#, kde-format
+msgid "next hits"
+msgstr "reizes"
+
+#: debugger/breakpoint/breakpointdetails.cpp:112
+#, kde-format
+msgid "Breakpoint is <a href=\"pending\">pending</a>"
+msgstr "Pārtraukumpunkts <a href=\"pending\">gaida</a>"
+
+#: debugger/breakpoint/breakpointdetails.cpp:115
+#, kde-format
+msgid "Breakpoint is <a href=\"dirty\">dirty</a>"
+msgstr "Pārtraukumpunkts ir <a href=\"dirty\">nesinhronizēts</a>"
+
+#: debugger/breakpoint/breakpointdetails.cpp:118
+#, kde-format
+msgid "Breakpoint is active"
+msgstr "Pārtraukumpunkts ir aktīvs"
+
+#: debugger/breakpoint/breakpointdetails.cpp:125
+#, kde-format
+msgid "Hit %1 time"
+msgid_plural "Hit %1 times"
+msgstr[0] "Sasniegts %1 reizi"
+msgstr[1] "Sasniegts %1 reizes"
+msgstr[2] "Sasniegts %1 reižu"
+
+#: debugger/breakpoint/breakpointdetails.cpp:129
+#, kde-format
+msgid "Breakpoint has errors"
+msgstr "Pārtraukumpunktā ir kļūdas"
+
+#: debugger/breakpoint/breakpointdetails.cpp:142
+#, kde-format
+msgid ""
+"<b>Breakpoint is pending</b><p>Pending breakpoints are those that have been "
+"passed to GDB, but which are not yet installed in the target, because GDB "
+"cannot find the function or file to which the breakpoint refers. The most "
+"common case is a breakpoint in a shared library: GDB will insert this "
+"breakpoint only when the library is loaded.</p>"
+msgstr ""
+"<b>Pārtraukumpunkts gaida</b><p>Gaidošie pārtraukumpunkti ir tie, kas nodoti "
+"GDB, bet vēl nav ievietoti mērķī, jo GDB nevar atrast funkciju vai datni, uz "
+"kuru pārtraukumpunkts attiecas. Biežākais gadījums ir pārtraukumpunkts "
+"koplietotā bibliotēkā: GDB to ievietos tikai tad, kad bibliotēka būs "
+"ielādēta.</p>"
+
+#: debugger/breakpoint/breakpointdetails.cpp:155
+#, kde-format
+msgid ""
+"<b>Breakpoint is dirty</b><p>The breakpoint has not yet been passed to the "
+"debugger.</p>"
+msgstr ""
+"<b>Pārtraukumpunkts ir nesinhronizēts</b><p>Pārtraukumpunkts vēl nav nodots "
+"atkļūdotājam.</p>"
+
+#: debugger/breakpoint/breakpointmodel.cpp:119
+#, kde-format
+msgid "Breakpoint"
+msgstr "Pārtraukumpunkts"
+
+#: debugger/breakpoint/breakpointmodel.cpp:357
+#, kde-format
+msgid "Breakpoint not found"
+msgstr "Pārtraukumpunkts nav atrasts"
+
+#: debugger/breakpoint/breakpointmodel.cpp:357
+#, kde-format
+msgid "Couldn't find breakpoint at %1:%2"
+msgstr "Neizdevās atrast pārtraukumpunktu %1:%2"
+
+#: debugger/breakpoint/breakpointmodel.cpp:363
+#, kde-format
+msgid "&Breakpoint"
+msgstr "&Pārtraukumpunkts"
+
+#: debugger/breakpoint/breakpointmodel.cpp:369
+#, kde-format
+msgid "&Disable Breakpoint"
+msgstr "&Izslēgt pārtraukumpunktu"
+
+#: debugger/breakpoint/breakpointmodel.cpp:370
+#, kde-format
+msgid "&Enable Breakpoint"
+msgstr "&Ieslēgt pārtraukumpunktu"
+
+#: debugger/breakpoint/breakpointmodel.cpp:373
+#, kde-format
+msgid "&Bookmark"
+msgstr "&Grāmatzīme"
+
+#: debugger/breakpoint/breakpointmodel.cpp:415
+#: debugger/variable/variablecollection.cpp:422
+#: debugger/variable/variabletooltip.cpp:79
+#, kde-format
+msgid "Type"
+msgstr "Tips"
+
+#: debugger/breakpoint/breakpointmodel.cpp:416
+#, kde-format
+msgid "Location"
+msgstr "Atrašanās vieta"
+
+#: debugger/breakpoint/breakpointmodel.cpp:417
+#, kde-format
+msgid "Condition"
+msgstr "Nosacījums"
+
+#: debugger/breakpoint/breakpointmodel.cpp:421
+#, kde-format
+msgid "Active status"
+msgstr "Aktivitātes statuss"
+
+#: debugger/breakpoint/breakpointmodel.cpp:422
+#, kde-format
+msgid "State"
+msgstr "Stāvoklis"
+
+#: debugger/breakpoint/breakpointmodel.cpp:646
+#, kde-format
+msgid ""
+"A breakpoint cannot be added to an untitled document. Please save the "
+"document first."
+msgstr ""
+"Pārtraukumpunktu nevar pievienot dokumentam bez nosaukuma. Vispirms "
+"saglabājiet dokumentu."
+
+#: debugger/breakpoint/breakpointwidget.cpp:59
+#, kde-format
+msgctxt "@title:window"
+msgid "Debugger Breakpoints"
+msgstr "Atkļūdotāja pārtraukumpunkti"
+
+#: debugger/breakpoint/breakpointwidget.cpp:60
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Displays a list of breakpoints with their current status. Clicking on a "
+"breakpoint item allows you to change the breakpoint and will take you to the "
+"source in the editor window."
+msgstr ""
+"Parāda pārtraukumpunktu sarakstu ar to pašreizējo statusu. Noklikšķinot uz "
+"pārtraukumpunkta, varat to mainīt, un redaktora logā tiks atvērts "
+"attiecīgais pirmkods."
+
+#: debugger/breakpoint/breakpointwidget.cpp:86
+#, kde-format
+msgid "Breakpoint Details"
+msgstr "Pārtraukumpunkta informācija"
+
+#: debugger/breakpoint/breakpointwidget.cpp:95
+#, kde-format
+msgid "New code breakpoint ..."
+msgstr "Jauns koda pārtraukumpunkts…"
+
+#: debugger/breakpoint/breakpointwidget.cpp:96
+#, kde-format
+msgid "Enter condition ..."
+msgstr "Ievadiet nosacījumu…"
+
+#: debugger/breakpoint/breakpointwidget.cpp:124
+#, kde-format
+msgctxt "New breakpoint"
+msgid "&New"
+msgstr "&Jauns"
+
+#: debugger/breakpoint/breakpointwidget.cpp:128
+#, kde-format
+msgctxt "Code breakpoint"
+msgid "&Code"
+msgstr "&Kods"
+
+#: debugger/breakpoint/breakpointwidget.cpp:136
+#, kde-format
+msgctxt "Data breakpoint"
+msgid "Data &Write"
+msgstr "Datu &rakstīšana"
+
+#: debugger/breakpoint/breakpointwidget.cpp:139
+#, kde-format
+msgctxt "Data read breakpoint"
+msgid "Data &Read"
+msgstr "Datu &lasīšana"
+
+#: debugger/breakpoint/breakpointwidget.cpp:142
+#, kde-format
+msgctxt "Data access breakpoint"
+msgid "Data &Access"
+msgstr "Datu &piekļuve"
+
+#: debugger/breakpoint/breakpointwidget.cpp:147
+#, kde-format
+msgid "&Delete"
+msgstr "&Dzēst"
+
+#: debugger/breakpoint/breakpointwidget.cpp:156
+#, kde-format
+msgid "Disable &All"
+msgstr "Izslēgt &visus"
+
+#: debugger/breakpoint/breakpointwidget.cpp:157
+#, kde-format
+msgid "&Enable All"
+msgstr "&Ieslēgt visus"
+
+#: debugger/breakpoint/breakpointwidget.cpp:158
+#, kde-format
+msgid "&Remove All"
+msgstr "&Noņemt visus"
+
+#: debugger/framestack/framestackmodel.cpp:187
+#, kde-format
+msgctxt "#thread-id at function-name or address"
+msgid "#%1 at %2 (crashed)"
+msgstr "#%1 — %2 (avarēja)"
+
+#: debugger/framestack/framestackmodel.cpp:189
+#, kde-format
+msgctxt "#thread-id at function-name or address"
+msgid "#%1 at %2"
+msgstr "#%1 — %2"
+
+#: debugger/framestack/framestackmodel.cpp:290
+#, kde-format
+msgid "Depth"
+msgstr "Dziļums"
+
+#: debugger/framestack/framestackmodel.cpp:292
+#: language/duchain/navigation/abstractnavigationcontext.cpp:522
+#, kde-format
+msgid "Function"
+msgstr "Funkcija"
+
+#: debugger/framestack/framestackmodel.cpp:294
+#, kde-format
+msgid "Source"
+msgstr "Avots"
+
+#: debugger/framestack/framestackwidget.cpp:68
+#, kde-format
+msgid ""
+"<b>Frame stack</b>Often referred to as the \"call stack\", this is a list "
+"showing which function is currently active, and what called each function to "
+"get to this point in your program. By clicking on an item you can see the "
+"values in any of the previous calling functions."
+msgstr ""
+"<b>Kadru steks</b>To bieži sauc arī par „izsaukumu steku“. Tas ir saraksts, "
+"kas rāda, kura funkcija pašlaik ir aktīva un kas izsauca katru funkciju, lai "
+"programma nonāktu līdz šim punktam. Noklikšķinot uz vienuma, varat redzēt "
+"vērtības jebkurā no iepriekšējām izsaucošajām funkcijām."
+
+#: debugger/framestack/framestackwidget.cpp:104
+#, kde-format
+msgid "Threads:"
+msgstr "Pavedieni:"
+
+#: debugger/framestack/framestackwidget.cpp:231
+#, kde-format
+msgctxt "#frame function() at file"
+msgid "#%1 %2() at %3\n"
+msgstr "#%1 %2() — %3\n"
+
+#: debugger/framestack/framestackwidget.cpp:234
+#, kde-format
+msgctxt "#frame function() at file:line"
+msgid "#%1 %2() at %3:%4\n"
+msgstr "#%1 %2() — %3:%4\n"
+
+#: debugger/interfaces/ibreakpointcontroller.cpp:87
+#, kde-format
+msgid "Breakpoint hit: %1"
+msgstr "Sasniegts pārtraukumpunkts: %1"
+
+#: debugger/interfaces/ibreakpointcontroller.cpp:93
+#, kde-format
+msgid "Watchpoint hit: %1"
+msgstr "Sasniegts novērošanas punkts: %1"
+
+#: debugger/util/pathmappings.cpp:86
+#, kde-format
+msgid "Remote Path"
+msgstr "Attālais ceļš"
+
+#: debugger/util/pathmappings.cpp:88
+#, kde-format
+msgid "Local Path"
+msgstr "Lokālais ceļš"
+
+#: debugger/util/pathmappings.cpp:217
+#, kde-format
+msgid "Delete"
+msgstr "Dzēst"
+
+#: debugger/variable/variablecollection.cpp:221
+#: language/duchain/problem.cpp:190 shell/filteredproblemstore.cpp:155
+#, kde-format
+msgid "Error"
+msgstr "Kļūda"
+
+#: debugger/variable/variablecollection.cpp:243
+#, kde-format
+msgid "Auto"
+msgstr "Automātiskie"
+
+#: debugger/variable/variablecollection.cpp:418
+#, kde-format
+msgid "Locals"
+msgstr "Lokālie"
+
+#. i18n: ectx: property (text), widget (QLabel, configName)
+#: debugger/variable/variablecollection.cpp:422
+#: debugger/variable/variabletooltip.cpp:79
+#: shell/launchconfigurationdialog.ui:110
+#, kde-format
+msgid "Name"
+msgstr "Nosaukums"
+
+#: debugger/variable/variablecollection.cpp:422
+#: debugger/variable/variabletooltip.cpp:79
+#, kde-format
+msgid "Value"
+msgstr "Vērtība"
+
+#: debugger/variable/variabletooltip.cpp:115
+#, kde-format
+msgid "Watch This"
+msgstr "Novērot šo"
+
+#: debugger/variable/variabletooltip.cpp:117
+#, kde-format
+msgid "Stop on Change"
+msgstr "Apturēt pie izmaiņām"
+
+#: debugger/variable/variablewidget.cpp:87
+#, kde-format
+msgid "Debugger Variables"
+msgstr "Atkļūdotāja mainīgie"
+
+#: debugger/variable/variablewidget.cpp:105
+#, kde-format
+msgctxt "@option:check"
+msgid "Auto-resize columns on click"
+msgstr "Noklikšķinot automātiski mainīt kolonnu platumu"
+
+#: debugger/variable/variablewidget.cpp:121
+#, kde-format
+msgid ""
+"<b>Variable tree</b>The variable tree allows you to see the values of local "
+"variables and arbitrary expressions.<br />Local variables are displayed "
+"automatically and are updated as you step through your program. For each "
+"expression you enter, you can either evaluate it once, or \"watch\" it (make "
+"it auto-updated). Expressions that are not auto-updated can be updated "
+"manually from the context menu. Expressions can be renamed to more "
+"descriptive names by clicking on the name column.<br />To change the value "
+"of a variable or an expression, click on the value.<br />"
+msgstr ""
+"<b>Mainīgo koks</b>Mainīgo kokā var redzēt lokālo mainīgo un patvaļīgu "
+"izteiksmju vērtības.<br />Lokālie mainīgie tiek parādīti automātiski un "
+"atjaunināti, kamēr jūs soli pa solim izpildāt programmu. Katru ievadīto "
+"izteiksmi varat vai nu izrēķināt vienreiz, vai „novērot“ (atjaunināt "
+"automātiski). Izteiksmes, kas netiek atjauninātas automātiski, var "
+"atjaunināt ar roku no konteksta izvēlnes. Izteiksmes var pārdēvēt par "
+"aprakstošākiem nosaukumiem, noklikšķinot uz nosaukuma kolonnas.<br />Lai "
+"mainītu mainīgā vai izteiksmes vērtību, noklikšķiniet uz vērtības.<br />"
+
+#: debugger/variable/variablewidget.cpp:135
+#, kde-format
+msgid "<b>Expression entry</b>Type in expression to watch."
+msgstr "<b>Izteiksmes ievade</b>Ievadiet izteiksmi, ko novērot."
+
+#: debugger/variable/variablewidget.cpp:212
+#, kde-format
+msgid "&Format"
+msgstr "&Formāts"
+
+#: debugger/variable/variablewidget.cpp:217
+#, kde-format
+msgid "&Natural"
+msgstr "&Dabiskais"
+
+#: debugger/variable/variablewidget.cpp:222
+#, kde-format
+msgid "&Binary"
+msgstr "&Binārais"
+
+#: debugger/variable/variablewidget.cpp:227
+#, kde-format
+msgid "&Octal"
+msgstr "&Oktālais"
+
+#: debugger/variable/variablewidget.cpp:232
+#, kde-format
+msgid "&Decimal"
+msgstr "&Decimālais"
+
+#: debugger/variable/variablewidget.cpp:237
+#, kde-format
+msgid "&Hexadecimal"
+msgstr "&Heksadecimālais"
+
+#: debugger/variable/variablewidget.cpp:252
+#, kde-format
+msgid "Remove Watch Variable"
+msgstr "Noņemt novērojamo mainīgo"
+
+#: debugger/variable/variablewidget.cpp:259
+#, kde-format
+msgid "&Copy Value"
+msgstr "&Kopēt vērtību"
+
+#: debugger/variable/variablewidget.cpp:264
+#, kde-format
+msgid "&Stop on Change"
+msgstr "&Apturēt pie izmaiņām"
+
+#: debugger/variable/variablewidget.cpp:287
+#, kde-format
+msgctxt "%1 - the name of a GDB variable, e.g. \"$1\""
+msgid "%1 (last function return value)"
+msgstr "%1 (pēdējās funkcijas atgrieztā vērtība)"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: documentation/documentationfindwidget.ui:42
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Find:"
+msgstr "Meklēt:"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, nextButton)
+#: documentation/documentationfindwidget.ui:56
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Jump to next match"
+msgstr "Iet uz nākamo atbilstību"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, previousButton)
+#: documentation/documentationfindwidget.ui:69
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Jump to previous match"
+msgstr "Iet uz iepriekšējo atbilstību"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, matchCase)
+#: documentation/documentationfindwidget.ui:82
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Match case sensitive"
+msgstr "Reģistrjutīga atbilstība"
+
+#: documentation/documentationview.cpp:38
+#: shell/settings/documentationpreferences.cpp:25
+#, kde-format
+msgid "Documentation"
+msgstr "Dokumentācija"
+
+#: documentation/documentationview.cpp:69
+#, kde-format
+msgctxt "@action go back"
+msgid "Back"
+msgstr "Atpakaļ"
+
+#: documentation/documentationview.cpp:74
+#, kde-format
+msgctxt "@action go forward"
+msgid "Forward"
+msgstr "Uz priekšu"
+
+#: documentation/documentationview.cpp:79
+#, kde-format
+msgctxt "@action go to start page"
+msgid "Home"
+msgstr "Sākums"
+
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, branchFilterEdit)
+#: documentation/documentationview.cpp:93 shell/sessioncontroller.cpp:585
+#: vcs/dvcs/ui/branchmanager.ui:143
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Search..."
+msgstr "Meklēt…"
+
+#: documentation/documentationview.cpp:111
+#, kde-format
+msgctxt "@action"
+msgid "Find in Text..."
+msgstr "Meklēt tekstā…"
+
+#: documentation/documentationview.cpp:112
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Find in text of current documentation page"
+msgstr "Meklēt pašreizējās dokumentācijas lapas tekstā"
+
+#: interfaces/contextmenuextension.cpp:133
+#, kde-format
+msgctxt "@title:menu"
+msgid "Debug"
+msgstr "Atkļūdot"
+
+#: interfaces/contextmenuextension.cpp:134
+#, kde-format
+msgctxt "@title:menu"
+msgid "Refactor"
+msgstr "Pārstrukturēt"
+
+#: interfaces/contextmenuextension.cpp:136
+#, kde-format
+msgctxt "@title:menu"
+msgid "Analyze Current File With"
+msgstr "Analizēt pašreizējo datni ar"
+
+#: interfaces/contextmenuextension.cpp:137
+#, kde-format
+msgctxt "@title:menu"
+msgid "Analyze Current Project With"
+msgstr "Analizēt pašreizējo projektu ar"
+
+#: interfaces/isourceformatter.cpp:221
+#, kde-format
+msgid ""
+"The executable %1 cannot be found. Please make sure it is installed and can "
+"be executed. <br />The plugin will not work until you fix this problem."
+msgstr ""
+"Izpildāmo datni %1 nevar atrast. Pārliecinieties, ka tā ir instalēta un "
+"izpildāma.<br />Kamēr šī problēma nav novērsta, spraudnis nedarbosies."
+
+#: language/assistant/renameaction.cpp:69
+#, kde-format
+msgid "Rename \"%1\" to \"%2\""
+msgstr "Pārdēvēt „%1“ par „%2“"
+
+#: language/assistant/renameaction.cpp:109
+#: language/assistant/renamefileaction.cpp:77
+#: language/codegen/basicrefactoring.cpp:343
+#: language/codegen/basicrefactoring.cpp:353
+#: language/codegen/basicrefactoring.cpp:367
+#, kde-format
+msgid "Failed to apply changes: %1"
+msgstr "Neizdevās piemērot izmaiņas: %1"
+
+#: language/assistant/renameassistant.cpp:108
+#, kde-format
+msgid "Rename"
+msgstr "Pārdēvēt"
+
+#: language/assistant/renamefileaction.cpp:50
+#, kde-format
+msgid "Rename file from \"%1\" to \"%2\"."
+msgstr "Pārdēvēt datni „%1“ par „%2“."
+
+#: language/backgroundparser/backgroundparser.cpp:326
+#, kde-format
+msgid "Parsing: %1"
+msgstr "Parsē: %1"
+
+#: language/backgroundparser/backgroundparser.cpp:634
+#: shell/settings/bgpreferences.cpp:68
+#, kde-format
+msgid "Background Parser"
+msgstr "Fona parsētājs"
+
+#: language/backgroundparser/parsejob.cpp:324
+#, kde-format
+msgctxt "%1: filename"
+msgid "Skipped file that is too large: '%1'"
+msgstr "Izlaista pārāk liela datne: „%1“"
+
+#: language/backgroundparser/parsejob.cpp:326
+#, kde-format
+msgctxt "%1: file size, %2: limit file size"
+msgid "The file is %1 and exceeds the limit of %2."
+msgstr "Datnes izmērs ir %1, un tas pārsniedz ierobežojumu %2."
+
+#: language/backgroundparser/parsejob.cpp:338
+#, kde-format
+msgid "Could not open file '%1'"
+msgstr "Neizdevās atvērt datni „%1“"
+
+#: language/backgroundparser/parsejob.cpp:341
+#, kde-format
+msgid "File could not be read from disk."
+msgstr "Datni neizdevās nolasīt no diska."
+
+#: language/backgroundparser/parsejob.cpp:344
+#, kde-format
+msgid "File could not be opened."
+msgstr "Datni neizdevās atvērt."
+
+#: language/backgroundparser/parsejob.cpp:347
+#, kde-format
+msgid "File could not be read from disk due to permissions."
+msgstr "Datni neizdevās nolasīt no diska atļauju dēļ."
+
+#: language/backgroundparser/parseprojectjob.cpp:74
+#, kde-format
+msgid "Process 1 file in %2"
+msgid_plural "Process %1 files in %2"
+msgstr[0] "Apstrādāt %1 datni (%2)"
+msgstr[1] "Apstrādāt %1 datnes (%2)"
+msgstr[2] "Apstrādāt %1 datņu (%2)"
+
+#: language/classmodel/allclassesfolder.cpp:22
+#, kde-format
+msgid "All projects classes"
+msgstr "Visu projektu klases"
+
+#: language/classmodel/classmodelnode.cpp:338
+#, kde-format
+msgid "Base classes"
+msgstr "Bāzes klases"
+
+#: language/classmodel/classmodelnode.cpp:369
+#, kde-format
+msgid "Derived classes"
+msgstr "Atvasinātās klases"
+
+#: language/classmodel/projectfolder.cpp:18
+#, kde-format
+msgid "Classes in project %1"
+msgstr "Projekta %1 klases"
+
+#: language/codecompletion/codecompletionitem.cpp:126
+#, kde-format
+msgid "not implemented"
+msgstr "nav realizēts"
+
+#: language/codegen/basicrefactoring.cpp:91
+#, kde-format
+msgctxt "@action"
+msgid "Rename \"%1\"..."
+msgstr "Pārdēvēt „%1“…"
+
+#: language/codegen/basicrefactoring.cpp:221
+#, kde-format
+msgid "No declaration under cursor"
+msgstr "Zem kursora nav deklarācijas"
+
+#: language/codegen/basicrefactoring.cpp:227
+#, kde-format
+msgid "Declaration is located in non-writable file %1."
+msgstr "Deklarācija atrodas nerakstāmā datnē %1."
+
+#: language/codegen/basicrefactoring.cpp:296
+#, kde-format
+msgctxt "@title:window Renaming some declaration"
+msgid "Rename \"%1\""
+msgstr "Pārdēvēt „%1“"
+
+#: language/codegen/basicrefactoring.cpp:300
+#, kde-format
+msgctxt "@title:tab"
+msgid "Uses"
+msgstr "Lietojumi"
+
+#: language/codegen/basicrefactoring.cpp:302
+#, kde-format
+msgctxt "@title:tab"
+msgid "Declaration Info"
+msgstr "Informācija par deklarāciju"
+
+#: language/codegen/basicrefactoring.cpp:309
+#, kde-format
+msgid "Renaming \"%1\" to \"%2\""
+msgstr "Pārdēvē „%1“ par „%2“"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, RenameDialog)
+#: language/codegen/basicrefactoring.ui:14
+#, kde-format
+msgctxt "@title:window"
+msgid "Rename"
+msgstr "Pārdēvēt"
+
+#. i18n: ectx: property (text), widget (QLabel, newNameLabel)
+#: language/codegen/basicrefactoring.ui:22
+#, kde-format
+msgctxt "@label:textbox"
+msgid "&New name:"
+msgstr "&Jaunais nosaukums:"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, goButton)
+#: language/codegen/basicrefactoring.ui:35
+#, kde-format
+msgid ""
+"<html><head/><body><p>&quot;Note: All overloaded functions, overloads, "
+"forward-declarations, etc. will be renamed too&quot;</p></body></html>"
+msgstr ""
+"<html><head/><body><p>&quot;Piezīme: tiks pārdēvētas arī visas pārslogotās "
+"funkcijas, pārslogojumi, pirmsdeklarācijas utt.&quot;</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QPushButton, goButton)
+#: language/codegen/basicrefactoring.ui:38
+#, kde-format
+msgctxt "@action:button"
+msgid "&Rename"
+msgstr "&Pārdēvēt"
+
+#. i18n: ectx: property (text), widget (QPushButton, cancelButton)
+#: language/codegen/basicrefactoring.ui:45
+#, kde-format
+msgctxt "@action:button"
+msgid "&Cancel"
+msgstr "&Atcelt"
+
+#: language/codegen/documentchangeset.cpp:112
+#, kde-format
+msgctxt "text range line:column->line:column"
+msgid "%1:%2->%3:%4"
+msgstr "%1:%2->%3:%4"
+
+#: language/codegen/documentchangeset.cpp:252
+#, kde-format
+msgid "Could not rename '%1' to '%2'"
+msgstr "Neizdevās pārdēvēt „%1“ par „%2“"
+
+#: language/codegen/documentchangeset.cpp:342
+#, kde-format
+msgctxt ""
+"Inconsistent change in <filename> between <range>, found <oldText> "
+"(encountered <foundText>) -> <newText>"
+msgid ""
+"Inconsistent change in %1 between %2, found %3 (encountered \"%4\") -> \"%5\""
+msgstr ""
+"Nekonsekventa izmaiņa datnē %1 diapazonā %2: atrasts %3 (sastapts „%4“) -> "
+"„%5“"
+
+#: language/codegen/documentchangeset.cpp:363
+#, kde-format
+msgid "Could not replace text in the document: %1"
+msgstr "Neizdevās aizstāt tekstu dokumentā: %1"
+
+#: language/codegen/documentchangeset.cpp:467
+#, kde-format
+msgctxt ""
+"Inconsistent change in <document> at <range> = <oldText> (encountered "
+"<encountered>) -> <newText>"
+msgid "Inconsistent change in %1 at %2 = \"%3\"(encountered \"%4\") -> \"%5\""
+msgstr ""
+"Nekonsekventa izmaiņa dokumentā %1 vietā %2 = „%3“ (sastapts „%4“) -> „%5“"
+
+#: language/codegen/documentchangeset.cpp:539
+#, kde-format
+msgctxt ""
+"Inconsistent change-request at <document>:intersecting changes: <previous-"
+"oldText> -> <previous-newText> @<range> & <new-oldText> -> <new-newText> "
+"@<range>"
+msgid ""
+"Inconsistent change-request at %1; intersecting changes: \"%2\"->\"%3\"@%4 & "
+"\"%5\"->\"%6\"@%7 "
+msgstr ""
+"Nekonsekvents izmaiņu pieprasījums dokumentā %1; izmaiņas pārklājas: „%2“-"
+">„%3“@%4 & „%5“->„%6“@%7 "
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, RefactoringDialog)
+#: language/codegen/progressdialogs/refactoringdialog.ui:14
+#, kde-format
+msgctxt "@title:window"
+msgid "Refactoring"
+msgstr "Pārstrukturēšana"
+
+#. i18n: ectx: property (text), widget (QPushButton, abortButton)
+#: language/codegen/progressdialogs/refactoringdialog.ui:27
+#, kde-format
+msgctxt "@action:button"
+msgid "&Abort"
+msgstr "&Pārtraukt"
+
+#: language/duchain/aliasdeclaration.cpp:47
+#, kde-format
+msgid "Alias %1 as %2"
+msgstr "Aizstājvārds %1 kā %2"
+
+#: language/duchain/aliasdeclaration.cpp:50
+#, kde-format
+msgid "Lost alias %1"
+msgstr "Pazaudēts aizstājvārds %1"
+
+#: language/duchain/classfunctiondeclaration.cpp:89
+#, kde-format
+msgid "invalid member-function %1 type %2"
+msgstr "nederīga locekļfunkcija %1, tips %2"
+
+#: language/duchain/declarationid.cpp:212
+#, kde-format
+msgid "(unknown direct declaration)"
+msgstr "(nezināma tiešā deklarācija)"
+
+#: language/duchain/declarationid.cpp:215
+#, kde-format
+msgid "(missing)"
+msgstr "(trūkst)"
+
+#: language/duchain/forwarddeclaration.cpp:50
+#, kde-format
+msgid "context-free forward-declaration %1"
+msgstr "bezkonteksta pirmsdeklarācija %1"
+
+#: language/duchain/namespacealiasdeclaration.cpp:94
+#, kde-format
+msgid "Import %1 as %2"
+msgstr "Importēt %1 kā %2"
+
+#: language/duchain/namespacealiasdeclaration.cpp:96
+#, kde-format
+msgid "Import %1"
+msgstr "Importēt %1"
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:89
+#, kde-format
+msgid "lost declaration"
+msgstr "pazaudēta deklarācija"
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:96
+#, kde-format
+msgid "Back to %1<br />"
+msgstr "Atpakaļ uz %1<br />"
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:116
+#, kde-format
+msgid "enumerator "
+msgstr "uzskaitījuma elements "
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:137
+#, kde-format
+msgid " :[value-dependent]"
+msgstr " :[atkarīgs no vērtības]"
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:159
+#, kde-format
+msgid "namespace %1 "
+msgstr "nosaukumvieta %1 "
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:170
+#, kde-format
+msgid "enumeration %1 "
+msgstr "uzskaitījums %1 "
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:179
+#, kde-format
+msgid "(resolved forward-declaration: "
+msgstr "(atrisināta pirmsdeklarācija: "
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:182
+#, kde-format
+msgid ") "
+msgstr ") "
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:184
+#, kde-format
+msgid "(unresolved forward-declaration) "
+msgstr "(neatrisināta pirmsdeklarācija) "
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:199
+#, kde-format
+msgid "possible resolution from"
+msgstr "iespējamā atrisinājuma avots:"
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:214
+#, kde-format
+msgid "Returns: "
+msgstr "Atgriež: "
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:216
+#, kde-format
+msgid "Type: "
+msgstr "Tips: "
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:235
+#, kde-format
+msgid "Enum: "
+msgstr "Uzskaitījums: "
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:237
+#, kde-format
+msgid "Container: "
+msgstr "Konteiners: "
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:245
+#, kde-format
+msgid "Scope: %1 "
+msgstr "Darbības apgabals: %1 "
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:263
+#, kde-format
+msgid "Access: %1 "
+msgstr "Piekļuve: %1 "
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:282
+#, kde-format
+msgid "Kind: %1 %2 "
+msgstr "Veids: %1 %2 "
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:284
+#, kde-format
+msgid "Kind: %1 "
+msgstr "Veids: %1 "
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:288
+#, kde-format
+msgid "Deprecated"
+msgstr "Novecojis"
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:288
+#, kde-format
+msgid "Status: %1 "
+msgstr "Statuss: %1 "
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:298
+#, kde-format
+msgid "Def.: "
+msgstr "Def.: "
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:300
+#, kde-format
+msgid "Decl.: "
+msgstr "Dekl.: "
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:310
+#, kde-format
+msgid " Def.: "
+msgstr " Def.: "
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:320
+#, kde-format
+msgid " Decl.: "
+msgstr " Dekl.: "
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:328
+#, kde-format
+msgid "Show uses"
+msgstr "Rādīt lietojumus"
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:367
+#, kde-format
+msgid "Show documentation for "
+msgstr "Rādīt dokumentāciju: "
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:471
+#, kde-format
+msgctxt "An anonymous declaration (class, function, etc.)"
+msgid "<anonymous>"
+msgstr "<anonīms>"
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:488
+#, kde-format
+msgid "Overrides a "
+msgstr "Pārdefinē: "
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:489
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:516
+#, kde-format
+msgid "function"
+msgstr "funkcija"
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:491
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:519
+#, kde-format
+msgid " from "
+msgstr " no "
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:515
+#, kde-format
+msgid "Hides a "
+msgstr "Paslēpj: "
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:539
+#, kde-format
+msgid "Overridden in "
+msgstr "Pārdefinēts: "
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:556
+#, kde-format
+msgid "Overriders possible, show all"
+msgstr "Iespējami pārdefinētāji, rādīt visus"
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:557
+#, kde-format
+msgid "More overriders possible, show all"
+msgstr "Iespējami vēl citi pārdefinētāji, rādīt visus"
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:567
+#, kde-format
+msgid "Inherited by "
+msgstr "Manto: "
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:582
+#, kde-format
+msgid "Inheriters possible, show all"
+msgstr "Iespējami mantinieki, rādīt visus"
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:583
+#, kde-format
+msgid "More inheriters possible, show all"
+msgstr "Iespējami vēl citi mantinieki, rādīt visus"
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:790
+#, kde-format
+msgctxt "A declaration that is unknown"
+msgid "Unknown"
+msgstr "Nezināms"
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:816
+#, kde-format
+msgctxt "tells if a declaration is defining the variable's value"
+msgid "definition"
+msgstr "definīcija"
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:821
+#, kde-format
+msgctxt "as in c++ forward declaration"
+msgid "forward"
+msgstr "pirmsdeklarācija"
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:826
+#, kde-format
+msgctxt "a variable that won't change, const"
+msgid "constant"
+msgstr "konstante"
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:885
+#, kde-format
+msgid "1 Byte"
+msgid_plural "%1 Bytes"
+msgstr[0] "%1 baits"
+msgstr[1] "%1 baiti"
+msgstr[2] "%1 baitu"
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:886
+#, kde-format
+msgid "1 Bit"
+msgid_plural "%1 Bits"
+msgstr[0] "%1 bits"
+msgstr[1] "%1 biti"
+msgstr[2] "%1 bitu"
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:888
+#, kde-format
+msgid "offset in parent: %1"
+msgstr "nobīde vecākelementā: %1"
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:889
+#, kde-format
+msgctxt "%1: bytes, %2: bits"
+msgid "%1, %2"
+msgstr "%1, %2"
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:894
+#, kde-format
+msgid "size: %1 Bytes"
+msgstr "izmērs (baitos): %1"
+
+#: language/duchain/navigation/abstractdeclarationnavigationcontext.cpp:898
+#, kde-format
+msgid "aligned to: %1 Bytes"
+msgstr "līdzinājums (baitos): %1"
+
+#: language/duchain/navigation/abstractincludenavigationcontext.cpp:87
+#, kde-format
+msgid "Declarations:"
+msgstr "Deklarācijas:"
+
+#: language/duchain/navigation/abstractincludenavigationcontext.cpp:93
+#, kde-format
+msgid "not parsed yet"
+msgstr "vēl nav parsēts"
+
+#: language/duchain/navigation/abstractincludenavigationcontext.cpp:103
+#, kde-format
+msgctxt "Files included into this file"
+msgid "Includes"
+msgstr "Iekļāvumi"
+
+#: language/duchain/navigation/abstractincludenavigationcontext.cpp:106
+#, kde-format
+msgctxt "Count of files this file was included into"
+msgid "Included by"
+msgstr "Iekļāvēji"
+
+#: language/duchain/navigation/abstractnavigationcontext.cpp:504
+#, kde-format
+msgid "Typedef"
+msgstr "Typedef"
+
+#: language/duchain/navigation/abstractnavigationcontext.cpp:507
+#, kde-format
+msgid "Class"
+msgstr "Klase"
+
+#: language/duchain/navigation/abstractnavigationcontext.cpp:509
+#, kde-format
+msgid "Variable"
+msgstr "Mainīgais"
+
+#: language/duchain/navigation/abstractnavigationcontext.cpp:511
+#, kde-format
+msgid "Namespace"
+msgstr "Nosaukumvieta"
+
+#: language/duchain/navigation/abstractnavigationcontext.cpp:516
+#, kde-format
+msgid "Namespace import"
+msgstr "Nosaukumvietas imports"
+
+#: language/duchain/navigation/abstractnavigationcontext.cpp:518
+#, kde-format
+msgid "Namespace alias"
+msgstr "Nosaukumvietas aizstājvārds"
+
+#: language/duchain/navigation/abstractnavigationcontext.cpp:525
+#, kde-format
+msgid "Forward Declaration"
+msgstr "Pirmsdeklarācija"
+
+#: language/duchain/navigation/abstractnavigationwidget.cpp:190
+#, kde-format
+msgid ""
+"(Hold <em>Alt</em> to show. Navigate via arrow keys, activate by pressing "
+"<em>Enter</em>)"
+msgstr ""
+"(Lai parādītu, turiet <em>Alt</em>. Pārvietojieties ar bultiņu taustiņiem, "
+"aktivējiet ar <em>Enter</em>)"
+
+#: language/duchain/navigation/abstractnavigationwidget.cpp:192
+#, kde-format
+msgid "(Hold <em>Alt</em> to show this tooltip)"
+msgstr "(Lai parādītu šo paskaidri, turiet <em>Alt</em>)"
+
+#: language/duchain/navigation/problemnavigationcontext.cpp:85
+#, kde-format
+msgid "Problem"
+msgstr "Problēma"
+
+#: language/duchain/navigation/problemnavigationcontext.cpp:114
+#, kde-format
+msgid "Problem in <i>%1</i>"
+msgstr "Problēma: <i>%1</i>"
+
+#: language/duchain/navigation/problemnavigationcontext.cpp:118
+#, kde-format
+msgid "Location: "
+msgstr "Atrašanās vieta: "
+
+#: language/duchain/navigation/problemnavigationcontext.cpp:156
+#: language/duchain/navigation/problemnavigationcontext.cpp:166
+#, kde-format
+msgid "<br>See: "
+msgstr "<br>Skatīt: "
+
+#: language/duchain/navigation/problemnavigationcontext.cpp:159
+#, kde-format
+msgid " in "
+msgstr " — "
+
+#: language/duchain/navigation/problemnavigationcontext.cpp:194
+#, kde-format
+msgid "Solution (%1)"
+msgstr "Risinājums (%1)"
+
+#: language/duchain/navigation/usescollector.cpp:413
+#, kde-format
+msgid "%1 still needs an update!"
+msgstr "%1 vēl jāatjaunina!"
+
+#: language/duchain/navigation/usesnavigationcontext.cpp:41
+#, kde-format
+msgid "Uses of "
+msgstr "Lietojumi: "
+
+#: language/duchain/navigation/usesnavigationcontext.cpp:46
+#, kde-format
+msgid "Uses of %1"
+msgstr "%1 lietojumi"
+
+#: language/duchain/navigation/useswidget.cpp:130
+#, kde-format
+msgctxt "refers to a line in source code"
+msgid "Line <b>%1</b>:"
+msgstr "Rinda <b>%1</b>:"
+
+#: language/duchain/navigation/useswidget.cpp:211
+#: language/duchain/navigation/useswidget.cpp:218
+#, kde-format
+msgctxt "Refers to a line in source code"
+msgid "Line <b>%1</b>:"
+msgstr "Rinda <b>%1</b>:"
+
+#: language/duchain/navigation/useswidget.cpp:413
+#, kde-format
+msgid "Unknown context"
+msgstr "Nezināms konteksts"
+
+#: language/duchain/navigation/useswidget.cpp:420
+#: shell/launchconfigurationdialog.cpp:481
+#, kde-format
+msgid "Global"
+msgstr "Globāls"
+
+#: language/duchain/navigation/useswidget.cpp:444
+#, kde-format
+msgctxt "%1: source file"
+msgid "In %1"
+msgstr "Datnē %1"
+
+#: language/duchain/navigation/useswidget.cpp:474
+#, kde-format
+msgid "Definition"
+msgstr "Definīcija"
+
+#: language/duchain/navigation/useswidget.cpp:474
+#, kde-format
+msgid "Declaration"
+msgstr "Deklarācija"
+
+#: language/duchain/navigation/useswidget.cpp:512
+#, kde-format
+msgctxt "%1: number of uses, %2: filename with uses"
+msgid "%2: 1 use"
+msgid_plural "%2: %1 uses"
+msgstr[0] "%2: %1 lietojums"
+msgstr[1] "%2: %1 lietojumi"
+msgstr[2] "%2: %1 lietojumu"
+
+#: language/duchain/navigation/useswidget.cpp:518
+#: language/duchain/navigation/useswidget.cpp:559
+#, kde-format
+msgctxt "Refers to closing a UI element"
+msgid "Collapse"
+msgstr "Sakļaut"
+
+#: language/duchain/navigation/useswidget.cpp:555
+#, kde-format
+msgctxt "Refers to opening a UI element"
+msgid "Expand"
+msgstr "Izvērst"
+
+#: language/duchain/navigation/useswidget.cpp:640
+#, kde-format
+msgid "1 use found"
+msgid_plural "%1 uses found"
+msgstr[0] "Atrasts %1 lietojums"
+msgstr[1] "Atrasti %1 lietojumi"
+msgstr[2] "Atrasti %1 lietojumu"
+
+#: language/duchain/navigation/useswidget.cpp:642
+#, kde-format
+msgid "Expand all"
+msgstr "Izvērst visu"
+
+#: language/duchain/navigation/useswidget.cpp:644
+#, kde-format
+msgid "Collapse all"
+msgstr "Sakļaut visu"
+
+#: language/duchain/problem.cpp:192 shell/filteredproblemstore.cpp:156
+#, kde-format
+msgid "Warning"
+msgstr "Brīdinājums"
+
+#: language/duchain/problem.cpp:194 shell/filteredproblemstore.cpp:157
+#, kde-format
+msgid "Hint"
+msgstr "Padoms"
+
+#: language/duchain/problem.cpp:203 shell/problem.cpp:76
+#, kde-format
+msgid "Disk"
+msgstr "Disks"
+
+#: language/duchain/problem.cpp:205 shell/problem.cpp:77
+#, kde-format
+msgid "Preprocessor"
+msgstr "Priekšprocesors"
+
+#: language/duchain/problem.cpp:207 shell/problem.cpp:78
+#, kde-format
+msgid "Lexer"
+msgstr "Leksiskais analizators"
+
+#: language/duchain/problem.cpp:209 shell/problem.cpp:79
+#, kde-format
+msgid "Parser"
+msgstr "Parsētājs"
+
+#: language/duchain/problem.cpp:211
+#, kde-format
+msgid "Definition-Use Chain"
+msgstr "Definīciju un lietojumu ķēde"
+
+#: language/duchain/problem.cpp:213 shell/problem.cpp:81
+#, kde-format
+msgid "Semantic analysis"
+msgstr "Semantiskā analīze"
+
+#: language/duchain/problem.cpp:215
+#, kde-format
+msgid "To-do"
+msgstr "Darāmais"
+
+#: language/duchain/problem.cpp:218 shell/problem.cpp:75
+#, kde-format
+msgid "Unknown"
+msgstr "Nezināms"
+
+#: language/duchain/problem.cpp:225
+#, kde-format
+msgctxt ""
+"<severity>: <description> in <url>:[<range>]: <explanation> (found by "
+"<source>)"
+msgid "%1: %2 in %3:[(%4,%5),(%6,%7)]: %8 (found by %9)"
+msgstr "%1: %2 datnē %3:[(%4,%5),(%6,%7)]: %8 (atrada %9)"
+
+#: language/duchain/problem.cpp:233
+#, kde-format
+msgid "<no explanation>"
+msgstr "<nav paskaidrojuma>"
+
+#: language/duchain/types/containertypes.cpp:74
+#, kde-format
+msgid "%1 of %2"
+msgstr "%1 no %2"
+
+#: language/duchain/types/containertypes.cpp:84
+#: language/duchain/types/containertypes.cpp:85
+#, kde-format
+msgid "unknown"
+msgstr "nezināms"
+
+#: language/duchain/types/containertypes.cpp:87
+#, kde-format
+msgid "%1 of %2 : %3"
+msgstr "%1 no %2 : %3"
+
+#: language/util/debuglanguageparserhelper.h:179
+#, kde-format
+msgid ""
+"files or - to read from STDIN, the latter is the default if nothing is "
+"provided"
+msgstr ""
+"datnes vai -, lai lasītu no STDIN; ja nekas nav norādīts, noklusējums ir "
+"pēdējais"
+
+#: language/util/debuglanguageparserhelper.h:182
+#, kde-format
+msgid "print generated AST tree"
+msgstr "drukāt izveidoto AST koku"
+
+#: language/util/debuglanguageparserhelper.h:183
+#, kde-format
+msgid "print generated token stream"
+msgstr "drukāt izveidoto marķieru plūsmu"
+
+#: language/util/debuglanguageparserhelper.h:184
+#, kde-format
+msgid "code to parse"
+msgstr "parsējamais kods"
+
+#: outputview/outputexecutejob.cpp:186
+#, kde-format
+msgid "No build directory specified for a builder job."
+msgstr "Būvēšanas darbam nav norādīta būvēšanas mape."
+
+#: outputview/outputexecutejob.cpp:188
+#, kde-format
+msgid "No working directory specified for a process."
+msgstr "Procesam nav norādīta darba mape."
+
+#: outputview/outputexecutejob.cpp:200
+#, kde-format
+msgid "Invalid build directory '%1'"
+msgstr "Nederīga būvēšanas mape „%1“"
+
+#: outputview/outputexecutejob.cpp:202
+#, kde-format
+msgid "Invalid working directory '%1'"
+msgstr "Nederīga darba mape „%1“"
+
+#: outputview/outputexecutejob.cpp:209
+#, kde-format
+msgid "Build directory '%1' is not a local path"
+msgstr "Būvēšanas mape „%1“ nav lokāls ceļš"
+
+#: outputview/outputexecutejob.cpp:211
+#, kde-format
+msgid "Working directory '%1' is not a local path"
+msgstr "Darba mape „%1“ nav lokāls ceļš"
+
+#: outputview/outputexecutejob.cpp:222
+#, kde-format
+msgid "Build directory '%1' does not exist or is not a directory"
+msgstr "Būvēšanas mape „%1“ neeksistē vai nav mape"
+
+#: outputview/outputexecutejob.cpp:224
+#, kde-format
+msgid "Working directory '%1' does not exist or is not a directory"
+msgstr "Darba mape „%1“ neeksistē vai nav mape"
+
+#: outputview/outputexecutejob.cpp:282
+#, kde-format
+msgid "Failed to specify program to start: %1"
+msgstr "Neizdevās norādīt palaižamo programmu: %1"
+
+#: outputview/outputexecutejob.cpp:283
+#, kde-format
+msgid "*** %1 ***"
+msgstr "*** %1 ***"
+
+#: outputview/outputexecutejob.cpp:309
+#, kde-format
+msgid "*** Killed process ***"
+msgstr "*** Process nobeigts ***"
+
+#: outputview/outputexecutejob.cpp:313
+#, kde-format
+msgid "*** Warning: could not kill the process ***"
+msgstr "*** Brīdinājums: neizdevās nobeigt procesu ***"
+
+#: outputview/outputexecutejob.cpp:335
+#, kde-format
+msgid "%1 has failed to start"
+msgstr "%1 neizdevās palaist"
+
+#: outputview/outputexecutejob.cpp:339
+#, kde-format
+msgid "%1 has crashed"
+msgstr "%1 avarēja"
+
+#: outputview/outputexecutejob.cpp:343
+#, kde-format
+msgid "Read error"
+msgstr "Lasīšanas kļūda"
+
+#: outputview/outputexecutejob.cpp:347
+#, kde-format
+msgid "Write error"
+msgstr "Rakstīšanas kļūda"
+
+#: outputview/outputexecutejob.cpp:351
+#, kde-format
+msgid "Waiting for the process has timed out"
+msgstr "Procesa gaidīšanai iestājās noildze"
+
+#: outputview/outputexecutejob.cpp:355
+#, kde-format
+msgid "Exit code %1"
+msgstr "Izejas kods %1"
+
+#: outputview/outputexecutejob.cpp:362
+#, kde-format
+msgid "*** Failure: %1 ***"
+msgstr "*** Kļūme: %1 ***"
+
+#: outputview/outputexecutejob.cpp:380
+#, kde-format
+msgid "*** Finished ***"
+msgstr "*** Pabeigts ***"
+
+#: project/abstractfilemanagerplugin.cpp:325
+#, kde-format
+msgid ""
+"The base folder of project <b>%1</b> got deleted or moved outside of "
+"KDevelop.\n"
+"The project has to be closed."
+msgstr ""
+"Projekta <b>%1</b> bāzes mape ir izdzēsta vai pārvietota ārpus KDevelop.\n"
+"Projekts ir jāaizver."
+
+#: project/abstractfilemanagerplugin.cpp:328
+#, kde-format
+msgctxt "@title:window"
+msgid "Project Folder Deleted"
+msgstr "Projekta mape izdzēsta"
+
+#: project/abstractfilemanagerplugin.cpp:354
+#, kde-format
+msgid ""
+"You tried to rename '%1' to '%2', but the latter is filtered and will be "
+"hidden.\n"
+"Do you want to continue?"
+msgstr ""
+"Jūs mēģinājāt pārdēvēt „%1“ par „%2“, bet otrais nosaukums tiek filtrēts un "
+"būs paslēpts.\n"
+"Vai vēlaties turpināt?"
+
+#: project/builderjob.cpp:75
+#, kde-format
+msgctxt "@info:status"
+msgid "build"
+msgstr "būvēt"
+
+#: project/builderjob.cpp:77
+#, kde-format
+msgctxt "@info:status"
+msgid "clean"
+msgstr "notīrīt"
+
+#: project/builderjob.cpp:79
+#, kde-format
+msgctxt "@info:status"
+msgid "configure"
+msgstr "konfigurēt"
+
+#: project/builderjob.cpp:81
+#, kde-format
+msgctxt "@info:status"
+msgid "install"
+msgstr "instalēt"
+
+#: project/builderjob.cpp:83
+#, kde-format
+msgctxt "@info:status"
+msgid "prune"
+msgstr "dzēst būvējumu"
+
+#: project/builderjob.cpp:248
+#, kde-format
+msgctxt "Unspecified set of build items (e. g. projects, targets)"
+msgid "Various items"
+msgstr "Dažādi vienumi"
+
+#: project/helper.cpp:67
+#, kde-format
+msgid "Cannot remove folder <i>%1</i>."
+msgstr "Nevar noņemt mapi <i>%1</i>."
+
+#: project/helper.cpp:68
+#, kde-format
+msgid "Cannot remove file <i>%1</i>."
+msgstr "Nevar noņemt datni <i>%1</i>."
+
+#: project/helper.cpp:86
+#, kde-format
+msgid "The file <i>%1</i> already exists."
+msgstr "Datne <i>%1</i> jau eksistē."
+
+#: project/helper.cpp:96
+#, kde-format
+msgid "Cannot create file <i>%1</i>."
+msgstr "Nevar izveidot datni <i>%1</i>."
+
+#: project/helper.cpp:115
+#, kde-format
+msgid "Cannot create folder <i>%1</i>."
+msgstr "Nevar izveidot mapi <i>%1</i>."
+
+#: project/importprojectjob.cpp:55
+#, kde-format
+msgid "Project Import: %1"
+msgstr "Projekta imports: %1"
+
+#: project/importprojectjob.cpp:89
+#, kde-format
+msgid "Project import canceled."
+msgstr "Projekta imports atcelts."
+
+#: project/projectbuildsetmodel.cpp:286
+#, kde-format
+msgctxt "@title:column buildset item name"
+msgid "Name"
+msgstr "Nosaukums"
+
+#: project/projectbuildsetmodel.cpp:288
+#, kde-format
+msgctxt "@title:column buildset item path"
+msgid "Path"
+msgstr "Ceļš"
+
+#: project/projectchangesmodel.cpp:317
+#, kde-format
+msgctxt "@item:intext"
+msgid "no branch"
+msgstr "nav atzara"
+
+#: project/projectchangesmodel.cpp:318
+#, kde-format
+msgctxt "project name (branch name)"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: project/projectitemlineedit.cpp:158
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Enter the path to an item from the projects tree..."
+msgstr "Ievadiet ceļu uz vienumu projektu kokā…"
+
+#: project/projectitemlineedit.cpp:160
+#, kde-format
+msgctxt "@action"
+msgid "Select..."
+msgstr "Atlasīt…"
+
+#: project/projectitemlineedit.cpp:187
+#, kde-format
+msgctxt "@title:window"
+msgid "Select an Item"
+msgstr "Atlasiet vienumu"
+
+#: project/projectitemlineedit.cpp:197
+#, kde-format
+msgid "Select the item you want to get the path from."
+msgstr "Atlasiet vienumu, kura ceļu vēlaties iegūt."
+
+#. i18n: ectx: property (toolTip), widget (ProjectItemLineEdit, targetDependency)
+#: project/widgets/dependencieswidget.ui:32
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Enter a dependency to add to the list"
+msgstr "Ievadiet atkarību, ko pievienot sarakstam"
+
+#. i18n: ectx: property (placeholderText), widget (ProjectItemLineEdit, targetDependency)
+#: project/widgets/dependencieswidget.ui:35
+#, kde-format
+msgctxt "@info:placedholder"
+msgid "Enter a dependency to add to the list..."
+msgstr "Ievadiet atkarību, ko pievienot sarakstam…"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, addDependency)
+#: project/widgets/dependencieswidget.ui:55
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Add the listed target to the dependency list"
+msgstr "Pievienot norādīto mērķi atkarību sarakstam"
+
+#. i18n: ectx: property (toolTip), widget (QListWidget, dependencies)
+#: project/widgets/dependencieswidget.ui:68
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "List of indirect dependent targets."
+msgstr "Netiešo atkarīgo mērķu saraksts."
+
+#. i18n: ectx: property (whatsThis), widget (QListWidget, dependencies)
+#: project/widgets/dependencieswidget.ui:71
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"This list should contain targets that the application does not directly "
+"depend on, but for which an action needs to be taken before running the "
+"application."
+msgstr ""
+"Šajā sarakstā jābūt mērķiem, no kuriem lietotne nav tieši atkarīga, bet "
+"kuriem pirms lietotnes palaišanas jāveic kāda darbība."
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, removeDependency)
+#: project/widgets/dependencieswidget.ui:87
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Remove the selected dependencies from the list"
+msgstr "Noņemt atlasītās atkarības no saraksta"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, moveDepUp)
+#: project/widgets/dependencieswidget.ui:103
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Move the selected dependency up in the list"
+msgstr "Pārvietot atlasīto atkarību sarakstā uz augšu"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, moveDepDown)
+#: project/widgets/dependencieswidget.ui:119
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Move the selected dependency down in the list"
+msgstr "Pārvietot atlasīto atkarību sarakstā uz leju"
+
+#: serialization/itemrepository.h:321 serialization/itemrepository.h:1898
+#, kde-format
+msgid "Failed writing to %1, probably the disk is full"
+msgstr "Neizdevās rakstīt %1, iespējams, disks ir pilns"
+
+#: serialization/itemrepositoryregistry.cpp:75
+#, kde-format
+msgid "The previous session crashed."
+msgid_plural "Session crashed %1 times in a row."
+msgstr[0] "Sesija avarēja %1 reizi pēc kārtas."
+msgstr[1] "Sesija avarēja %1 reizes pēc kārtas."
+msgstr[2] "Sesija avarēja %1 reižu pēc kārtas."
+
+#: serialization/itemrepositoryregistry.cpp:77
+#, kde-format
+msgctxt "tty action"
+msgid "Clear cache"
+msgstr "Notīrīt kešatmiņu"
+
+#: serialization/itemrepositoryregistry.cpp:78
+#, kde-format
+msgctxt "@title"
+msgid "Session Crashed"
+msgstr "Sesija avarēja"
+
+#: serialization/itemrepositoryregistry.cpp:79
+#, kde-format
+msgid ""
+"The crash may be caused by a corruption of cached data.\n"
+"\n"
+"Press Clear if you want KDevelop to clear the cache, otherwise press "
+"Continue if you are sure the crash has another origin."
+msgstr ""
+"Avāriju var būt izraisījuši bojāti kešatmiņas dati.\n"
+"\n"
+"Nospiediet „Notīrīt“, ja vēlaties, lai KDevelop notīra kešatmiņu, vai "
+"nospiediet „Turpināt“, ja droši zināt, ka avārijai ir cits cēlonis."
+
+#: serialization/itemrepositoryregistry.cpp:81
+#, kde-format
+msgctxt "@action:button"
+msgid "Clear Cache"
+msgstr "Notīrīt kešatmiņu"
+
+#: serialization/itemrepositoryregistry.cpp:82
+#, kde-format
+msgctxt "@action:button"
+msgid "Continue"
+msgstr "Turpināt"
+
+#: shell/areadisplay.cpp:44
+#, kde-format
+msgid ""
+"Execute actions to change the area.<br />An area is a tool view "
+"configuration for a specific use case. From here you can also navigate back "
+"to the default code area."
+msgstr ""
+"Izpildiet darbības, lai mainītu darba zonu.<br />Darba zona ir rīku skatu "
+"konfigurācija konkrētam lietojuma gadījumam. No šejienes varat arī "
+"atgriezties noklusējuma koda zonā."
+
+#: shell/areadisplay.cpp:70
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Back to Code"
+msgstr "Atpakaļ uz kodu"
+
+#: shell/configdialog.cpp:30
+#, kde-format
+msgctxt "@title:window"
+msgid "Configure"
+msgstr "Konfigurēt"
+
+#: shell/configdialog.cpp:84
+#, kde-format
+msgid ""
+"The settings of the current module have changed.\n"
+"Do you want to apply the changes or discard them?"
+msgstr ""
+"Pašreizējā moduļa iestatījumi ir mainīti.\n"
+"Vai vēlaties lietot izmaiņas vai tās atmest?"
+
+#: shell/configdialog.cpp:86
+#, kde-format
+msgctxt "@title:window"
+msgid "Apply Settings"
+msgstr "Lietot iestatījumus"
+
+#: shell/core.cpp:183
+#, kde-format
+msgid ""
+"<p>Could not find any plugins during startup.<br/>Please make sure "
+"QT_PLUGIN_PATH is set correctly.</p>Refer to <a href=\"https://community.kde."
+"org/Guidelines_and_HOWTOs/Build_from_source#Set_up_the_runtime_environment"
+"\">this article</a> for more information."
+msgstr ""
+"<p>Startējot neizdevās atrast nevienu spraudni.<br/>Pārliecinieties, ka "
+"QT_PLUGIN_PATH ir iestatīts pareizi.</p>Plašāka informācija ir <a href="
+"\"https://community.kde.org/Guidelines_and_HOWTOs/"
+"Build_from_source#Set_up_the_runtime_environment\">šajā rakstā</a>."
+
+#: shell/core.cpp:191
+#, kde-format
+msgctxt "@title:window"
+msgid "No Plugins Found"
+msgstr "Spraudņi nav atrasti"
+
+#: shell/debugcontroller.cpp:51
+#, kde-format
+msgctxt "@title:window"
+msgid "Variables"
+msgstr "Mainīgie"
+
+#: shell/debugcontroller.cpp:83
+#, kde-format
+msgid "Debugger"
+msgstr "Atkļūdotājs"
+
+#: shell/debugcontroller.cpp:113
+#, kde-format
+msgctxt "@title:window"
+msgid "Frame Stack"
+msgstr "Kadru steks"
+
+#: shell/debugcontroller.cpp:118
+#, kde-format
+msgctxt "@title:window"
+msgid "Breakpoints"
+msgstr "Pārtraukumpunkti"
+
+#: shell/debugcontroller.cpp:191
+#, kde-format
+msgid "&Restart"
+msgstr "&Pārstartēt"
+
+#: shell/debugcontroller.cpp:192
+#, kde-format
+msgid "Restart program"
+msgstr "Pārstartēt programmu"
+
+#: shell/debugcontroller.cpp:193
+#, kde-format
+msgid "Restarts applications from the beginning."
+msgstr "Pārstartē lietotnes no sākuma."
+
+#: shell/debugcontroller.cpp:199
+#, kde-format
+msgctxt "@action"
+msgid "Interrupt"
+msgstr "Pārtraukt"
+
+#: shell/debugcontroller.cpp:200
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Interrupt application"
+msgstr "Pārtraukt lietotni"
+
+#: shell/debugcontroller.cpp:201
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Interrupts the debugged process or current debugger command."
+msgstr "Pārtrauc atkļūdojamo procesu vai pašreizējo atkļūdotāja komandu."
+
+#: shell/debugcontroller.cpp:205
+#, kde-format
+msgctxt "@action"
+msgid "Run to &Cursor"
+msgstr "Izpildīt līdz &kursoram"
+
+#: shell/debugcontroller.cpp:206
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Run to cursor"
+msgstr "Izpildīt līdz kursoram"
+
+#: shell/debugcontroller.cpp:207
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Continues execution until the cursor position is reached."
+msgstr "Turpina izpildi, līdz tiek sasniegta kursora pozīcija."
+
+#: shell/debugcontroller.cpp:212
+#, kde-format
+msgctxt "@action"
+msgid "Set E&xecution Position to Cursor"
+msgstr "Iestatīt izpildes pozīciju pie kurso&ra"
+
+#: shell/debugcontroller.cpp:213
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Jump to cursor"
+msgstr "Pārlēkt uz kursoru"
+
+#: shell/debugcontroller.cpp:214
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Continue execution from the current cursor position."
+msgstr "Turpināt izpildi no pašreizējās kursora pozīcijas."
+
+#: shell/debugcontroller.cpp:218
+#, kde-format
+msgctxt "@action"
+msgid "Step &Over"
+msgstr "Solis &pāri"
+
+#: shell/debugcontroller.cpp:220
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Step over the next line"
+msgstr "Solis pāri nākamajai rindai"
+
+#: shell/debugcontroller.cpp:221
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Executes one line of source in the current source file. If the source line "
+"is a call to a function the whole function is executed and the app will stop "
+"at the line following the function call."
+msgstr ""
+"Izpilda vienu pirmkoda rindu pašreizējā pirmkoda datnē. Ja rindā ir "
+"funkcijas izsaukums, tiek izpildīta visa funkcija, un lietotne apstāsies "
+"rindā aiz funkcijas izsaukuma."
+
+#: shell/debugcontroller.cpp:229
+#, kde-format
+msgctxt "@action"
+msgid "Step over Ins&truction"
+msgstr "Solis pāri ins&trukcijai"
+
+#: shell/debugcontroller.cpp:230
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Step over instruction"
+msgstr "Solis pāri instrukcijai"
+
+#: shell/debugcontroller.cpp:231
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Steps over the next assembly instruction."
+msgstr "Pārlec pāri nākamajai asamblera instrukcijai."
+
+#: shell/debugcontroller.cpp:236
+#, kde-format
+msgctxt "@action"
+msgid "Step &Into"
+msgstr "Solis &iekšā"
+
+#: shell/debugcontroller.cpp:238
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Step into the next statement"
+msgstr "Solis iekšā nākamajā priekšrakstā"
+
+#: shell/debugcontroller.cpp:239
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Executes exactly one line of source. If the source line is a call to a "
+"function then execution will stop after the function has been entered."
+msgstr ""
+"Izpilda tieši vienu pirmkoda rindu. Ja rindā ir funkcijas izsaukums, izpilde "
+"apstāsies, tiklīdz ieiets funkcijā."
+
+#: shell/debugcontroller.cpp:246
+#, kde-format
+msgctxt "@action"
+msgid "Step into I&nstruction"
+msgstr "Solis iekšā i&nstrukcijā"
+
+#: shell/debugcontroller.cpp:247
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Step into instruction"
+msgstr "Solis iekšā instrukcijā"
+
+#: shell/debugcontroller.cpp:248
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Steps into the next assembly instruction."
+msgstr "Ieiet nākamajā asamblera instrukcijā."
+
+#: shell/debugcontroller.cpp:252
+#, kde-format
+msgctxt "@action"
+msgid "Step O&ut"
+msgstr "Solis ā&rā"
+
+#: shell/debugcontroller.cpp:254
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Step out of the current function"
+msgstr "Solis ārā no pašreizējās funkcijas"
+
+#: shell/debugcontroller.cpp:256
+#, kde-format
+msgctxt "@whatsthis"
+msgid ""
+"Executes the application until the currently executing function is "
+"completed. The debugger will then display the line after the original call "
+"to that function. If program execution is in the outermost frame (i.e. in "
+"<code>main()</code>) then this operation has no effect.<br>After stepping "
+"out of a non-<code>void</code> function, its return value and type are "
+"displayed in a variable named <code>%1</code> in a section <i>%2</i> of '%3' "
+"tool view."
+msgstr ""
+"Izpilda lietotni, līdz pašlaik izpildāmā funkcija ir pabeigta. Tad "
+"atkļūdotājs parādīs rindu aiz šīs funkcijas sākotnējā izsaukuma. Ja izpilde "
+"ir ārējā kadrā (t. i., <code>main()</code>), šai darbībai nav efekta.<br>Pēc "
+"soļa ārā no funkcijas, kas nav <code>void</code>, tās atgrieztā vērtība un "
+"tips tiek parādīti mainīgajā <code>%1</code> rīka skata „%3“ sadaļā <i>%2</"
+"i>."
+
+#: shell/debugcontroller.cpp:269
+#, kde-format
+msgctxt "@action"
+msgid "Toggle Breakpoint"
+msgstr "Pārslēgt pārtraukumpunktu"
+
+#: shell/debugcontroller.cpp:270
+#, kde-format
+msgid "Ctrl+Alt+B"
+msgstr "Ctrl+Alt+B"
+
+#: shell/debugcontroller.cpp:271
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Toggle breakpoint"
+msgstr "Pārslēgt pārtraukumpunktu"
+
+#: shell/debugcontroller.cpp:272
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Toggles the breakpoint at the current line in editor."
+msgstr "Pārslēdz pārtraukumpunktu redaktora pašreizējā rindā."
+
+#: shell/debugcontroller.cpp:276
+#, kde-format
+msgctxt "@action"
+msgid "Show Current Line"
+msgstr "Rādīt pašreizējo rindu"
+
+#: shell/debugcontroller.cpp:277
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Show the current execution position"
+msgstr "Rādīt pašreizējo izpildes pozīciju"
+
+#: shell/debugcontroller.cpp:278
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Jumps to the execution line in the editor."
+msgstr "Pārlec uz izpildāmo rindu redaktorā."
+
+#: shell/debugcontroller.cpp:291
+#, kde-format
+msgctxt "@action:button"
+msgid "Abort Current Session"
+msgstr "Pārtraukt pašreizējo sesiju"
+
+#: shell/debugcontroller.cpp:497 shell/runcontroller.cpp:473
+#, kde-format
+msgctxt "@action"
+msgid "Debug Launch"
+msgstr "Palaist atkļūdošanā"
+
+#: shell/debugcontroller.cpp:499 shell/runcontroller.cpp:476
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Debug current launch"
+msgstr "Atkļūdot pašreizējo palaišanu"
+
+#: shell/debugcontroller.cpp:500 shell/runcontroller.cpp:477
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Executes the target or the program specified in currently active launch "
+"configuration inside a Debugger."
+msgstr ""
+"Atkļūdotājā izpilda mērķi vai programmu, kas norādīta pašlaik aktīvajā "
+"palaišanas konfigurācijā."
+
+#: shell/debugcontroller.cpp:504
+#, kde-format
+msgctxt "@action"
+msgid "&Continue"
+msgstr "&Turpināt"
+
+#: shell/debugcontroller.cpp:506
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Continue application execution"
+msgstr "Turpināt lietotnes izpildi"
+
+#: shell/debugcontroller.cpp:507
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Continues the execution of your application in the debugger. This only takes "
+"effect when the application has been halted by the debugger (i.e. a "
+"breakpoint has been activated or the interrupt was pressed)."
+msgstr ""
+"Turpina lietotnes izpildi atkļūdotājā. Tas darbojas tikai tad, ja "
+"atkļūdotājs lietotni ir apturējis (t. i., ir aktivizējies pārtraukumpunkts "
+"vai nospiests „Pārtraukt“)."
+
+#. i18n: ectx: ToolBar (debugToolBar)
+#: shell/debugger/kdevdebuggershellui.rc:25
+#, kde-format
+msgid "Debugger Toolbar"
+msgstr "Atkļūdotāja rīkjosla"
+
+#: shell/documentationcontroller.cpp:114
+#, kde-format
+msgctxt "@action"
+msgid "Show Documentation"
+msgstr "Rādīt dokumentāciju"
+
+#: shell/documentationcontroller.cpp:121 shell/documentationcontroller.cpp:230
+#, kde-format
+msgctxt "@title:window"
+msgid "Documentation"
+msgstr "Dokumentācija"
+
+#: shell/documentcontroller.cpp:61 sublime/urldocument.cpp:59
+#, kde-format
+msgid "Untitled"
+msgstr "Bez nosaukuma"
+
+#: shell/documentcontroller.cpp:118
+#, kde-format
+msgctxt "@title:window"
+msgid "Open File"
+msgstr "Atvērt datni"
+
+#: shell/documentcontroller.cpp:119
+#, kde-format
+msgid "*|Text File\n"
+msgstr "*|Teksta datne\n"
+
+#: shell/documentcontroller.cpp:316
+#, kde-format
+msgid ""
+"KDevelop could not find the editor for file '%1' of type %2.\n"
+"Do you want to open it as plain text?"
+msgstr ""
+"KDevelop neatrada redaktoru datnei „%1“ (tips %2).\n"
+"Vai vēlaties to atvērt kā vienkāršu tekstu?"
+
+#: shell/documentcontroller.cpp:319
+#, kde-format
+msgctxt "@title:window"
+msgid "Could Not Find Editor"
+msgstr "Neizdevās atrast redaktoru"
+
+#: shell/documentcontroller.cpp:320
+#, kde-format
+msgctxt "@action:button"
+msgid "Open as Plain Text"
+msgstr "Atvērt kā vienkāršu tekstu"
+
+#: shell/documentcontroller.cpp:321
+#, kde-format
+msgctxt "@action:button"
+msgid "Do Not Open"
+msgstr "Neatvērt"
+
+#: shell/documentcontroller.cpp:609
+#, kde-format
+msgctxt "@action"
+msgid "&Open..."
+msgstr "&Atvērt…"
+
+#: shell/documentcontroller.cpp:612
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Open file"
+msgstr "Atvērt datni"
+
+#: shell/documentcontroller.cpp:613
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Opens a file for editing."
+msgstr "Atver datni rediģēšanai."
+
+#: shell/documentcontroller.cpp:617
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"This lists files which you have opened recently, and allows you to easily "
+"open them again."
+msgstr "Parāda nesen atvērtās datnes un ļauj viegli tās atvērt atkal."
+
+#: shell/documentcontroller.cpp:622
+#, kde-format
+msgctxt "@action"
+msgid "Save Al&l"
+msgstr "Saglabāt &visus"
+
+#: shell/documentcontroller.cpp:624
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Save all open documents"
+msgstr "Saglabāt visus atvērtos dokumentus"
+
+#: shell/documentcontroller.cpp:625
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Save all open documents, prompting for additional information when necessary."
+msgstr ""
+"Saglabāt visus atvērtos dokumentus, vajadzības gadījumā vaicājot papildu "
+"informāciju."
+
+#: shell/documentcontroller.cpp:631
+#, kde-format
+msgctxt "@action"
+msgid "Reload All"
+msgstr "Pārlādēt visus"
+
+#: shell/documentcontroller.cpp:633
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Revert all open documents"
+msgstr "Atgriezt visus atvērtos dokumentus"
+
+#: shell/documentcontroller.cpp:634
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Revert all open documents, returning to the previously saved state."
+msgstr "Atgriezt visus atvērtos dokumentus iepriekš saglabātajā stāvoklī."
+
+#: shell/documentcontroller.cpp:640
+#, kde-format
+msgctxt "@action"
+msgid "&Close"
+msgstr "&Aizvērt"
+
+#: shell/documentcontroller.cpp:642
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Close file"
+msgstr "Aizvērt datni"
+
+#: shell/documentcontroller.cpp:643
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Closes current file."
+msgstr "Aizver pašreizējo datni."
+
+#: shell/documentcontroller.cpp:648
+#, kde-format
+msgctxt "@action"
+msgid "Clos&e All"
+msgstr "Aizvērt &visus"
+
+#: shell/documentcontroller.cpp:650
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Close all open documents"
+msgstr "Aizvērt visus atvērtos dokumentus"
+
+#: shell/documentcontroller.cpp:651
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Close all open documents, prompting for additional information when "
+"necessary."
+msgstr ""
+"Aizvērt visus atvērtos dokumentus, vajadzības gadījumā vaicājot papildu "
+"informāciju."
+
+#: shell/documentcontroller.cpp:657
+#, kde-format
+msgctxt "@action"
+msgid "Close All Ot&hers"
+msgstr "Aizvērt visus &citus"
+
+#: shell/documentcontroller.cpp:659
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Close all other documents"
+msgstr "Aizvērt visus citus dokumentus"
+
+#: shell/documentcontroller.cpp:660
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Close all open documents, with the exception of the currently active "
+"document."
+msgstr "Aizvērt visus atvērtos dokumentus, izņemot pašlaik aktīvo dokumentu."
+
+#: shell/documentcontroller.cpp:665
+#, kde-format
+msgctxt "@action"
+msgid "Show Annotate on Current Document"
+msgstr "Rādīt pašreizējā dokumenta anotāciju"
+
+#: shell/documentcontroller.cpp:666
+#, kde-format
+msgctxt "@action"
+msgid "Annotate"
+msgstr "Anotēt"
+
+#: shell/documentcontroller.cpp:1288
+#, kde-format
+msgid ""
+"Could not annotate the document because it is not part of a version-"
+"controlled project."
+msgstr ""
+"Dokumentu neizdevās anotēt, jo tas nav daļa no projekta ar versiju kontroli."
+
+#: shell/editorconfigpage.cpp:44
+#, kde-format
+msgctxt "@title:tab"
+msgid "Editor"
+msgstr "Redaktors"
+
+#: shell/editorconfigpage.cpp:54
+#, kde-format
+msgid "Configure Text Editor"
+msgstr "Konfigurēt teksta redaktoru"
+
+#: shell/environmentconfigurebutton.cpp:73
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Configure environment variables"
+msgstr "Konfigurēt vides mainīgos"
+
+#: shell/ktexteditorpluginintegration.cpp:330
+#, kde-format
+msgctxt ""
+"%1 - the plugin name; %2 - the list of disabled languages; %3 - the "
+"environment variable name; %5 - whether the environment variable is "
+"currently set"
+msgid ""
+"The following languages are supported much better by dedicated KDevelop "
+"plugins, and so are disabled in the %1 plugin to prevent conflicts: <var>%2</"
+"var>. In order to compare the levels of support or work around severe bugs, "
+"disable the dedicated KDevelop plugin(s) and set the environment variable "
+"<var>%3</var> (<span style='color:%4'>%5</span>)."
+msgstr ""
+"Šīs valodas daudz labāk atbalsta īpaši KDevelop spraudņi, tāpēc spraudnī %1 "
+"tās ir izslēgtas, lai novērstu konfliktus: <var>%2</var>. Lai salīdzinātu "
+"atbalsta līmeni vai apietu nopietnas kļūdas, izslēdziet attiecīgo KDevelop "
+"spraudni (vai spraudņus) un iestatiet vides mainīgo <var>%3</var> (<span "
+"style='color:%4'>%5</span>)."
+
+#: shell/ktexteditorpluginintegration.cpp:338
+#, kde-format
+msgctxt "a certain environment variable is ..."
+msgid "currently set"
+msgstr "pašlaik iestatīts"
+
+#: shell/ktexteditorpluginintegration.cpp:339
+#, kde-format
+msgctxt "a certain environment variable is ..."
+msgid "currently unset"
+msgstr "pašlaik nav iestatīts"
+
+#: shell/ktexteditorpluginintegration.cpp:492
+#, kde-format
+msgctxt "@title:window"
+msgid "Messages"
+msgstr "Ziņojumi"
+
+#: shell/launchconfigurationdialog.cpp:47
+#, kde-format
+msgctxt "@title:window"
+msgid "Launch Configurations"
+msgstr "Palaišanas konfigurācijas"
+
+#: shell/launchconfigurationdialog.cpp:57
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Add a new launch configuration."
+msgstr "Pievienot jaunu palaišanas konfigurāciju."
+
+#: shell/launchconfigurationdialog.cpp:59
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Delete selected launch configuration."
+msgstr "Dzēst atlasīto palaišanas konfigurāciju."
+
+#: shell/launchconfigurationdialog.cpp:173
+#, kde-format
+msgid ""
+"No launch configurations available. (Is any of the Execute plugins loaded?)"
+msgstr ""
+"Nav pieejamu palaišanas konfigurāciju. (Vai ir ielādēts kāds no izpildes "
+"spraudņiem?)"
+
+#: shell/launchconfigurationdialog.cpp:196
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Rename Configuration"
+msgstr "Pārdēvēt konfigurāciju"
+
+#: shell/launchconfigurationdialog.cpp:197
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Delete Configuration"
+msgstr "Dzēst konfigurāciju"
+
+#: shell/launchconfigurationdialog.cpp:252
+#, kde-format
+msgid ""
+"Selected Launch Configuration has unsaved changes. Do you want to save it?"
+msgstr ""
+"Atlasītajā palaišanas konfigurācijā ir nesaglabātas izmaiņas. Vai vēlaties "
+"to saglabāt?"
+
+#: shell/launchconfigurationdialog.cpp:253
+#, kde-format
+msgctxt "@title:window"
+msgid "Unsaved Changes"
+msgstr "Nesaglabātas izmaiņas"
+
+#: shell/launchconfigurationdialog.cpp:325
+#, kde-format
+msgctxt "%1 is a launcher name"
+msgid "No configuration is needed for '%1'"
+msgstr "„%1“ konfigurācija nav nepieciešama"
+
+#: shell/launchconfigurationdialog.cpp:369
+#, kde-format
+msgid ""
+"<i>Select a configuration to edit from the left,<br>or click the \"Add\" "
+"button to add a new one.</i>"
+msgstr ""
+"<i>Kreisajā pusē izvēlieties rediģējamo konfigurāciju<br>vai noklikšķiniet "
+"uz „Pievienot“, lai pievienotu jaunu.</i>"
+
+#: shell/launchconfigurationdialog.cpp:437
+#, kde-format
+msgid "Editing %2: <b>%1</b>"
+msgstr "Rediģē %2: <b>%1</b>"
+
+#: shell/launchconfigurationdialog.cpp:710
+#, kde-format
+msgctxt "@title:column Name of the Launch Configurations"
+msgid "Name"
+msgstr "Nosaukums"
+
+#: shell/launchconfigurationdialog.cpp:713
+#, kde-format
+msgctxt ""
+"@title:column Type of the Launch Configurations (i.e. Python Application, C+"
+"+ Application)"
+msgid "Type"
+msgstr "Tips"
+
+#. i18n: ectx: property (text), widget (QPushButton, addConfig)
+#: shell/launchconfigurationdialog.ui:29
+#, kde-format
+msgctxt "@action:button"
+msgid "Add"
+msgstr "Pievienot"
+
+#. i18n: ectx: property (text), widget (QPushButton, deleteConfig)
+#: shell/launchconfigurationdialog.ui:39
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove"
+msgstr "Noņemt"
+
+#. i18n: ectx: property (text), widget (QLabel, debugLabel)
+#: shell/launchconfigurationdialog.ui:84
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Debugger:"
+msgstr "Atkļūdotājs:"
+
+#: shell/loadedpluginsdialog.cpp:279
+#, kde-format
+msgctxt "@title:window"
+msgid "Loaded Plugins"
+msgstr "Ielādētie spraudņi"
+
+#: shell/loadedpluginsdialog.cpp:285
+#, kde-format
+msgid "<html><font size=\"4\">Plugins loaded for <b>%1</b></font></html>"
+msgstr "<html><font size=\"4\"><b>%1</b> ielādētie spraudņi</font></html>"
+
+#: shell/mainwindow.cpp:476
+#, kde-format
+msgid " (read only)"
+msgstr " (tikai lasāms)"
+
+#: shell/mainwindow_p.cpp:224
+#, kde-format
+msgctxt "@info:tooltip %1 = application name"
+msgid "Configure %1"
+msgstr "Konfigurēt „%1“"
+
+#: shell/mainwindow_p.cpp:225
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Lets you customize %1."
+msgstr "Ļauj pielāgot „%1“."
+
+#: shell/mainwindow_p.cpp:228
+#, kde-format
+msgctxt "@action"
+msgid "Configure Notifications..."
+msgstr "Konfigurēt paziņojumus…"
+
+#: shell/mainwindow_p.cpp:229
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Configure notifications"
+msgstr "Konfigurēt paziņojumus"
+
+#: shell/mainwindow_p.cpp:230
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Shows a dialog that lets you configure notifications."
+msgstr "Parāda dialoglodziņu, kurā var konfigurēt paziņojumus."
+
+#: shell/mainwindow_p.cpp:234
+#, kde-format
+msgctxt "@action"
+msgid "Loaded Plugins"
+msgstr "Ielādētie spraudņi"
+
+#: shell/mainwindow_p.cpp:235
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Show a list of all loaded plugins"
+msgstr "Rādīt visu ielādēto spraudņu sarakstu"
+
+#: shell/mainwindow_p.cpp:236
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Shows a dialog with information about all loaded plugins."
+msgstr ""
+"Parāda dialoglodziņu ar informāciju par visiem ielādētajiem spraudņiem."
+
+#: shell/mainwindow_p.cpp:239
+#, kde-format
+msgctxt "@action"
+msgid "&Next Window"
+msgstr "&Nākamais logs"
+
+#: shell/mainwindow_p.cpp:242
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Next window"
+msgstr "Nākamais logs"
+
+#: shell/mainwindow_p.cpp:243
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Switches to the next window."
+msgstr "Pārslēdzas uz nākamo logu."
+
+#: shell/mainwindow_p.cpp:247
+#, kde-format
+msgctxt "@action"
+msgid "&Previous Window"
+msgstr "&Iepriekšējais logs"
+
+#: shell/mainwindow_p.cpp:250
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Previous window"
+msgstr "Iepriekšējais logs"
+
+#: shell/mainwindow_p.cpp:251
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Switches to the previous window."
+msgstr "Pārslēdzas uz iepriekšējo logu."
+
+#: shell/mainwindow_p.cpp:255
+#, kde-format
+msgctxt "@action"
+msgid "Jump to Next Outputmark"
+msgstr "Pārlēkt uz nākamo izvades atzīmi"
+
+#: shell/mainwindow_p.cpp:261
+#, kde-format
+msgctxt "@action"
+msgid "Jump to Previous Outputmark"
+msgstr "Pārlēkt uz iepriekšējo izvades atzīmi"
+
+#: shell/mainwindow_p.cpp:268
+#, kde-format
+msgctxt "@action"
+msgid "Split View &Top/Bottom"
+msgstr "Dalīt skatu &augšējais/apakšējais"
+
+#: shell/mainwindow_p.cpp:271
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Split horizontal"
+msgstr "Dalīt horizontāli"
+
+#: shell/mainwindow_p.cpp:272
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Splits the current view horizontally."
+msgstr "Sadala pašreizējo skatu horizontāli."
+
+#: shell/mainwindow_p.cpp:276
+#, kde-format
+msgctxt "@action"
+msgid "Split View &Left/Right"
+msgstr "Dalīt skatu &kreisais/labais"
+
+#: shell/mainwindow_p.cpp:279
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Split vertical"
+msgstr "Dalīt vertikāli"
+
+#: shell/mainwindow_p.cpp:280
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Splits the current view vertically."
+msgstr "Sadala pašreizējo skatu vertikāli."
+
+#: shell/mainwindow_p.cpp:283
+#, kde-format
+msgctxt "@action"
+msgid "&Next Split View"
+msgstr "&Nākamais dalītais skats"
+
+#: shell/mainwindow_p.cpp:286
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Next split view"
+msgstr "Nākamais dalītais skats"
+
+#: shell/mainwindow_p.cpp:287
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Switches to the next split view."
+msgstr "Pārslēdzas uz nākamo dalīto skatu."
+
+#: shell/mainwindow_p.cpp:291
+#, kde-format
+msgctxt "@action"
+msgid "&Previous Split View"
+msgstr "&Iepriekšējais dalītais skats"
+
+#: shell/mainwindow_p.cpp:294
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Previous split view"
+msgstr "Iepriekšējais dalītais skats"
+
+#: shell/mainwindow_p.cpp:295
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Switches to the previous split view."
+msgstr "Pārslēdzas uz iepriekšējo dalīto skatu."
+
+#: shell/mainwindow_p.cpp:303
+#, kde-format
+msgctxt "@action new file"
+msgid "&New"
+msgstr "&Jauna"
+
+#: shell/mainwindow_p.cpp:304
+#, kde-format
+msgctxt "@action Shorter Text for 'New File' shown in the toolbar"
+msgid "New"
+msgstr "Jauna"
+
+#: shell/mainwindow_p.cpp:306
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "New file"
+msgstr "Jauna datne"
+
+#: shell/mainwindow_p.cpp:307
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Creates an empty file."
+msgstr "Izveido tukšu datni."
+
+#: shell/mainwindow_p.cpp:312
+#, kde-format
+msgctxt "@action"
+msgid "&Add Tool View..."
+msgstr "&Pievienot rīka skatu…"
+
+#: shell/mainwindow_p.cpp:314
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Add tool view"
+msgstr "Pievienot rīka skatu"
+
+#: shell/mainwindow_p.cpp:315
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Adds a new tool view to this window."
+msgstr "Pievieno šim logam jaunu rīka skatu."
+
+#: shell/mainwindow_p.cpp:320
+#, kde-format
+msgid "&Window Color Scheme"
+msgstr "&Loga krāsu shēma"
+
+#: shell/mainwindow_p.cpp:354
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Split View Top/Bottom"
+msgstr "Dalīt skatu augšējais/apakšējais"
+
+#: shell/mainwindow_p.cpp:357
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Split View Left/Right"
+msgstr "Dalīt skatu kreisais/labais"
+
+#: shell/mainwindow_p.cpp:361
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "New File"
+msgstr "Jauna datne"
+
+#: shell/mainwindow_p.cpp:367
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Reload"
+msgstr "Pārlādēt"
+
+#: shell/mainwindow_p.cpp:370
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Reload All"
+msgstr "Pārlādēt visus"
+
+#: shell/mainwindow_p.cpp:410
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Add Tool View"
+msgstr "Pievienot rīka skatu"
+
+#: shell/mainwindow_p.cpp:433
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Lock the Panel from Hiding"
+msgstr "Neļaut panelim paslēpties"
+
+#: shell/openprojectdialog.cpp:132
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "All Project Files"
+msgstr "Visas projekta datnes"
+
+#: shell/openprojectdialog.cpp:141
+#, kde-format
+msgctxt "@title:tab"
+msgid "Select Source"
+msgstr "Izvēlieties avotu"
+
+#: shell/openprojectdialog.cpp:149
+#, kde-format
+msgid ""
+"Select a build system setup file, existing KDevelop project, or any folder "
+"to open as a project"
+msgstr ""
+"Atlasiet būvēšanas sistēmas iestatījumu datni, esošu KDevelop projektu vai "
+"jebkuru mapi, ko atvērt kā projektu"
+
+#: shell/openprojectdialog.cpp:156 shell/openprojectdialog.cpp:177
+#, kde-format
+msgctxt "@title:window"
+msgid "Open Project"
+msgstr "Atvērt projektu"
+
+#: shell/openprojectdialog.cpp:165
+#, kde-format
+msgctxt "@title:tab"
+msgid "Project Information"
+msgstr "Informācija par projektu"
+
+#: shell/openprojectdialog.cpp:228
+#, kde-format
+msgid "Open \"%1\" as project"
+msgstr "Atvērt „%1“ kā projektu"
+
+#: shell/openprojectdialog.cpp:232
+#, kde-format
+msgid "Selected URL is invalid"
+msgstr "Atlasītais URL ir nederīgs"
+
+#: shell/openprojectdialog.cpp:277
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Open existing file \"%1\""
+msgstr "Atvērt esošo datni „%1“"
+
+#: shell/partcontroller.cpp:228
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Use this command to show or hide the view's statusbar."
+msgstr "Ar šo komandu var parādīt vai paslēpt skata statusa joslu."
+
+#: shell/partdocument.cpp:109
+#, kde-format
+msgid "The document \"%1\" has unsaved changes. Would you like to save them?"
+msgstr "Dokumentā „%1“ ir nesaglabātas izmaiņas. Vai vēlaties tās saglabāt?"
+
+#: shell/partdocument.cpp:110 shell/partdocument.cpp:117
+#, kde-format
+msgctxt "@title:window"
+msgid "Close Document"
+msgstr "Aizvērt dokumentu"
+
+#: shell/partdocument.cpp:114
+#, kde-format
+msgid ""
+"The document \"%1\" has unsaved changes and was modified by an external "
+"process.\n"
+"Do you want to overwrite the external changes?"
+msgstr ""
+"Dokumentā „%1“ ir nesaglabātas izmaiņas, un to ir mainījis ārējs process.\n"
+"Vai vēlaties pārrakstīt ārējās izmaiņas?"
+
+#: shell/partdocument.cpp:118 shell/textdocument.cpp:410
+#, kde-format
+msgctxt "@action:button"
+msgid "Overwrite External Changes"
+msgstr "Pārrakstīt ārējās izmaiņas"
+
+#: shell/problem.cpp:40
+#, kde-format
+msgid "Plugin"
+msgstr "Spraudnis"
+
+#: shell/problem.cpp:80
+#, kde-format
+msgid "DuchainBuilder"
+msgstr "DuchainBuilder"
+
+#: shell/problem.cpp:82
+#, kde-format
+msgid "Todo"
+msgstr "Darāmais"
+
+#: shell/problem.cpp:167
+#, kde-format
+msgctxt "@item problem severity"
+msgid "Hint"
+msgstr "Padoms"
+
+#: shell/problem.cpp:168
+#, kde-format
+msgctxt "@item problem severity"
+msgid "Warning"
+msgstr "Brīdinājums"
+
+#: shell/problem.cpp:169
+#, kde-format
+msgctxt "@item problem severity"
+msgid "Error"
+msgstr "Kļūda"
+
+#: shell/problemmodel.cpp:37
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Re-parse all watched documents"
+msgstr "Pārparsēt visus novērotos dokumentus"
+
+#: shell/problemmodel.cpp:323
+#, kde-format
+msgctxt "@title:column source of problem"
+msgid "Source"
+msgstr "Avots"
+
+#: shell/problemmodel.cpp:325
+#, kde-format
+msgctxt "@title:column problem description"
+msgid "Problem"
+msgstr "Problēma"
+
+#: shell/problemmodel.cpp:327
+#, kde-format
+msgctxt "@title:column file where problem was found"
+msgid "File"
+msgstr "Datne"
+
+#: shell/problemmodel.cpp:329
+#, kde-format
+msgctxt "@title:column line number with problem"
+msgid "Line"
+msgstr "Rinda"
+
+#: shell/problemmodel.cpp:331
+#, kde-format
+msgctxt "@title:column column number with problem"
+msgid "Column"
+msgstr "Kolonna"
+
+#: shell/progresswidget/progressdialog.cpp:144
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Cancel this operation"
+msgstr "Atcelt šo darbību"
+
+#: shell/progresswidget/progressmanager.cpp:87
+#, kde-format
+msgctxt "@info"
+msgid "Aborting..."
+msgstr "Pārtrauc…"
+
+#: shell/progresswidget/statusbarprogresswidget.cpp:99
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Open detailed progress dialog"
+msgstr "Atvērt progresa logu ar papildinformāciju"
+
+#: shell/progresswidget/statusbarprogresswidget.cpp:337
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Hide detailed progress window"
+msgstr "Slēpt progresa logu ar papildinformāciju"
+
+#: shell/progresswidget/statusbarprogresswidget.cpp:341
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Show detailed progress window"
+msgstr "Rādīt progresa logu ar papildinformāciju"
+
+#: shell/project.cpp:99
+#, kde-format
+msgid "Loading Project %1"
+msgstr "Ielādē projektu %1"
+
+#: shell/project.cpp:107
+#, kde-format
+msgctxt "%1: Project name"
+msgid "Loading %1"
+msgstr "Ielādē %1"
+
+#: shell/project.cpp:226
+#, kde-format
+msgid ""
+"Unable to load the project file %1.<br>The project has been removed from the "
+"session."
+msgstr ""
+"Neizdevās ielādēt projekta datni %1.<br>Projekts ir noņemts no sesijas."
+
+#: shell/project.cpp:252
+#, kde-format
+msgid "Unable to create hidden dir (%1) for developer file"
+msgstr "Neizdevās izveidot slēpto mapi (%1) izstrādātāja datnei"
+
+#: shell/project.cpp:268
+#, kde-format
+msgid "Unable to get project file: %1"
+msgstr "Neizdevās iegūt projekta datni: %1"
+
+#: shell/project.cpp:308
+#, kde-format
+msgid "Could not load %1, a project with the same name '%2' is already open."
+msgstr ""
+"Neizdevās ielādēt %1, jo projekts ar tādu pašu nosaukumu „%2“ jau ir atvērts."
+
+#: shell/project.cpp:339
+#, kde-format
+msgid ""
+"Could not load project management plugin <b>%1</b>.<br>Check that the "
+"required programs are installed, or see console output for more information."
+msgstr ""
+"Neizdevās ielādēt projektu pārvaldības spraudni <b>%1</b>.<br>Pārbaudiet, "
+"vai vajadzīgās programmas ir instalētas, vai skatiet konsoles izvadi."
+
+#: shell/project.cpp:349
+#, kde-format
+msgid ""
+"The project importing plugin (%1) does not support the IProjectFileManager "
+"interface."
+msgstr ""
+"Projektu importēšanas spraudnis (%1) neatbalsta saskarni IProjectFileManager."
+
+#: shell/project.cpp:402
+#, kde-format
+msgid "Could not open project."
+msgstr "Neizdevās atvērt projektu."
+
+#: shell/project.cpp:560
+#, kde-format
+msgid ""
+"Could not store developer specific project configuration.\n"
+"Attention: The project settings you changed will be lost."
+msgstr ""
+"Neizdevās saglabāt izstrādātājam specifisko projekta konfigurāciju.\n"
+"Uzmanību: mainītie projekta iestatījumi tiks pazaudēti."
+
+#: shell/projectcontroller.cpp:157
+#, kde-format
+msgctxt "@title:window"
+msgid "Configure Project %1"
+msgstr "Konfigurēt projektu %1"
+
+#: shell/projectcontroller.cpp:300
+#, kde-format
+msgid "Invalid Location: %1"
+msgstr "Nederīga atrašanās vieta: %1"
+
+#: shell/projectcontroller.cpp:310
+#, kde-format
+msgid "Already opening %1, not opening again"
+msgstr "%1 jau tiek atvērts, vēlreiz netiek atvērts"
+
+#: shell/projectcontroller.cpp:467
+#, kde-format
+msgctxt "@action:button"
+msgid "Override"
+msgstr "Pārrakstīt"
+
+#: shell/projectcontroller.cpp:468
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Continue to open the project and use the just provided project configuration"
+msgstr ""
+"Turpināt projekta atvēršanu un lietot tikko norādīto projekta konfigurāciju"
+
+#: shell/projectcontroller.cpp:469
+#, kde-format
+msgctxt "@action:button"
+msgid "Open Existing File"
+msgstr "Atvērt esošo datni"
+
+#: shell/projectcontroller.cpp:470
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Continue to open the project but use the existing project configuration"
+msgstr "Turpināt projekta atvēršanu, bet lietot esošo projekta konfigurāciju"
+
+#: shell/projectcontroller.cpp:472
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Cancel and do not open the project"
+msgstr "Atcelt un neatvērt projektu"
+
+#: shell/projectcontroller.cpp:475
+#, kde-format
+msgid ""
+"There already exists a project configuration file at %1.\n"
+"Do you want to override it or open the existing file?"
+msgstr ""
+"Projekta konfigurācijas datne %1 jau eksistē.\n"
+"Vai vēlaties to pārrakstīt vai atvērt esošo datni?"
+
+#: shell/projectcontroller.cpp:478
+#, kde-format
+msgctxt "@title:window"
+msgid "Override Existing Project Configuration"
+msgstr "Pārrakstīt esošo projekta konfigurāciju"
+
+#: shell/projectcontroller.cpp:496
+#, kde-format
+msgid "Unable to create configuration file %1"
+msgstr "Neizdevās izveidot konfigurācijas datni %1"
+
+#: shell/projectcontroller.cpp:510
+#, kde-format
+msgid "Reopen the current project?"
+msgstr "Vai atkārtoti atvērt pašreizējo projektu?"
+
+#: shell/projectcontroller.cpp:511
+#, kde-format
+msgctxt "@action:button"
+msgid "Reopen"
+msgstr "Atvērt atkārtoti"
+
+#: shell/projectcontroller.cpp:552
+#, kde-format
+msgctxt "@action"
+msgid "Open / Import Project..."
+msgstr "Atvērt/importēt projektu…"
+
+#: shell/projectcontroller.cpp:553
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Open or import project"
+msgstr "Atvērt vai importēt projektu"
+
+#: shell/projectcontroller.cpp:554
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Open an existing KDevelop project or import an existing Project into "
+"KDevelop. This entry allows one to select a KDevelop project file or an "
+"existing directory to open it in KDevelop. When opening an existing "
+"directory that does not yet have a KDevelop project file, the file will be "
+"created."
+msgstr ""
+"Atvērt esošu KDevelop projektu vai importēt esošu projektu KDevelop. Šeit "
+"var izvēlēties KDevelop projekta datni vai esošu mapi, ko atvērt KDevelop. "
+"Atverot esošu mapi, kurā vēl nav KDevelop projekta datnes, šī datne tiks "
+"izveidota."
+
+#: shell/projectcontroller.cpp:565
+#, kde-format
+msgctxt "@action"
+msgid "Fetch Project..."
+msgstr "Iegūt projektu…"
+
+#: shell/projectcontroller.cpp:567
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Fetch project"
+msgstr "Iegūt projektu"
+
+#: shell/projectcontroller.cpp:568
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Guides the user through the project fetch and then imports it into KDevelop."
+msgstr "Soli pa solim palīdz iegūt projektu un pēc tam to importē KDevelop."
+
+#: shell/projectcontroller.cpp:583
+#, kde-format
+msgctxt "@action"
+msgid "Close Project(s)"
+msgstr "Aizvērt projektu(s)"
+
+#: shell/projectcontroller.cpp:585
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Closes all currently selected projects"
+msgstr "Aizver visus pašlaik atlasītos projektus"
+
+#: shell/projectcontroller.cpp:591
+#, kde-format
+msgctxt "@action"
+msgid "Open Configuration..."
+msgstr "Atvērt konfigurāciju…"
+
+#: shell/projectcontroller.cpp:597
+#, kde-format
+msgctxt "@action"
+msgid "Commit Current Project..."
+msgstr "Iesniegt pašreizējo projektu…"
+
+#: shell/projectcontroller.cpp:598
+#, kde-format
+msgctxt "@action"
+msgid "Commit..."
+msgstr "Iesniegt…"
+
+#: shell/projectcontroller.cpp:609
+#, kde-format
+msgctxt "@action"
+msgid "Open Recent Project"
+msgstr "Atvērt nesenu projektu"
+
+#: shell/projectcontroller.cpp:610
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Opens recently opened project."
+msgstr "Atver nesen atvērtu projektu."
+
+#: shell/projectcontroller.cpp:615
+#, kde-format
+msgctxt "@action"
+msgid "Open Project for Current File"
+msgstr "Atvērt pašreizējās datnes projektu"
+
+#: shell/projectcontroller.cpp:764
+#, kde-format
+msgid "Project already open: %1"
+msgstr "Projekts jau ir atvērts: %1"
+
+#: shell/projectcontroller.cpp:768
+#, kde-format
+msgid "No active document"
+msgstr "Nav aktīva dokumenta"
+
+#: shell/projectcontroller.cpp:849
+#, kde-format
+msgctxt "@title:window"
+msgid "Project Already Open"
+msgstr "Projekts jau ir atvērts"
+
+#: shell/projectcontroller.cpp:852
+#, kde-format
+msgid ""
+"The project you're trying to open is already open in at least one other "
+"session.<br>What do you want to do?"
+msgstr ""
+"Projekts, ko mēģināt atvērt, jau ir atvērts vismaz vienā citā sesijā.<br>Ko "
+"vēlaties darīt?"
+
+#: shell/projectcontroller.cpp:856
+#, kde-format
+msgctxt "@option:radio"
+msgid "Add project to current session"
+msgstr "Pievienot projektu pašreizējai sesijai"
+
+#: shell/projectcontroller.cpp:860
+#, kde-format
+msgctxt "@option:radio"
+msgid "Open session %1"
+msgstr "Atvērt sesiju %1"
+
+#: shell/projectcontroller.cpp:921
+#, kde-format
+msgid "No enabled plugin supports this repository URL: %1"
+msgstr "Neviens ieslēgtais spraudnis neatbalsta šo repozitorija URL: %1"
+
+#: shell/projectcontroller.cpp:1225
+#, kde-format
+msgctxt "@action"
+msgid "Reparse the Entire Project"
+msgstr "Pārparsēt visu projektu"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_2)
+#. i18n: ectx: property (toolTip), widget (QComboBox, managerCombo)
+#: shell/projectinfopage.ui:29 shell/projectinfopage.ui:56
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select the Management Plugin to use for this project"
+msgstr "Izvēlieties šim projektam lietojamo pārvaldības spraudni"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: shell/projectinfopage.ui:32
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Project manager:"
+msgstr "Projektu pārvaldnieks:"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label)
+#. i18n: ectx: property (toolTip), widget (QLineEdit, nameEdit)
+#: shell/projectinfopage.ui:39 shell/projectinfopage.ui:49
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Provide a name for the project"
+msgstr "Norādiet projekta nosaukumu"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: shell/projectinfopage.ui:42 shell/settings/environmentwidget.cpp:175
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Name:"
+msgstr "Nosaukums:"
+
+#: shell/projectsourcepage.cpp:44
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "From File System"
+msgstr "No datņu sistēmas"
+
+#: shell/projectsourcepage.cpp:179
+#, kde-format
+msgid "Could not create the directory: %1"
+msgstr "Neizdevās izveidot mapi: %1"
+
+#: shell/projectsourcepage.cpp:208
+#, kde-format
+msgctxt "Format of the progress bar text. progress and info"
+msgid "%1 : %p%"
+msgstr "%1 : %p%"
+
+#: shell/projectsourcepage.cpp:249
+#, kde-format
+msgid ""
+"You need to specify a valid or nonexistent directory to check out a project"
+msgstr "Lai izgūtu projektu, jānorāda derīga vai neeksistējoša mape"
+
+#: shell/projectsourcepage.cpp:251
+#, kde-format
+msgid "You need to specify the source for your remote project"
+msgstr "Jānorāda attālā projekta avots"
+
+#: shell/projectsourcepage.cpp:253
+#, kde-format
+msgid "You need to specify an empty folder as your project destination"
+msgstr "Kā projekta galamērķis jānorāda tukša mape"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: shell/projectsourcepage.ui:37
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Source:"
+msgstr "Avots:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: shell/projectsourcepage.ui:49
+#, kde-format
+msgctxt "@title:group"
+msgid "Destination"
+msgstr "Galamērķis"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: shell/projectsourcepage.ui:55
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Directory:"
+msgstr "Mape:"
+
+#. i18n: ectx: property (placeholderText), widget (KUrlRequester, workingDir)
+#: shell/projectsourcepage.ui:62
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Select the directory to use..."
+msgstr "Atlasiet izmantojamo mapi…"
+
+#. i18n: ectx: property (title), widget (QGroupBox, sourceBox)
+#: shell/projectsourcepage.ui:78
+#, kde-format
+msgctxt "@title:group"
+msgid "Source"
+msgstr "Avots"
+
+#. i18n: ectx: property (text), widget (QPushButton, get)
+#: shell/projectsourcepage.ui:105
+#, kde-format
+msgctxt "@action:button"
+msgid "Get"
+msgstr "Iegūt"
+
+#: shell/runcontroller.cpp:89
+#, kde-format
+msgctxt "launch mode"
+msgid "Debug"
+msgstr "Atkļūdot"
+
+#: shell/runcontroller.cpp:98
+#, kde-format
+msgctxt "launch mode"
+msgid "Profile"
+msgstr "Profilēt"
+
+#: shell/runcontroller.cpp:107
+#, kde-format
+msgctxt "launch mode"
+msgid "Execute"
+msgstr "Izpildīt"
+
+#: shell/runcontroller.cpp:438
+#, kde-format
+msgid "The current launch configuration does not support the '%1' mode."
+msgstr "Pašreizējā palaišanas konfigurācija neatbalsta režīmu „%1“."
+
+#: shell/runcontroller.cpp:458
+#, kde-format
+msgctxt "@action"
+msgid "Configure Launches..."
+msgstr "Konfigurēt palaišanas…"
+
+#: shell/runcontroller.cpp:461
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Open Launch Configuration Dialog"
+msgstr "Atvērt palaišanas konfigurācijas dialoglodziņu"
+
+#: shell/runcontroller.cpp:462
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Opens a dialog to setup new launch configurations, or to change the existing "
+"ones."
+msgstr ""
+"Atver dialoglodziņu, kurā var iestatīt jaunas palaišanas konfigurācijas vai "
+"mainīt esošās."
+
+#: shell/runcontroller.cpp:465
+#, kde-format
+msgctxt "@action"
+msgid "Execute Launch"
+msgstr "Izpildīt palaišanu"
+
+#: shell/runcontroller.cpp:466
+#, kde-format
+msgctxt "@action Short text for 'Execute Launch' used in the toolbar"
+msgid "Execute"
+msgstr "Izpildīt"
+
+#: shell/runcontroller.cpp:468
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Execute current launch"
+msgstr "Izpildīt pašreizējo palaišanu"
+
+#: shell/runcontroller.cpp:469
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Executes the target or the program specified in currently active launch "
+"configuration."
+msgstr ""
+"Izpilda mērķi vai programmu, kas norādīta pašlaik aktīvajā palaišanas "
+"konfigurācijā."
+
+#: shell/runcontroller.cpp:475
+#, kde-format
+msgctxt "@action Short text for 'Debug Launch' used in the toolbar"
+msgid "Debug"
+msgstr "Atkļūdot"
+
+#. i18n("Profile Launch"), this);
+#. profileAction->setToolTip(i18nc("@info:tooltip", "Profile current launch"));
+#. profileAction->setWhatsThis(i18nc("@info:whatsthis", "Executes the target or the program specified in currently active launch configuration inside a Profiler."));
+#. ac->addAction("run_profile", profileAction);
+#. connect(profileAction, SIGNAL(triggered(bool)), this, SLOT(slotProfile()));
+#: shell/runcontroller.cpp:489
+#, kde-format
+msgctxt "@action"
+msgid "Stop All Jobs"
+msgstr "Apturēt visus darbus"
+
+#: shell/runcontroller.cpp:490
+#, kde-format
+msgctxt "@action Short text for 'Stop All Jobs' used in the toolbar"
+msgid "Stop All"
+msgstr "Apturēt visus"
+
+#: shell/runcontroller.cpp:493
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Stop all currently running jobs"
+msgstr "Apturēt visus pašlaik notiekošos darbus"
+
+#: shell/runcontroller.cpp:494
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Requests that all running jobs are stopped."
+msgstr "Pieprasa apturēt visus notiekošos darbus."
+
+#: shell/runcontroller.cpp:500
+#, kde-format
+msgctxt "@action"
+msgid "Stop"
+msgstr "Apturēt"
+
+#: shell/runcontroller.cpp:502
+#, kde-format
+msgctxt "@action Short text for 'Stop' used in the toolbar"
+msgid "Stop"
+msgstr "Apturēt"
+
+#: shell/runcontroller.cpp:503
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Menu allowing to stop individual jobs"
+msgstr "Izvēlne, kurā var apturēt atsevišķus darbus"
+
+#: shell/runcontroller.cpp:504
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "List of jobs that can be stopped individually."
+msgstr "Darbu saraksts, kurus var apturēt atsevišķi."
+
+#: shell/runcontroller.cpp:508
+#, kde-format
+msgctxt "@title:menu"
+msgid "Current Launch Configuration"
+msgstr "Pašreizējā palaišanas konfigurācija"
+
+#: shell/runcontroller.cpp:509
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Current launch configuration"
+msgstr "Pašreizējā palaišanas konfigurācija"
+
+#: shell/runcontroller.cpp:510
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Select which launch configuration to run when run is invoked."
+msgstr ""
+"Izvēlieties, kuru palaišanas konfigurāciju izpildīt, kad tiek izsaukta "
+"palaišana."
+
+#: shell/runcontroller.cpp:623
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "<%1> Unnamed job"
+msgstr "<%1> Nenosaukts darbs"
+
+#: shell/runcontroller.cpp:1006
+#, kde-format
+msgid "New %1 Launcher"
+msgstr "Jauns %1 palaidējs"
+
+#: shell/runcontroller.cpp:1043
+#, kde-format
+msgctxt "@title:menu"
+msgid "%1 As..."
+msgstr "%1 kā…"
+
+#: shell/runtimecontroller.cpp:27
+#, kde-format
+msgid "Host System"
+msgstr "Resursdatora sistēma"
+
+#: shell/runtimecontroller.cpp:88
+#, kde-format
+msgid "Allows to select a runtime"
+msgstr "Ļauj izvēlēties izpildlaiku"
+
+#: shell/runtimecontroller.cpp:92
+#, kde-format
+msgid "Runtime: %1"
+msgstr "Izpildlaiks: %1"
+
+#: shell/savedialog.cpp:47
+#, kde-format
+msgctxt "@title:window"
+msgid "Save Modified Files?"
+msgstr "Vai saglabāt mainītās datnes?"
+
+#: shell/savedialog.cpp:52
+#, kde-format
+msgid "The following files have been modified. Save them?"
+msgstr "Šīs datnes ir mainītas. Vai tās saglabāt?"
+
+#: shell/savedialog.cpp:70
+#, kde-format
+msgctxt "@action:button"
+msgid "Save &None"
+msgstr "&Nesaglabāt nevienu"
+
+#: shell/savedialog.cpp:71
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Discard all modifications"
+msgstr "Atmest visas izmaiņas"
+
+#: shell/session.cpp:139 shell/session.cpp:162
+#, kde-format
+msgid "(no projects)"
+msgstr "(nav projektu)"
+
+#: shell/sessionchooserdialog.cpp:36
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Delete session"
+msgstr "Dzēst sesiju"
+
+#: shell/sessionchooserdialog.cpp:49
+#, kde-format
+msgctxt "@title:window"
+msgid "Pick a Session"
+msgstr "Izvēlieties sesiju"
+
+#: shell/sessionchooserdialog.cpp:62
+#, kde-format
+msgctxt "@action:button"
+msgid "Run"
+msgstr "Palaist"
+
+#: shell/sessionchooserdialog.cpp:94
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Active session.\n"
+"pid %1, app %2, host %3"
+msgstr ""
+"Aktīvā sesija.\n"
+"PID %1, lietotne %2, resursdators %3"
+
+#: shell/sessionchooserdialog.cpp:96
+#, kde-format
+msgid "Running"
+msgstr "Darbojas"
+
+#: shell/sessionchooserdialog.cpp:191
+#, kde-format
+msgctxt "@title:window"
+msgid "Cannot Delete Session"
+msgstr "Nevar izdzēst sesiju"
+
+#: shell/sessionchooserdialog.cpp:192
+#, kde-format
+msgctxt "@info"
+msgid "<p>Cannot delete a locked session."
+msgstr "<p>Slēgtu sesiju nevar izdzēst."
+
+#: shell/sessionchooserdialog.cpp:195
+#, kde-format
+msgctxt "@info"
+msgid "<p>The session <b>%1</b> is locked by %2 on %3 (PID %4)."
+msgstr "<p>Sesiju <b>%1</b> ir slēdzis %2 resursdatorā %3 (PID %4)."
+
+#: shell/sessionchooserdialog.cpp:203
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The session <b>%1</b> and all contained settings will be deleted. The "
+"projects will stay unaffected. Do you really want to continue?"
+msgstr ""
+"Sesija <b>%1</b> un visi tajā esošie iestatījumi tiks izdzēsti. Projekti "
+"netiks skarti. Vai tiešām vēlaties turpināt?"
+
+#: shell/sessionchooserdialog.cpp:204
+#, kde-format
+msgctxt "@title:window"
+msgid "Delete Session"
+msgstr "Dzēst sesiju"
+
+#: shell/sessioncontroller.cpp:134
+#, kde-format
+msgctxt "@title:window"
+msgid "Start New Session"
+msgstr "Sākt jaunu sesiju"
+
+#: shell/sessioncontroller.cpp:135 shell/sessioncontroller.cpp:157
+#, kde-format
+msgctxt "@label:textbox"
+msgid "New session name:"
+msgstr "Jaunās sesijas nosaukums:"
+
+#: shell/sessioncontroller.cpp:144
+#, kde-format
+msgid ""
+"The current session and all contained settings will be deleted. The projects "
+"will stay unaffected. Do you really want to continue?"
+msgstr ""
+"Pašreizējā sesija un visi tajā esošie iestatījumi tiks izdzēsti. Projekti "
+"netiks skarti. Vai tiešām vēlaties turpināt?"
+
+#: shell/sessioncontroller.cpp:157
+#, kde-format
+msgctxt "@title:window"
+msgid "Rename Session"
+msgstr "Pārdēvēt sesiju"
+
+#: shell/sessioncontroller.cpp:260
+#, kde-format
+msgid "Session Manager"
+msgstr "Sesiju pārvaldnieks"
+
+#: shell/sessioncontroller.cpp:272
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Start New Session"
+msgstr "Sākt jaunu sesiju"
+
+#: shell/sessioncontroller.cpp:273
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Start a new KDevelop instance with an empty session"
+msgstr "Sākt jaunu KDevelop instanci ar tukšu sesiju"
+
+#: shell/sessioncontroller.cpp:281
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Start New Named Session..."
+msgstr "Sākt jaunu nosauktu sesiju…"
+
+#: shell/sessioncontroller.cpp:282
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Start a new KDevelop instance with an empty named session"
+msgstr "Sākt jaunu KDevelop instanci ar tukšu nosauktu sesiju"
+
+#: shell/sessioncontroller.cpp:288
+#, kde-format
+msgctxt "@action"
+msgid "Rename Current Session..."
+msgstr "Pārdēvēt pašreizējo sesiju…"
+
+#: shell/sessioncontroller.cpp:294
+#, kde-format
+msgctxt "@action"
+msgid "Delete Current Session..."
+msgstr "Dzēst pašreizējo sesiju…"
+
+#: shell/sessioncontroller.cpp:298
+#, kde-format
+msgctxt "@action"
+msgid "Quit"
+msgstr "Iziet"
+
+#: shell/sessioncontroller.cpp:518
+#, kde-format
+msgid "Copy of %1"
+msgstr "%1 kopija"
+
+#: shell/sessioncontroller.cpp:608
+#, kde-format
+msgctxt "@title:column"
+msgid "Identity"
+msgstr "Identitāte"
+
+#: shell/sessioncontroller.cpp:609
+#, kde-format
+msgctxt "@title:column"
+msgid "Contents"
+msgstr "Saturs"
+
+#: shell/sessioncontroller.cpp:610
+#, kde-format
+msgctxt "@title:column"
+msgid "State"
+msgstr "Stāvoklis"
+
+#: shell/sessioncontroller.cpp:611
+#, kde-format
+msgctxt "@title:column"
+msgid "Name"
+msgstr "Nosaukums"
+
+#: shell/sessioncontroller.cpp:617
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Filter:"
+msgstr "Filtrs:"
+
+#: shell/sessioncontroller.cpp:649
+#, kde-format
+msgid "Create New Session"
+msgstr "Izveidot jaunu sesiju"
+
+#: shell/sessionlock.cpp:159
+#, kde-format
+msgctxt "@info:shell"
+msgid ""
+"Running %1 instance (PID: %2) detected, making this one visible instead of "
+"starting a new one"
+msgstr ""
+"Konstatēta strādājoša %1 instance (PID: %2); jaunas palaišanas vietā tiek "
+"parādīta tā"
+
+#: shell/sessionlock.cpp:164
+#, kde-format
+msgctxt "@info:shell"
+msgid "Running %1 instance (PID: %2) is apparently hung"
+msgstr "Strādājošā %1 instance (PID: %2), šķiet, ir uzkārusies"
+
+#: shell/sessionlock.cpp:170
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The given application did not respond to a DBUS call, it may have crashed or "
+"is hanging."
+msgstr ""
+"Norādītā lietotne neatbildēja uz DBUS izsaukumu; iespējams, tā ir avarējusi "
+"vai uzkārusies."
+
+#: shell/sessionlock.cpp:175
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Failed to lock the session <em>%1</em>, already locked by %2 on %3 (PID %4)."
+msgstr ""
+"Neizdevās slēgt sesiju <em>%1</em>, to jau ir slēdzis %2 resursdatorā %3 "
+"(PID %4)."
+
+#: shell/sessionlock.cpp:179
+#, kde-format
+msgctxt "@info"
+msgid "Failed to lock the session <em>%1</em> (lock-file unavailable)."
+msgstr "Neizdevās slēgt sesiju <em>%1</em> (slēgdatne nav pieejama)."
+
+#: shell/sessionlock.cpp:183
+#, kde-format
+msgctxt "@info"
+msgid ""
+"<p>Please, close the offending application instance or choose another "
+"session to launch.</p>"
+msgstr ""
+"<p>Aizveriet traucējošo lietotnes instanci vai izvēlieties citu palaižamo "
+"sesiju.</p>"
+
+#: shell/sessionlock.cpp:189
+#, kde-format
+msgctxt "@action:button"
+msgid "Retry Startup"
+msgstr "Mēģināt startēt vēlreiz"
+
+#: shell/sessionlock.cpp:192
+#, kde-format
+msgctxt "@action:button"
+msgid "Choose Another Session"
+msgstr "Izvēlēties citu sesiju"
+
+#: shell/sessionlock.cpp:202
+#, kde-format
+msgctxt "@title:window"
+msgid "Failed to Lock Session %1"
+msgstr "Neizdevās slēgt sesiju %1"
+
+#: shell/sessionlock.cpp:210
+#, kde-format
+msgctxt "@info"
+msgid "The session %1 is already active in another running instance."
+msgstr "Sesija %1 jau ir aktīva citā strādājošā instancē."
+
+#: shell/settings/analyzerspreferences.cpp:25
+#, kde-format
+msgid "Analyzers"
+msgstr "Analizatori"
+
+#: shell/settings/analyzerspreferences.cpp:35
+#, kde-format
+msgid "Configure Analyzers"
+msgstr "Konfigurēt analizatorus"
+
+#: shell/settings/bgpreferences.cpp:73
+#, kde-format
+msgid "Configure Background Parser"
+msgstr "Konfigurēt fona parsētāju"
+
+#. i18n: ectx: property (toolTip), widget (QGroupBox, kcfg_enable)
+#: shell/settings/bgpreferences.ui:20
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"<p>Enables or disables the background parser.<br>If unsure, leave it "
+"enabled. Disabling the background parser will disable large parts of "
+"KDevelop's functionality.</p>"
+msgstr ""
+"<p>Ieslēdz vai izslēdz fona parsētāju.<br>Ja šaubāties, atstājiet to "
+"ieslēgtu. Izslēdzot fona parsētāju, tiks atslēgta liela daļa KDevelop "
+"funkcionalitātes.</p>"
+
+#. i18n: ectx: property (title), widget (QGroupBox, kcfg_enable)
+#: shell/settings/bgpreferences.ui:23
+#, kde-format
+msgctxt "@title:group"
+msgid "Enable Background Parser"
+msgstr "Ieslēgt fona parsētāju"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label)
+#. i18n: ectx: property (toolTip), widget (QSpinBox, kcfg_delay)
+#: shell/settings/bgpreferences.ui:35 shell/settings/bgpreferences.ui:45
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "The time to wait before the document is re-analyzed when you edit it."
+msgstr ""
+"Laiks, cik gaidīt pirms dokumenta atkārtotas analīzes, kad to rediģējat."
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: shell/settings/bgpreferences.ui:38
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Delay:"
+msgstr "Aizture:"
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_delay)
+#: shell/settings/bgpreferences.ui:48
+#, kde-format
+msgctxt "@item:valuesuffix"
+msgid " ms"
+msgstr " ms"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_3)
+#. i18n: ectx: property (toolTip), widget (QSpinBox, kcfg_threads)
+#: shell/settings/bgpreferences.ui:61 shell/settings/bgpreferences.ui:71
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"The maximum number of parallel instances the background parser uses. If "
+"unsure, select 1 or 2."
+msgstr ""
+"Fona parsētāja paralēlo instanču maksimālais skaits. Ja šaubāties, "
+"izvēlieties 1 vai 2."
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: shell/settings/bgpreferences.ui:64
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Maximum number of threads:"
+msgstr "Maksimālais pavedienu skaits:"
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_threads)
+#: shell/settings/bgpreferences.ui:74
+#, kde-format
+msgctxt "@item:valuesuffix"
+msgid " threads"
+msgstr " pavedieni"
+
+#: shell/settings/documentationpreferences.cpp:35
+#, kde-format
+msgid "Configure Documentation"
+msgstr "Konfigurēt dokumentāciju"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, showPreviewCheckBox)
+#: shell/settings/editstyledialog.ui:42
+#, kde-format
+msgid ""
+"Toggle preview visibility for this style.\n"
+"Preview should be disabled for styles whose formatting depends on the file "
+"path."
+msgstr ""
+"Pārslēgt šī stila priekšskatījuma redzamību.\n"
+"Priekšskatījums jāizslēdz stiliem, kuru formatējums ir atkarīgs no datnes "
+"ceļa."
+
+#. i18n: ectx: property (text), widget (QCheckBox, showPreviewCheckBox)
+#: shell/settings/editstyledialog.ui:45
+#, kde-format
+msgid "Show Preview"
+msgstr "Rādīt priekšskatījumu"
+
+#. i18n: ectx: property (text), widget (QLabel, lblPreview)
+#. i18n: ectx: property (text), widget (QLabel, previewLabel)
+#: shell/settings/editstyledialog.ui:69
+#: shell/sourceformatterselectionedit.ui:112
+#, kde-format
+msgctxt "@label"
+msgid "Preview:"
+msgstr "Priekšskatījums:"
+
+#: shell/settings/environmentpreferences.cpp:79
+#, kde-format
+msgid "Environment"
+msgstr "Vide"
+
+#: shell/settings/environmentpreferences.cpp:84
+#, kde-format
+msgid "Configure Environment Variables"
+msgstr "Konfigurēt vides mainīgos"
+
+#: shell/settings/environmentprofilelistmodel.cpp:48
+#, kde-format
+msgid "%1 (default profile)"
+msgstr "%1 (noklusējuma profils)"
+
+#: shell/settings/environmentprofilemodel.cpp:91
+#, kde-format
+msgctxt "@title:column"
+msgid "Variable"
+msgstr "Mainīgais"
+
+#: shell/settings/environmentprofilemodel.cpp:93
+#, kde-format
+msgctxt "@title:column"
+msgid "Value"
+msgstr "Vērtība"
+
+#: shell/settings/environmentwidget.cpp:81
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Enter variable..."
+msgstr "Ievadiet mainīgo…"
+
+#: shell/settings/environmentwidget.cpp:169
+#, kde-format
+msgctxt "@title:window"
+msgid "Enter Name of New Environment Profile"
+msgstr "Ievadiet jaunā vides profila nosaukumu"
+
+#: shell/settings/environmentwidget.cpp:233
+#, kde-format
+msgctxt "@title:window"
+msgid "Batch Edit Mode"
+msgstr "Pakešrediģēšanas režīms"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: shell/settings/environmentwidget.ui:22
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Environment profile:"
+msgstr "Vides profils:"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, addProfileButton)
+#: shell/settings/environmentwidget.ui:39
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Add profile..."
+msgstr "Pievienot profilu…"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, cloneProfileButton)
+#: shell/settings/environmentwidget.ui:49
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Clone profile..."
+msgstr "Klonēt profilu…"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, removeProfileButton)
+#: shell/settings/environmentwidget.ui:59
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Remove profile"
+msgstr "Noņemt profilu"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, setAsDefaultProfileButton)
+#: shell/settings/environmentwidget.ui:69
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Set as default"
+msgstr "Iestatīt kā noklusējumu"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, removeVariableButton)
+#: shell/settings/environmentwidget.ui:114
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Remove variable"
+msgstr "Noņemt mainīgo"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, batchModeEditButton)
+#: shell/settings/environmentwidget.ui:130
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Batch edit mode"
+msgstr "Pakešrediģēšanas režīms"
+
+#: shell/settings/languagepreferences.cpp:36
+#, kde-format
+msgctxt "@item:valuesuffix"
+msgid "%v file"
+msgid_plural "%v files"
+msgstr[0] "%v datne"
+msgstr[1] "%v datnes"
+msgstr[2] "%v datņu"
+
+#: shell/settings/languagepreferences.cpp:77
+#, kde-format
+msgid "Language Support"
+msgstr "Valodu atbalsts"
+
+#: shell/settings/languagepreferences.cpp:82
+#, kde-format
+msgid "Configure Code-Completion and Semantic Highlighting"
+msgstr "Konfigurēt koda pabeigšanu un semantisko izcelšanu"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: shell/settings/languagepreferences.ui:29
+#, kde-format
+msgctxt "@title:group"
+msgid "Code Completion"
+msgstr "Koda pabeigšana"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_6)
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_automaticInvocation)
+#: shell/settings/languagepreferences.ui:35
+#: shell/settings/languagepreferences.ui:48
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "If disabled, the code completion widget will never show automatically."
+msgstr ""
+"Ja izslēgts, koda pabeigšanas logrīks nekad netiks parādīta automātiski."
+
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: shell/settings/languagepreferences.ui:38
+#, kde-format
+msgctxt "@label"
+msgid "Enable automatic invocation:"
+msgstr "Ieslēgt automātisku izsaukšanu:"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_7)
+#: shell/settings/languagepreferences.ui:58
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Choose whether to display additional information for the currently selected "
+"codecompletion item."
+msgstr ""
+"Izvēlieties, vai rādīt papildu informāciju par pašlaik atlasīto koda "
+"pabeigšanas vienumu."
+
+#. i18n: ectx: property (text), widget (QLabel, label_7)
+#: shell/settings/languagepreferences.ui:61
+#, kde-format
+msgctxt "@label"
+msgid "Additional information for current item:"
+msgstr "Papildu informācija par pašreizējo vienumu:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_showMultiLineSelectionInformation)
+#: shell/settings/languagepreferences.ui:71
+#, kde-format
+msgctxt "info:tooltip"
+msgid ""
+"Choose whether to display additional information for the currently selected "
+"code completion item."
+msgstr ""
+"Izvēlieties, vai rādīt papildu informāciju par pašlaik atlasīto koda "
+"pabeigšanas vienumu."
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label)
+#. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_completionDetail)
+#: shell/settings/languagepreferences.ui:81
+#: shell/settings/languagepreferences.ui:94
+#, kde-format
+msgid ""
+"<p>The code completion UI has a minimal mode and a detailed mode.<br>Choose "
+"in what cases full code completion will be displayed.</p>"
+msgstr ""
+"<p>Koda pabeigšanas saskarnei ir minimālais un detalizētais režīms."
+"<br>Izvēlieties, kādos gadījumos rādīt pilnu koda pabeigšanu.</p>"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: shell/settings/languagepreferences.ui:84
+#, kde-format
+msgctxt "@label"
+msgid "Detailed completion:"
+msgstr "Detalizēta pabeigšana:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_completionDetail)
+#: shell/settings/languagepreferences.ui:101
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Never"
+msgstr "Nekad"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_completionDetail)
+#: shell/settings/languagepreferences.ui:106
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "When Invoked Manually"
+msgstr "Ja izsaukta ar roku"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_completionDetail)
+#: shell/settings/languagepreferences.ui:111
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Always"
+msgstr "Vienmēr"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: shell/settings/languagepreferences.ui:122
+#, kde-format
+msgctxt "@title:group"
+msgid "Semantic Code Highlighting"
+msgstr "Semantiskā koda izcelšana"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, localColorizationLabel)
+#. i18n: ectx: property (toolTip), widget (QSlider, kcfg_localColorization)
+#: shell/settings/languagepreferences.ui:131
+#: shell/settings/languagepreferences.ui:144
+#, kde-format
+msgid ""
+"<p>This setting decides about the intensity of colors for local variables, "
+"for example function arguments, variables and the like.</p>"
+msgstr ""
+"<p>Šis iestatījums nosaka krāsu intensitāti lokālajiem mainīgajiem, "
+"piemēram, funkciju argumentiem, mainīgajiem un tamlīdzīgi.</p>"
+
+#. i18n: ectx: property (text), widget (QLabel, localColorizationLabel)
+#: shell/settings/languagepreferences.ui:134
+#, kde-format
+msgctxt "@label:slider"
+msgid "Local colorization intensity:"
+msgstr "Lokālās iekrāsošanas intensitāte:"
+
+#. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_globalColorSource)
+#. i18n: ectx: property (toolTip), widget (QLabel, label_9)
+#: shell/settings/languagepreferences.ui:166
+#: shell/settings/languagepreferences.ui:183
+#, kde-format
+msgid ""
+"<p>By default, the global colors for types, functions, namespaces and so "
+"forth are auto-generated and will adapt to the selected editor theme based "
+"on the global colorization intensity. If you want to have full control over "
+"the colors, you can instead use the editor theme as color source. You can "
+"then fine tune the colors in the settings under Editor &gt; Color Themes "
+"&gt; Highlighting Text Styles &gt; KDevelop/Semantic Colors.</p>"
+msgstr ""
+"<p>Pēc noklusējuma globālās krāsas tipiem, funkcijām, nosaukumvietām u. c. "
+"tiek ģenerētas automātiski un pielāgojas izvēlētajam redaktora motīvam "
+"atkarībā no globālās iekrāsošanas intensitātes. Ja vēlaties pilnībā "
+"kontrolēt krāsas, varat kā krāsu avotu lietot redaktora motīvu. Tad krāsas "
+"var precizēt iestatījumos sadaļā Redaktors &gt; Krāsu motīvi &gt; Izcelšanas "
+"teksta stili &gt; KDevelop/Semantic Colors.</p>"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_globalColorSource)
+#: shell/settings/languagepreferences.ui:170
+#, kde-format
+msgid "Auto-Generated"
+msgstr "Ģenerētas automātiski"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_globalColorSource)
+#: shell/settings/languagepreferences.ui:175
+#, kde-format
+msgid "From Editor Theme"
+msgstr "No redaktora motīva"
+
+#. i18n: ectx: property (text), widget (QLabel, label_9)
+#: shell/settings/languagepreferences.ui:186
+#, kde-format
+msgid "Global colors:"
+msgstr "Globālās krāsas:"
+
+#. i18n: ectx: property (toolTip), widget (QSlider, kcfg_globalColorization)
+#. i18n: ectx: property (toolTip), widget (QLabel, globalColorizationLabel)
+#: shell/settings/languagepreferences.ui:196
+#: shell/settings/languagepreferences.ui:218
+#, kde-format
+msgid ""
+"<p>This settings lets you change the intensity of globally accessible types, "
+"for example classes, methods, functions etc.</p>"
+msgstr ""
+"<p>Šis iestatījums ļauj mainīt globāli pieejamo tipu, piemēram, klašu, "
+"metožu, funkciju u. c., krāsu intensitāti.</p>"
+
+#. i18n: ectx: property (text), widget (QLabel, globalColorizationLabel)
+#: shell/settings/languagepreferences.ui:221
+#, kde-format
+msgctxt "@label:slider"
+msgid "Global colorization intensity:"
+msgstr "Globālās iekrāsošanas intensitāte:"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_4)
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_highlightSemanticProblems)
+#: shell/settings/languagepreferences.ui:231
+#: shell/settings/languagepreferences.ui:244
+#, kde-format
+msgid ""
+"<p>Highlight semantic problems, such as non-existent or inaccessible "
+"declarations.</p>"
+msgstr ""
+"<p>Izcelt semantiskās problēmas, piemēram, neeksistējošas vai nepieejamas "
+"deklarācijas.</p>"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: shell/settings/languagepreferences.ui:234
+#, kde-format
+msgctxt "@label"
+msgid "Highlight semantic problems:"
+msgstr "Izcelt semantiskās problēmas:"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_5)
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_highlightProblematicLines)
+#: shell/settings/languagepreferences.ui:254
+#: shell/settings/languagepreferences.ui:267
+#, kde-format
+msgid ""
+"<p>When enabled, lines with errors will get additionally highlighted and "
+"their positions get marked in the scrollbar.</p>"
+msgstr ""
+"<p>Ja ieslēgts, rindas ar kļūdām tiek papildus izceltas un to pozīcijas "
+"atzīmētas ritjoslā.</p>"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: shell/settings/languagepreferences.ui:257
+#, kde-format
+msgctxt "@label"
+msgid "Highlight problematic lines:"
+msgstr "Izcelt problemātiskās rindas:"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, boldDeclarationsLabel)
+#: shell/settings/languagepreferences.ui:277
+#, kde-format
+msgid ""
+"<html><head/><body><p>Use bold font for declarations such as classes, "
+"functions, local variables, etc.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Lietot treknrakstu deklarācijām, piemēram, klasēm, "
+"funkcijām, lokālajiem mainīgajiem u. c.</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QLabel, boldDeclarationsLabel)
+#: shell/settings/languagepreferences.ui:280
+#, kde-format
+msgctxt "@label"
+msgid "Bold font for declarations:"
+msgstr "Treknraksts deklarācijām:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_8)
+#: shell/settings/languagepreferences.ui:293
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Problems shown as inline notes:"
+msgstr "Problēmas, ko rādīt kā iekļautas piezīmes:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_problemInlineNotesLevel)
+#: shell/settings/languagepreferences.ui:304
+#, kde-format
+msgctxt "@item:inlistbox inline problems shown"
+msgid "None"
+msgstr "Nevienu"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_problemInlineNotesLevel)
+#: shell/settings/languagepreferences.ui:309
+#, kde-format
+msgctxt "@item:inlistbox inline problems shown"
+msgid "Errors"
+msgstr "Kļūdas"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_problemInlineNotesLevel)
+#: shell/settings/languagepreferences.ui:314
+#, kde-format
+msgctxt "@item:inlistbox inline problems shown"
+msgid "Warnings and Errors"
+msgstr "Brīdinājumus un kļūdas"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_problemInlineNotesLevel)
+#: shell/settings/languagepreferences.ui:319
+#, kde-format
+msgctxt "@item:inlistbox inline problems shown"
+msgid "Hints, Warnings and Errors"
+msgstr "Padomus, brīdinājumus un kļūdas"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_3)
+#: shell/settings/languagepreferences.ui:327
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Space-separated list of words that make a comment represent a TODO item"
+msgstr ""
+"Ar atstarpēm atdalīts vārdu saraksts, kas padara komentāru par darāmā darba "
+"(TODO) ierakstu"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: shell/settings/languagepreferences.ui:330
+#, kde-format
+msgctxt "@label:textbox"
+msgid "TODO marker words:"
+msgstr "TODO marķiervārdi:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_todoMarkerWords)
+#: shell/settings/languagepreferences.ui:340
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Space-separated list of words that make a comment represent a TODO item."
+msgstr ""
+"Ar atstarpēm atdalīts vārdu saraksts, kas padara komentāru par darāmā darba "
+"(TODO) ierakstu."
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
+#: shell/settings/languagepreferences.ui:369
+#, kde-format
+msgctxt "@title:group"
+msgid "Project Parsing"
+msgstr "Projektu parsēšana"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_2)
+#. i18n: ectx: property (toolTip), widget (QSpinBox, kcfg_minFilesForSimplifiedParsing)
+#: shell/settings/languagepreferences.ui:379
+#: shell/settings/languagepreferences.ui:399
+#, kde-format
+msgid ""
+"<p>When a project contains more files than this number, the project will be\n"
+"parsed in simplified mode, increasing the efficiency by gathering less "
+"information. Global code navigation and quickopen capabilities will be "
+"reduced.</p>"
+msgstr ""
+"<p>Ja projektā ir vairāk datņu nekā šis skaits, projekts tiks\n"
+"parsēts vienkāršotā režīmā, kas uzlabo efektivitāti, vācot mazāk "
+"informācijas. Globālā koda navigācija un ātrās atvēršanas iespējas būs "
+"ierobežotas.</p>"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: shell/settings/languagepreferences.ui:382
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Minimum project size for simplified parsing:"
+msgstr "Minimālais projekta izmērs vienkāršotai parsēšanai:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_4)
+#: shell/settings/languagepreferences.ui:415
+#, kde-format
+msgctxt "@title:group"
+msgid "Storage and Memory Use"
+msgstr "Krātuve un atmiņas lietojums"
+
+#. i18n: ectx: property (text), widget (QLabel, label_precompiledPreambleStorage)
+#: shell/settings/languagepreferences.ui:421
+#, kde-format
+msgctxt "@label"
+msgid "Store precompiled preambles in:"
+msgstr "Glabāt priekškompilētās preambulas:"
+
+#. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_precompiledPreambleStorage)
+#: shell/settings/languagepreferences.ui:436
+#, kde-format
+msgid ""
+"<p>Precompiled preambles remain in the temporary directory after KDevelop "
+"crashes and are deleted only when the same session is started again.<br>\n"
+"When the preambles are stored in memory, they are guaranteed to disappear on "
+"exit even if KDevelop crashes.<br>\n"
+"Choosing the Session Temporary Directory storage makes sense on systems "
+"where RAM is limited and the temporary directory does not use tmpfs, because "
+"the preamble files can occupy gigabytes of space.<br>\n"
+"Changing this option takes effect after restarting KDevelop.<br>\n"
+"This option has effect only if KDevelop has been built against Clang version "
+"17 or later.\n"
+"</p>"
+msgstr ""
+"<p>Priekškompilētās preambulas pēc KDevelop avārijas paliek pagaidu mapē un "
+"tiek izdzēstas tikai tad, kad tā pati sesija tiek startēta atkal.<br>\n"
+"Ja preambulas glabā atmiņā, tās garantēti pazūd pēc iziešanas, pat ja "
+"KDevelop avarē.<br>\n"
+"Sesijas pagaidu mapes izvēle ir lietderīga sistēmās, kurās RAM ir ierobežota "
+"un pagaidu mape neizmanto tmpfs, jo preambulu datnes var aizņemt gigabaitiem "
+"vietas.<br>\n"
+"Šīs opcijas maiņa stājas spēkā pēc KDevelop pārstartēšanas.<br>\n"
+"Šai opcijai ir efekts tikai tad, ja KDevelop ir būvēts ar Clang versiju 17 "
+"vai jaunāku.\n"
+"</p>"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_precompiledPreambleStorage)
+#: shell/settings/languagepreferences.ui:440
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Memory"
+msgstr "Atmiņā"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_precompiledPreambleStorage)
+#: shell/settings/languagepreferences.ui:445
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Session Temporary Directory"
+msgstr "Sesijas pagaidu mapē"
+
+#: shell/settings/pluginpreferences.cpp:35
+#, kde-format
+msgctxt "@title:group"
+msgid "Core"
+msgstr "Kodols"
+
+#: shell/settings/pluginpreferences.cpp:36
+#, kde-format
+msgctxt "@title:group"
+msgid "Project Management"
+msgstr "Projektu pārvaldība"
+
+#: shell/settings/pluginpreferences.cpp:37
+#, kde-format
+msgctxt "@title:group"
+msgid "Version Control"
+msgstr "Versiju kontrole"
+
+#: shell/settings/pluginpreferences.cpp:38
+#, kde-format
+msgctxt "@title:group"
+msgid "Utilities"
+msgstr "Rīki"
+
+#: shell/settings/pluginpreferences.cpp:39
+#, kde-format
+msgctxt "@title:group"
+msgid "Documentation"
+msgstr "Dokumentācija"
+
+#: shell/settings/pluginpreferences.cpp:40
+#, kde-format
+msgctxt "@title:group"
+msgid "Language Support"
+msgstr "Valodu atbalsts"
+
+#: shell/settings/pluginpreferences.cpp:41
+#, kde-format
+msgctxt "@title:group"
+msgid "Debugging"
+msgstr "Atkļūdošana"
+
+#: shell/settings/pluginpreferences.cpp:42
+#, kde-format
+msgctxt "@title:group"
+msgid "Testing"
+msgstr "Testēšana"
+
+#: shell/settings/pluginpreferences.cpp:43
+#, kde-format
+msgctxt "@title:group"
+msgid "Analyzers"
+msgstr "Analizatori"
+
+#: shell/settings/pluginpreferences.cpp:44
+#, kde-format
+msgctxt "@title:group"
+msgid "Runtimes"
+msgstr "Izpildlaiki"
+
+#: shell/settings/pluginpreferences.cpp:45
+#, kde-format
+msgctxt "@title:group"
+msgid "Other"
+msgstr "Citi"
+
+#: shell/settings/pluginpreferences.h:27
+#, kde-format
+msgid "Plugins"
+msgstr "Spraudņi"
+
+#: shell/settings/pluginpreferences.h:28
+#, kde-format
+msgid "Configure Plugins"
+msgstr "Konfigurēt spraudņus"
+
+#. i18n: ectx: label, entry (parseAllProjectSources), group (Project Manager)
+#: shell/settings/projectconfig.kcfg:11
+#, kde-format
+msgid ""
+"Schedule all project source code to be parsed by the language support in the "
+"background"
+msgstr "Ieplānot visa projekta pirmkoda parsēšanu fonā ar valodas atbalstu"
+
+#. i18n: ectx: whatsthis, entry (parseAllProjectSources), group (Project Manager)
+#: shell/settings/projectconfig.kcfg:15
+#, kde-format
+msgid ""
+"If this option is set, KDevelop will schedule all source code\n"
+"        found by the current build system for parsing by the appropriate "
+"language\n"
+"        support part.  This will enable more complete language support, but "
+"may\n"
+"        be slower."
+msgstr ""
+"Ja šī opcija ir iestatīta, KDevelop ieplāno visa pašreizējās būvēšanas\n"
+"        sistēmas atrastā pirmkoda parsēšanu ar attiecīgo valodas\n"
+"        atbalsta daļu. Tas nodrošina pilnīgāku valodas atbalstu, bet var\n"
+"        būt lēnāk."
+
+#. i18n: ectx: whatsthis, entry (projectsBaseDirectory), group (Project Manager)
+#: shell/settings/projectconfig.kcfg:19
+#, kde-format
+msgid "Chooses the base directory where new projects are created."
+msgstr "Izvēlas bāzes mapi, kurā tiek veidoti jauni projekti."
+
+#. i18n: ectx: label, entry (saveDocuments), group (Project Manager)
+#: shell/settings/projectconfig.kcfg:23
+#, kde-format
+msgid "Save all open documents before building anything"
+msgstr "Pirms jebkādas būvēšanas saglabāt visus atvērtos dokumentus"
+
+#. i18n: ectx: whatsthis, entry (saveDocuments), group (Project Manager)
+#: shell/settings/projectconfig.kcfg:24
+#, kde-format
+msgid ""
+"If this option is set all open documents will be automatically saved before "
+"any build is started."
+msgstr ""
+"Ja šī opcija ir iestatīta, pirms jebkuras būvēšanas sākšanas visi atvērtie "
+"dokumenti tiek automātiski saglabāti."
+
+#: shell/settings/projectpreferences.cpp:44
+#, kde-format
+msgid "Projects"
+msgstr "Projekti"
+
+#: shell/settings/projectpreferences.cpp:49
+#, kde-format
+msgid "Configure Projects"
+msgstr "Konfigurēt projektus"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_3)
+#. i18n: ectx: property (toolTip), widget (KUrlRequester, kcfg_projectsBaseDirectory)
+#: shell/settings/projectpreferences.ui:22
+#: shell/settings/projectpreferences.ui:35
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select the base directory where new projects are to be created"
+msgstr "Atlasiet bāzes mapi, kurā veidot jaunus projektus"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: shell/settings/projectpreferences.ui:25
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Projects base directory:"
+msgstr "Projektu bāzes mape:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_parseAllProjectSources)
+#: shell/settings/projectpreferences.ui:47
+#, kde-format
+msgctxt "@info:tolltip"
+msgid "Parse all files in a project after the project has been opened"
+msgstr "Pēc projekta atvēršanas parsēt visas tā datnes"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_parseAllProjectSources)
+#: shell/settings/projectpreferences.ui:50
+#, kde-format
+msgctxt "@option:check"
+msgid "Schedule all project files for parsing"
+msgstr "Ieplānot visu projekta datņu parsēšanu"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_saveDocuments)
+#: shell/settings/projectpreferences.ui:57
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Save all modified documents when the \"build\" action is triggered"
+msgstr "Saglabāt visus mainītos dokumentus, kad tiek izsaukta darbība „Būvēt“"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_saveDocuments)
+#: shell/settings/projectpreferences.ui:60
+#, kde-format
+msgctxt "@option:check"
+msgid "Save all documents before building"
+msgstr "Pirms būvēšanas saglabāt visus dokumentus"
+
+#: shell/settings/runtimespreferences.cpp:23
+#, kde-format
+msgid "Runtimes"
+msgstr "Izpildlaiki"
+
+#: shell/settings/runtimespreferences.cpp:33
+#, kde-format
+msgid "Configure Runtimes"
+msgstr "Konfigurēt izpildlaikus"
+
+#: shell/settings/sourceformattersettings.cpp:75
+#: shell/sourceformattercontroller.cpp:220
+#, kde-format
+msgid "Source Formatter"
+msgstr "Pirmkoda formatētājs"
+
+#: shell/settings/sourceformattersettings.cpp:80
+#, kde-format
+msgid "Configure Source Formatter"
+msgstr "Konfigurēt pirmkoda formatētāju"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: shell/settings/sourceformattersettings.ui:20
+#, kde-format
+msgctxt "@title:group"
+msgid "General"
+msgstr "Vispārīgi"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkKateOverrideIndentation)
+#: shell/settings/sourceformattersettings.ui:26
+#, kde-format
+msgctxt "@info:tolltip"
+msgid ""
+"Override the editor indentation mode according to the formatting style for "
+"documents without Kate modeline."
+msgstr ""
+"Dokumentiem bez Kate režīmrindas pārdefinēt redaktora atkāpju režīmu "
+"atbilstoši formatēšanas stilam."
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkKateOverrideIndentation)
+#: shell/settings/sourceformattersettings.ui:29
+#, kde-format
+msgctxt "@option:check"
+msgid "Override Kate Indentation Mode"
+msgstr "Pārdefinēt Kate atkāpju režīmu"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkKateModelines)
+#: shell/settings/sourceformattersettings.ui:36
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Add a Kate modeline according to the formatting style to formatted documents."
+msgstr ""
+"Formatētajiem dokumentiem pievienot Kate režīmrindu atbilstoši formatēšanas "
+"stilam."
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkKateModelines)
+#: shell/settings/sourceformattersettings.ui:39
+#, kde-format
+msgctxt "@option:check"
+msgid "Add Kate Modeline"
+msgstr "Pievienot Kate režīmrindu"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: shell/settings/sourceformattersettings.ui:55
+#, kde-format
+msgctxt "@title:group"
+msgid "Formatting Styles"
+msgstr "Formatēšanas stili"
+
+#: shell/settings/templateconfig.cpp:39
+#, kde-format
+msgid "Templates"
+msgstr "Veidnes"
+
+#: shell/settings/templateconfig.cpp:44
+#, kde-format
+msgid "Configure Templates"
+msgstr "Konfigurēt veidnes"
+
+#: shell/settings/templatepage.cpp:30
+#, kde-format
+msgctxt "@action:button"
+msgid "Get More Templates"
+msgstr "Iegūt vairāk veidņu"
+
+#. i18n: ectx: property (text), widget (QPushButton, loadButton)
+#: shell/settings/templatepage.ui:26
+#, kde-format
+msgctxt "@action:button"
+msgid "Load Template From File"
+msgstr "Ielādēt veidni no datnes"
+
+#. i18n: ectx: property (text), widget (QPushButton, extractButton)
+#: shell/settings/templatepage.ui:36
+#, kde-format
+msgctxt "@action:button"
+msgid "Clone Template"
+msgstr "Klonēt veidni"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, UiConfig)
+#: shell/settings/uiconfig.ui:14 shell/settings/uipreferences.cpp:46
+#, kde-format
+msgid "User Interface"
+msgstr "Lietotāja saskarne"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: shell/settings/uiconfig.ui:23
+#, kde-format
+msgctxt "@title:group"
+msgid "Dock Window Behavior"
+msgstr "Piestiprināmo logu uzvedība"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_4)
+#. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_BottomLeftCornerOwner)
+#: shell/settings/uiconfig.ui:29 shell/settings/uiconfig.ui:49
+#, kde-format
+msgid ""
+"<p>Controls whether the bottom left corner is occupied by the dock at the "
+"left, or by the dock at the bottom.</p>"
+msgstr ""
+"<p>Nosaka, vai apakšējo kreiso stūri aizņem kreisais vai apakšējais "
+"piestiprināmais panelis.</p>"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: shell/settings/uiconfig.ui:32
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Bottom left corner occupied by:"
+msgstr "Apakšējo kreiso stūri aizņem:"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_5)
+#. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_BottomRightCornerOwner)
+#: shell/settings/uiconfig.ui:39 shell/settings/uiconfig.ui:66
+#, kde-format
+msgid ""
+"<p>Controls whether the bottom right corner is occupied by the dock at the "
+"right, or by the dock at the bottom.</p>"
+msgstr ""
+"<p>Nosaka, vai apakšējo labo stūri aizņem labais vai apakšējais "
+"piestiprināmais panelis.</p>"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: shell/settings/uiconfig.ui:42
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Bottom right corner occupied by:"
+msgstr "Apakšējo labo stūri aizņem:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_BottomLeftCornerOwner)
+#: shell/settings/uiconfig.ui:53
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Left Dock"
+msgstr "Kreisais panelis"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_BottomLeftCornerOwner)
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_BottomRightCornerOwner)
+#: shell/settings/uiconfig.ui:58 shell/settings/uiconfig.ui:75
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Bottom Dock"
+msgstr "Apakšējais panelis"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_BottomRightCornerOwner)
+#: shell/settings/uiconfig.ui:70
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Right Dock"
+msgstr "Labais panelis"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: shell/settings/uiconfig.ui:86
+#, kde-format
+msgctxt "@title:group"
+msgid "Tabbed Browsing"
+msgstr "Pārlūkošana cilnēs"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_TabBarOpenAfterCurrent)
+#: shell/settings/uiconfig.ui:92
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Controls whether to open new tabs next to the active one."
+msgstr "Nosaka, vai jaunas cilnes atvērt blakus aktīvajai."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_TabBarOpenAfterCurrent)
+#: shell/settings/uiconfig.ui:95
+#, kde-format
+msgctxt "@option:check"
+msgid "Open new tab after current"
+msgstr "Atvērt jaunu cilni aiz pašreizējās"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_TabBarArrangeBuddies)
+#: shell/settings/uiconfig.ui:106
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"When enabled, plugins can group related files side by side.\n"
+"For example, a header file will be opened next to the implementation file."
+msgstr ""
+"Ja ieslēgts, spraudņi var novietot saistītās datnes blakus.\n"
+"Piemēram, galvenes datne tiks atvērta blakus realizācijas datnei."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_TabBarArrangeBuddies)
+#: shell/settings/uiconfig.ui:109
+#, kde-format
+msgctxt "@option:check"
+msgid "Arrange related documents side by side"
+msgstr "Novietot saistītos dokumentus blakus"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_TabBarVisibility)
+#: shell/settings/uiconfig.ui:116
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Enables or disables the display of the tab bar at the top of the editor "
+"window."
+msgstr "Ieslēdz vai izslēdz ciļņu joslas rādīšanu redaktora loga augšdaļā."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_TabBarVisibility)
+#: shell/settings/uiconfig.ui:119
+#, kde-format
+msgctxt "@option:check"
+msgid "Show tabs"
+msgstr "Rādīt cilnes"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_CloseButtonsOnTabs)
+#: shell/settings/uiconfig.ui:129
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Enables or disables the display of a close button in each tab in the tab bar "
+"at the top of the editor window."
+msgstr ""
+"Ieslēdz vai izslēdz aizvēršanas pogas rādīšanu katrā cilnē ciļņu joslā "
+"redaktora loga augšdaļā."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_CloseButtonsOnTabs)
+#: shell/settings/uiconfig.ui:132
+#, kde-format
+msgctxt "@option:check"
+msgid "Show close buttons on tabs"
+msgstr "Rādīt cilnēs aizvēršanas pogas"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
+#: shell/settings/uiconfig.ui:145
+#, kde-format
+msgctxt "@title:group"
+msgid "Coloring"
+msgstr "Iekrāsošana"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_ColorizeByProject)
+#: shell/settings/uiconfig.ui:151
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"When enabled, tabs and other widgets are colored based on the project "
+"affiliation"
+msgstr ""
+"Ja ieslēgts, cilnes un citi logrīki tiek iekrāsoti atkarībā no tā, kuram "
+"projektam tie pieder"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_ColorizeByProject)
+#: shell/settings/uiconfig.ui:154
+#, kde-format
+msgctxt "@option:check"
+msgid "Color widgets based on the project affiliation"
+msgstr "Iekrāsot logrīkus atkarībā no projekta piederības"
+
+#. i18n: ectx: property (title), widget (QGroupBox, projectTreeGroupBox)
+#: shell/settings/uiconfig.ui:167
+#, kde-format
+msgctxt "@title:group"
+msgid "Project Tree"
+msgstr "Projektu koks"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_RecursiveProjectTreeCollapse)
+#: shell/settings/uiconfig.ui:173
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Collapse all child items whenever an item in the project tree is collapsed."
+msgstr "Sakļaujot vienumu projektu kokā, sakļaut arī visus tā apakšvienumus."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_RecursiveProjectTreeCollapse)
+#: shell/settings/uiconfig.ui:176
+#, kde-format
+msgctxt "@option:check"
+msgid "Collapse items recursively"
+msgstr "Sakļaut vienumus rekursīvi"
+
+#: shell/settings/uipreferences.cpp:56
+#, kde-format
+msgid "Configure User Interface"
+msgstr "Konfigurēt lietotāja saskarni"
+
+#: shell/sourceformattercontroller.cpp:226
+#, kde-format
+msgctxt "@action"
+msgid "&Reformat Source"
+msgstr "&Pārformatēt pirmkodu"
+
+#: shell/sourceformattercontroller.cpp:230
+#, kde-format
+msgctxt "@action"
+msgid "Reformat Line"
+msgstr "Pārformatēt rindu"
+
+#: shell/sourceformattercontroller.cpp:234
+#, kde-format
+msgctxt "@action"
+msgid "Reformat Files..."
+msgstr "Pārformatēt datnes…"
+
+#: shell/sourceformattercontroller.cpp:235
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Format file(s) using the configured source formatter(s)"
+msgstr "Formatēt datni(-es) ar konfigurēto(-ajiem) pirmkoda formatētāju(-iem)"
+
+#: shell/sourceformattercontroller.cpp:237
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Formatting functionality using the configured source formatter(s)."
+msgstr "Formatēšana ar konfigurēto(-ajiem) pirmkoda formatētāju(-iem)."
+
+#: shell/sourceformattercontroller.cpp:614
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Reformat selection or file using <i>%1</i> (<b>%2</b>)"
+msgstr "Pārformatēt atlasi vai datni ar <i>%1</i> (<b>%2</b>)"
+
+#: shell/sourceformattercontroller.cpp:617
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Reformats selected text or the entire file if nothing is selected, using <i>"
+"%1</i> tool with <b>%2</b> style."
+msgstr ""
+"Pārformatē atlasīto tekstu vai, ja nekas nav atlasīts, visu datni ar rīku <i>"
+"%1</i> un stilu <b>%2</b>."
+
+#: shell/sourceformattercontroller.cpp:619
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Reformat current line using <i>%1</i> (<b>%2</b>)"
+msgstr "Pārformatēt pašreizējo rindu ar <i>%1</i> (<b>%2</b>)"
+
+#: shell/sourceformattercontroller.cpp:622
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Source reformatting of line under cursor using <i>%1</i> tool with <b>%2</b> "
+"style."
+msgstr "Pārformatē rindu zem kursora ar rīku <i>%1</i> un stilu <b>%2</b>."
+
+#: shell/sourceformattercontroller.cpp:626
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Reformat selection or file using the configured source formatter"
+msgstr "Pārformatēt atlasi vai datni ar konfigurēto pirmkoda formatētāju"
+
+#: shell/sourceformattercontroller.cpp:628
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Reformats selected text or the entire file if nothing is selected, using the "
+"configured source formatter."
+msgstr ""
+"Pārformatē atlasīto tekstu vai, ja nekas nav atlasīts, visu datni ar "
+"konfigurēto pirmkoda formatētāju."
+
+#: shell/sourceformattercontroller.cpp:630
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Reformat current line using the configured source formatter"
+msgstr "Pārformatēt pašreizējo rindu ar konfigurēto pirmkoda formatētāju"
+
+#: shell/sourceformattercontroller.cpp:632
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Source reformatting of line under cursor using the configured source "
+"formatter."
+msgstr "Pārformatē rindu zem kursora ar konfigurēto pirmkoda formatētāju."
+
+#: shell/sourceformattercontroller.cpp:867
+#, kde-format
+msgctxt "@title:window"
+msgid "Reformat Files?"
+msgstr "Vai pārformatēt datnes?"
+
+#: shell/sourceformattercontroller.cpp:868
+#, kde-format
+msgid "Reformat all files in the selected folder?"
+msgstr "Vai pārformatēt visas datnes atlasītajā mapē?"
+
+#: shell/sourceformattercontroller.cpp:872
+#, kde-format
+msgctxt "@action:button"
+msgid "Reformat"
+msgstr "Pārformatēt"
+
+#: shell/sourceformatterjob.cpp:36
+#, kde-format
+msgid "Reformatting"
+msgstr "Pārformatē"
+
+#: shell/sourceformatterjob.cpp:47
+#, kde-format
+msgid "Reformat Files"
+msgstr "Pārformatēt datnes"
+
+#: shell/sourceformatterjob.cpp:58
+#, kde-format
+msgid "Reformatting one file"
+msgid_plural "Reformatting %1 files"
+msgstr[0] "Pārformatē %1 datni"
+msgstr[1] "Pārformatē %1 datnes"
+msgstr[2] "Pārformatē %1 datņu"
+
+#: shell/sourceformatterselectionedit.cpp:1077
+#, kde-format
+msgid ""
+"The style %1 is also used for the following languages:\n"
+"%2.\n"
+"Are you sure you want to delete it?"
+msgstr ""
+"Stils %1 tiek lietots arī šīm valodām:\n"
+"%2.\n"
+"Vai tiešām vēlaties to dzēst?"
+
+#: shell/sourceformatterselectionedit.cpp:1079
+#, kde-format
+msgctxt "@title:window"
+msgid "Deleting Style"
+msgstr "Stila dzēšana"
+
+#: shell/sourceformatterselectionedit.cpp:1139
+#, kde-format
+msgid "New %1"
+msgstr "Jauns %1"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: shell/sourceformatterselectionedit.ui:29
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Language:"
+msgstr "Valoda:"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, usageHelpButton)
+#: shell/sourceformatterselectionedit.ui:44
+#, kde-format
+msgid "How to configure formatting styles"
+msgstr "Kā konfigurēt formatēšanas stilus"
+
+#. i18n: ectx: property (whatsThis), widget (QToolButton, usageHelpButton)
+#: shell/sourceformatterselectionedit.ui:49
+#, kde-format
+msgid ""
+"<p>Select languages you use one by one from the <i>Language</i> combobox "
+"below, pick the desired formatter and style for each. <i>Ctrl+Click</i> a "
+"selected style to unselect it.</p>\n"
+"<p>Configuring the right formatter and style for each used language is very "
+"important: not only explicit <i>Reformat Source</i>/<i>Line</i>/<i>Files...</"
+"i> actions are affected, but also the formatting of auto-generated, auto-"
+"refactored or auto-fixed code (for example, <i>Rename</i> context menu "
+"action).</p>\n"
+"<p>Note that KDevelop formats all <i>*.h</i> files with formatter and style "
+"configured for <i>C</i> language, even C++ headers that belong to a pure C++ "
+"project. This occurs because source formatter maps MIME types to languages.</"
+"p>"
+msgstr ""
+"<p>Zemāk esošajā kombinētajā lodziņā <i>Valoda</i> pa vienai izvēlieties "
+"lietotās valodas un katrai izvēlieties vajadzīgo formatētāju un stilu. Lai "
+"noņemtu stila atlasi, nospiediet <i>Ctrl+klikšķis</i> uz atlasītā stila.</"
+"p>\n"
+"<p>Pareiza formatētāja un stila konfigurēšana katrai lietotajai valodai ir "
+"ļoti svarīga: tā ietekmē ne tikai tiešās darbības <i>Pārformatēt pirmkodu</"
+"i>/<i>rindu</i>/<i>datnes…</i>, bet arī automātiski ģenerēta, automātiski "
+"pārstrukturēta vai automātiski labota koda formatēšanu (piemēram, konteksta "
+"izvēlnes darbību <i>Pārdēvēt</i>).</p>\n"
+"<p>Ievērojiet, ka KDevelop visas <i>*.h</i> datnes formatē ar formatētāju un "
+"stilu, kas konfigurēts valodai <i>C</i>, pat C++ galvenes, kas pieder tīram C"
+"++ projektam. Tā notiek tāpēc, ka pirmkoda formatētājs piesaista MIME tipus "
+"valodām.</p>"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: shell/sourceformatterselectionedit.ui:134
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Formatter:"
+msgstr "Formatētājs:"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, formatterDescriptionButton)
+#: shell/sourceformatterselectionedit.ui:152
+#, kde-format
+msgid "Description of a selected formatter"
+msgstr "Atlasītā formatētāja apraksts"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: shell/sourceformatterselectionedit.ui:183
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Style:"
+msgstr "Stils:"
+
+#. i18n: ectx: property (text), widget (QPushButton, btnNewStyle)
+#: shell/sourceformatterselectionedit.ui:201
+#, kde-format
+msgctxt "@action:button"
+msgid "New"
+msgstr "Jauns"
+
+#. i18n: ectx: property (text), widget (QPushButton, btnEditStyle)
+#: shell/sourceformatterselectionedit.ui:208
+#, kde-format
+msgctxt "@action:button"
+msgid "Edit..."
+msgstr "Rediģēt…"
+
+#. i18n: ectx: property (text), widget (QPushButton, btnDelStyle)
+#. i18n: ectx: property (text), widget (QPushButton, deleteButton)
+#: shell/sourceformatterselectionedit.ui:215
+#: shell/workingsets/workingsettooltipwidget.cpp:94
+#: vcs/dvcs/ui/branchmanager.ui:44
+#, kde-format
+msgctxt "@action:button"
+msgid "Delete"
+msgstr "Dzēst"
+
+#: shell/textdocument.cpp:405
+#, kde-format
+msgid ""
+"The file \"%1\" is modified on disk.\n"
+"\n"
+"Are you sure you want to overwrite it? (External changes will be lost.)"
+msgstr ""
+"Datne „%1“ diskā ir mainīta.\n"
+"\n"
+"Vai tiešām vēlaties to pārrakstīt? (Ārējās izmaiņas tiks pazaudētas.)"
+
+#: shell/textdocument.cpp:409
+#, kde-format
+msgctxt "@title:window"
+msgid "Document Externally Modified"
+msgstr "Dokuments mainīts ārēji"
+
+#: shell/textdocument.cpp:665
+#, kde-format
+msgid " Line: %1 Col: %2 "
+msgstr " Rinda: %1 Kol.: %2 "
+
+#: shell/uicontroller.cpp:81
+#, kde-format
+msgctxt "area"
+msgid "Code"
+msgstr "Kods"
+
+#: shell/uicontroller.cpp:92
+#, kde-format
+msgctxt "area"
+msgid "Debug"
+msgstr "Atkļūdošana"
+
+#: shell/uicontroller.cpp:101
+#, kde-format
+msgctxt "area"
+msgid "Review"
+msgstr "Pārskatīšana"
+
+#: shell/uicontroller.cpp:500
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Tool View to Add"
+msgstr "Izvēlieties pievienojamo rīka skatu"
+
+#: shell/workingsets/workingsettooltipwidget.cpp:75
+#, kde-format
+msgid "<b>Active Working Set</b>"
+msgstr "<b>Aktīvā darba kopa</b>"
+
+#: shell/workingsets/workingsettooltipwidget.cpp:77
+#, kde-format
+msgid "<b>Working Set</b>"
+msgstr "<b>Darba kopa</b>"
+
+#: shell/workingsets/workingsettooltipwidget.cpp:95
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Remove this working set. The contained documents are not affected."
+msgstr "Noņemt šo darba kopu. Tajā esošie dokumenti netiek skarti."
+
+#: shell/workingsets/workingsettooltipwidget.cpp:121
+#, kde-format
+msgctxt "@label"
+msgid "Documents:"
+msgstr "Dokumenti:"
+
+#: shell/workingsets/workingsettooltipwidget.cpp:129
+#, kde-format
+msgctxt "@action:button"
+msgid "Add All"
+msgstr "Pievienot visus"
+
+#: shell/workingsets/workingsettooltipwidget.cpp:130
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Add all documents that are part of this working set to the currently active "
+"working set"
+msgstr ""
+"Pievienot visus šīs darba kopas dokumentus pašlaik aktīvajai darba kopai"
+
+#: shell/workingsets/workingsettooltipwidget.cpp:137
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove All"
+msgstr "Noņemt visus"
+
+#: shell/workingsets/workingsettooltipwidget.cpp:138
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Remove all documents that are part of this working set from the currently "
+"active working set"
+msgstr "Noņemt visus šīs darba kopas dokumentus no pašlaik aktīvās darba kopas"
+
+#: shell/workingsets/workingsettooltipwidget.cpp:169
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Click to open and activate this document."
+msgstr "Noklikšķiniet, lai atvērtu un aktivētu šo dokumentu."
+
+#: shell/workingsets/workingsettooltipwidget.cpp:280
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Remove this file from the current working set"
+msgstr "Noņemt šo datni no pašreizējās darba kopas"
+
+#: shell/workingsets/workingsettooltipwidget.cpp:285
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Add this file to the current working set"
+msgstr "Pievienot šo datni pašreizējai darba kopai"
+
+#: shell/workingsets/workingsettooltipwidget.cpp:314
+#, kde-format
+msgctxt "@action:button"
+msgid "Stash"
+msgstr "Noglabāt"
+
+#: shell/workingsets/workingsettooltipwidget.cpp:320
+#, kde-format
+msgctxt "@action:button"
+msgid "Load"
+msgstr "Ielādēt"
+
+#: sublime/container.cpp:352
+#, kde-format
+msgid "Line: 00000 Col: 000"
+msgstr "Rinda: 00000 Kol.: 000"
+
+#: sublime/container.cpp:386
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Show sorted list of opened documents"
+msgstr "Rādīt sakārtotu atvērto dokumentu sarakstu"
+
+#: sublime/container.cpp:398
+#, kde-format
+msgctxt "@info"
+msgid "(Press Ctrl+Tab to switch)"
+msgstr "(Lai pārslēgtos, nospiediet Ctrl+Tab)"
+
+#: sublime/container.cpp:779
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Filename"
+msgstr "Kopēt datnes nosaukumu"
+
+#: sublime/container.cpp:782
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Close"
+msgstr "Aizvērt"
+
+#: sublime/container.cpp:784
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Close All Other"
+msgstr "Aizvērt visus citus"
+
+#: sublime/container.cpp:786
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Close All"
+msgstr "Aizvērt visus"
+
+#: sublime/idealbuttonbarwidget.cpp:48
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Toggle '%1' tool view"
+msgstr "Pārslēgt rīka skatu „%1“"
+
+#: sublime/idealbuttonbarwidget.cpp:352
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Right click to add new tool views."
+msgstr "Lai pievienotu jaunus rīku skatus, noklikšķiniet ar labo peles pogu."
+
+#: sublime/idealcontroller.cpp:88
+#, kde-format
+msgctxt "@title:window"
+msgid "%1 Toolbar"
+msgstr "%1 rīkjosla"
+
+#: sublime/idealcontroller.cpp:381
+#, kde-format
+msgid "Left Button Bar"
+msgstr "Kreisā pogu josla"
+
+#: sublime/idealcontroller.cpp:382
+#, kde-format
+msgid "Right Button Bar"
+msgstr "Labā pogu josla"
+
+#: sublime/idealcontroller.cpp:387
+#, kde-format
+msgid "Bottom Button Bar"
+msgstr "Apakšējā pogu josla"
+
+#: sublime/idealdockwidget.cpp:121
+#, kde-format
+msgctxt "@title:menu"
+msgid "Tool View Position"
+msgstr "Rīka skata novietojums"
+
+#: sublime/idealdockwidget.cpp:125
+#, kde-format
+msgctxt "@option:radio tool view position"
+msgid "Left"
+msgstr "Pa kreisi"
+
+#: sublime/idealdockwidget.cpp:126
+#, kde-format
+msgctxt "@option:radio tool view position"
+msgid "Bottom"
+msgstr "Apakšā"
+
+#: sublime/idealdockwidget.cpp:127
+#, kde-format
+msgctxt "@option:radio tool view position"
+msgid "Right"
+msgstr "Pa labi"
+
+#: sublime/idealdockwidget.cpp:128
+#, kde-format
+msgctxt "@option:radio tool view position"
+msgid "Detached"
+msgstr "Atdalīts"
+
+#: sublime/idealdockwidget.cpp:150
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Assign Shortcut..."
+msgstr "Piešķirt saīsni…"
+
+#: sublime/idealdockwidget.cpp:151
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Use this shortcut to trigger visibility of the tool view."
+msgstr "Ar šo saīsni pārslēdz rīka skata redzamību."
+
+#: sublime/idealdockwidget.cpp:154
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Remove Tool View"
+msgstr "Noņemt rīka skatu"
+
+#: sublime/idealdockwidget.cpp:166
+#, kde-format
+msgctxt "@title:window"
+msgid "Assign Shortcut For '%1' Tool View"
+msgstr "Piešķirt saīsni rīka skatam „%1“"
+
+#: sublime/mainwindow_p.cpp:49
+#, kde-format
+msgctxt "@option:check"
+msgid "Concentration Mode"
+msgstr "Koncentrēšanās režīms"
+
+#: sublime/mainwindow_p.cpp:51
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Remove most of the controls so you can focus on what matters"
+msgstr "Noņemt lielāko daļu vadīklu, lai varētu koncentrēties uz būtisko"
+
+#: sublime/mainwindow_p.cpp:60
+#, kde-format
+msgctxt "@option:check"
+msgid "Show Left Dock"
+msgstr "Rādīt kreiso paneli"
+
+#: sublime/mainwindow_p.cpp:64
+#, kde-format
+msgctxt "@option:check"
+msgid "Show Right Dock"
+msgstr "Rādīt labo paneli"
+
+#: sublime/mainwindow_p.cpp:68
+#, kde-format
+msgctxt "@option:check"
+msgid "Show Bottom Dock"
+msgstr "Rādīt apakšējo paneli"
+
+#: sublime/mainwindow_p.cpp:72
+#, kde-format
+msgctxt "@action"
+msgid "Focus Editor"
+msgstr "Fokusēt redaktoru"
+
+#: sublime/mainwindow_p.cpp:77
+#, kde-format
+msgctxt "@action"
+msgid "Hide/Restore Docks"
+msgstr "Slēpt/atjaunot paneļus"
+
+#: sublime/mainwindow_p.cpp:82
+#, kde-format
+msgctxt "@action"
+msgid "Next Tool View"
+msgstr "Nākamais rīka skats"
+
+#: sublime/mainwindow_p.cpp:88
+#, kde-format
+msgctxt "@action"
+msgid "Previous Tool View"
+msgstr "Iepriekšējais rīka skats"
+
+#: sublime/mainwindow_p.cpp:94
+#, kde-format
+msgctxt "@title:menu"
+msgid "Tool Views"
+msgstr "Rīku skati"
+
+#: sublime/mainwindow_p.cpp:644
+#, kde-format
+msgctxt "@action"
+msgid "Close"
+msgstr "Aizvērt"
+
+#: sublime/mainwindow_p.cpp:645
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Close message"
+msgstr "Aizvērt ziņojumu"
+
+#: util/duchainify/main.cpp:268
+#, kde-format
+msgid "duchainify"
+msgstr "duchainify"
+
+#: util/duchainify/main.cpp:269
+#, kde-format
+msgid "DUChain builder application"
+msgstr "DUChain būvētāja lietotne"
+
+#: util/duchainify/main.cpp:270
+#, kde-format
+msgid "(c) 2009 David Nolden"
+msgstr "(c) 2009 David Nolden"
+
+#: util/duchainify/main.cpp:276
+#, kde-format
+msgid "file or directory"
+msgstr "datne vai mape"
+
+#: util/duchainify/main.cpp:279
+#, kde-format
+msgid "Show warnings"
+msgstr "Rādīt brīdinājumus"
+
+#: util/duchainify/main.cpp:281
+#, kde-format
+msgid "Show warnings and debug output"
+msgstr "Rādīt brīdinājumus un atkļūdošanas izvadi"
+
+#: util/duchainify/main.cpp:283
+#, kde-format
+msgid "Enforce an update of the top-contexts corresponding to the given files"
+msgstr ""
+"Piespiedu kārtā atjaunināt augšējos kontekstus, kas atbilst norādītajām "
+"datnēm"
+
+#: util/duchainify/main.cpp:287
+#, kde-format
+msgid ""
+"Enforce an update of the top-contexts corresponding to the given files and "
+"all included files"
+msgstr ""
+"Piespiedu kārtā atjaunināt augšējos kontekstus, kas atbilst norādītajām "
+"datnēm un visām iekļautajām datnēm"
+
+#: util/duchainify/main.cpp:289
+#, kde-format
+msgid "Number of threads to use"
+msgstr "Izmantojamo pavedienu skaits"
+
+#: util/duchainify/main.cpp:292
+#, kde-format
+msgid ""
+"Features to build. Options: empty, simplified-visible-declarations, visible-"
+"declarations (default), all-declarations, all-declarations-and-uses, all-"
+"declarations-and-uses-and-AST"
+msgstr ""
+"Būvējamās iespējas. Opcijas: empty, simplified-visible-declarations, visible-"
+"declarations (noklusējums), all-declarations, all-declarations-and-uses, all-"
+"declarations-and-uses-and-AST"
+
+#: util/duchainify/main.cpp:296
+#, kde-format
+msgid "Print complete Definition-Use Chain on successful parse"
+msgstr "Pēc veiksmīgas parsēšanas drukāt pilnu definīciju un lietojumu ķēdi"
+
+#: util/duchainify/main.cpp:298
+#, kde-format
+msgid "Print parent contexts when dumping contexts"
+msgstr "Izmetot kontekstus, drukāt vecākkontekstus"
+
+#: util/duchainify/main.cpp:300
+#, kde-format
+msgid "Print complete DUChain Definitions repository on successful parse"
+msgstr "Pēc veiksmīgas parsēšanas drukāt pilnu DUChain definīciju repozitoriju"
+
+#: util/duchainify/main.cpp:303
+#, kde-format
+msgid ""
+"Print complete DUChain PersistentSymbolTable repository on successful parse"
+msgstr ""
+"Pēc veiksmīgas parsēšanas drukāt pilnu DUChain PersistentSymbolTable "
+"repozitoriju"
+
+#: util/duchainify/main.cpp:306
+#, kde-format
+msgid "Number defining the maximum depth where declaration details are printed"
+msgstr ""
+"Skaitlis, kas nosaka maksimālo dziļumu, līdz kuram drukāt deklarāciju "
+"informāciju"
+
+#: util/duchainify/main.cpp:309
+#, kde-format
+msgid "Dump DUChain graph (in .dot format)"
+msgstr "Izmest DUChain grafu (.dot formātā)"
+
+#: util/duchainify/main.cpp:311
+#, kde-format
+msgid "Print problems encountered during parsing"
+msgstr "Drukāt parsēšanas laikā sastaptās problēmas"
+
+#: util/duchainify/main.cpp:313
+#, kde-format
+msgid "Recursively dump errors from imported contexts."
+msgstr "Rekursīvi izmest kļūdas no importētajiem kontekstiem."
+
+#: util/environmentselectionmodel.cpp:40
+#, kde-format
+msgctxt "@title:column"
+msgid "Profile"
+msgstr "Profils"
+
+#: util/environmentselectionmodel.cpp:51
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Use default profile (currently: %1)"
+msgstr "Lietot noklusējuma profilu (pašlaik: %1)"
+
+#: util/environmentselectionmodel.cpp:55
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "%1 (does not exist)"
+msgstr "%1 (neeksistē)"
+
+#: util/jobstatus.cpp:29
+#, kde-format
+msgid "Task aborted"
+msgstr "Uzdevums pārtraukts"
+
+#: util/projecttestjob.cpp:81
+#, kde-format
+msgid "Run all tests in %1"
+msgstr "Palaist visus testus: %1"
+
+#: util/shellutils.cpp:175
+#, kde-format
+msgid ""
+"You don't have write permissions for the following files; add write "
+"permissions for owner before saving?"
+msgstr ""
+"Jums nav rakstīšanas atļaujas šīm datnēm. Vai pirms saglabāšanas pievienot "
+"rakstīšanas atļaujas īpašniekam?"
+
+#: util/shellutils.cpp:178
+#, kde-format
+msgctxt "@title:window"
+msgid "Some Files are Write-Protected"
+msgstr "Dažas datnes ir aizsargātas pret rakstīšanu"
+
+#: util/shellutils.cpp:179
+#, kde-format
+msgctxt "@action:button"
+msgid "Set Write Permissions"
+msgstr "Iestatīt rakstīšanas atļaujas"
+
+#: util/shellutils.cpp:180
+#, kde-format
+msgctxt "@action:button"
+msgid "Ignore"
+msgstr "Ignorēt"
+
+#: util/shellutils.cpp:192
+#, kde-format
+msgid "Failed adding write permissions for some files."
+msgstr "Dažām datnēm neizdevās pievienot rakstīšanas atļaujas."
+
+#: util/shellutils.cpp:193
+#, kde-format
+msgctxt "@title:window"
+msgid "Failed Setting Permissions"
+msgstr "Neizdevās iestatīt atļaujas"
+
+#: util/shellutils.cpp:232
+#, kde-format
+msgctxt ""
+"%1 - entry name, e.g. 'arguments' or 'executable path'; %2 - launch "
+"configuration name"
+msgid ""
+"There is a quoting error in the %1 for the launch configuration '%2'. "
+"Aborting start."
+msgstr ""
+"Palaišanas konfigurācijas „%2“ laukā „%1“ ir pēdiņu kļūda. Palaišana tiek "
+"pārtraukta."
+
+#: util/shellutils.cpp:238
+#, kde-format
+msgctxt ""
+"%1 - entry name, e.g. 'arguments' or 'executable path'; %2 - launch "
+"configuration name"
+msgid ""
+"A shell meta character was included in the %1 for the launch configuration "
+"'%2', this is not supported currently. Aborting start."
+msgstr ""
+"Palaišanas konfigurācijas „%2“ laukā „%1“ ir čaulas metarakstzīme; tas "
+"pašlaik netiek atbalstīts. Palaišana tiek pārtraukta."
+
+#: util/shellutils.cpp:247
+#, kde-format
+msgctxt ""
+"%1 - entry name, e.g. 'arguments' or 'executable path'; %2 - error code; %3 "
+"- launch configuration name"
+msgid ""
+"KShell::splitArgs(<the %1>) reported an unknown error code %2 for the launch "
+"configuration '%3'. Aborting start."
+msgstr ""
+"KShell::splitArgs(<lauks %1>) palaišanas konfigurācijai „%3“ ziņoja par "
+"nezināmu kļūdas kodu %2. Palaišana tiek pārtraukta."
+
+#: util/shellutils.cpp:274
+#, kde-format
+msgctxt ""
+"%1 - entry name, e.g. 'executable path' or 'external terminal command'; %2 - "
+"launch configuration name"
+msgid ""
+"Splitting the %1 for the launch configuration '%2' yields an empty list. "
+"Aborting start."
+msgstr ""
+"Sadalot palaišanas konfigurācijas „%2“ lauku „%1“, iegūts tukšs saraksts. "
+"Palaišana tiek pārtraukta."
+
+#: util/shellutils.cpp:291
+#, kde-format
+msgctxt ""
+"%1 - entry name, e.g. 'external terminal command' or 'interpreter command'; "
+"%2 - launch configuration name"
+msgid "Empty %1 specified for the launch configuration '%2'. Aborting start."
+msgstr ""
+"Palaišanas konfigurācijai „%2“ norādīts tukšs lauks „%1“. Palaišana tiek "
+"pārtraukta."
+
+#: util/shellutils.cpp:306
+#, kde-format
+msgctxt ""
+"%1 - entry name, e.g. 'executable path' or 'script path'; %2 - launch "
+"configuration name"
+msgid ""
+"No valid %1 specified for the launch configuration '%2'. Aborting start."
+msgstr ""
+"Palaišanas konfigurācijai „%2“ nav norādīts derīgs lauks „%1“. Palaišana "
+"tiek pārtraukta."
+
+#: vcs/dvcs/dvcsjob.cpp:166
+#, kde-format
+msgid "Working Directory does not exist: %1"
+msgstr "Darba mape neeksistē: %1"
+
+#: vcs/dvcs/dvcsjob.cpp:175
+#, kde-format
+msgid "Working Directory is not absolute: %1"
+msgstr "Darba mape nav absolūta: %1"
+
+#: vcs/dvcs/dvcsjob.cpp:225
+#, kde-format
+msgid ""
+"Process '%1' exited with status %2\n"
+"%3"
+msgstr ""
+"Process „%1“ beidzās ar statusu %2\n"
+"%3"
+
+#: vcs/dvcs/dvcsjob.cpp:256
+#, kde-format
+msgid "Command finished with error %1."
+msgstr "Komanda beidzās ar kļūdu %1."
+
+#: vcs/dvcs/dvcsjob.cpp:270
+#, kde-format
+msgid "Command exited with value %1."
+msgstr "Komanda beidzās ar vērtību %1."
+
+#: vcs/dvcs/dvcsjob.cpp:370
+#, kde-format
+msgid "error: %1"
+msgstr "kļūda: %1"
+
+#: vcs/dvcs/dvcsplugin.cpp:96
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Branches..."
+msgstr "Atzari…"
+
+#: vcs/dvcs/ui/branchmanager.cpp:40
+#, kde-format
+msgctxt "@title:window"
+msgid "Branch Manager"
+msgstr "Atzaru pārvaldnieks"
+
+#: vcs/dvcs/ui/branchmanager.cpp:114
+#, kde-format
+msgid ""
+"You must select a base branch from the list before creating a new branch."
+msgstr "Pirms jauna atzara izveides sarakstā jāizvēlas bāzes atzars."
+
+#: vcs/dvcs/ui/branchmanager.cpp:119
+#, kde-format
+msgctxt "@title:window"
+msgid "New Branch"
+msgstr "Jauns atzars"
+
+#: vcs/dvcs/ui/branchmanager.cpp:119
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Name of the new branch:"
+msgstr "Jaunā atzara nosaukums:"
+
+#: vcs/dvcs/ui/branchmanager.cpp:126
+#, kde-format
+msgid ""
+"Branch \"%1\" already exists.\n"
+"Please, choose another name."
+msgstr ""
+"Atzars „%1“ jau eksistē.\n"
+"Izvēlieties citu nosaukumu."
+
+#: vcs/dvcs/ui/branchmanager.cpp:140
+#, kde-format
+msgid ""
+"Currently at the branch \"%1\".\n"
+"To delete it, please change to another branch."
+msgstr ""
+"Pašlaik esat atzarā „%1“.\n"
+"Lai to izdzēstu, pārslēdzieties uz citu atzaru."
+
+#: vcs/dvcs/ui/branchmanager.cpp:147
+#, kde-format
+msgid "Are you sure you want to irreversibly delete the branch '%1'?"
+msgstr "Vai tiešām vēlaties neatgriezeniski izdzēst atzaru „%1“?"
+
+#: vcs/dvcs/ui/branchmanager.cpp:167 vcs/dvcs/ui/branchmanager.cpp:246
+#, kde-format
+msgid "Already on branch \"%1\"\n"
+msgstr "Jau esat atzarā „%1“\n"
+
+#: vcs/dvcs/ui/branchmanager.cpp:188
+#, kde-format
+msgid ""
+"Branch \"%1\" doesn't exists.\n"
+"Please, choose another name."
+msgstr ""
+"Atzars „%1“ neeksistē.\n"
+"Izvēlieties citu nosaukumu."
+
+#: vcs/dvcs/ui/branchmanager.cpp:196
+#, kde-format
+msgid "You must select a branch to merge into current one from the list."
+msgstr "Sarakstā jāizvēlas atzars, ko sapludināt ar pašreizējo."
+
+#: vcs/dvcs/ui/branchmanager.cpp:234 vcs/widgets/vcsdiffpatchsources.cpp:299
+#, kde-format
+msgid "Could not create a patch for the current version."
+msgstr "Neizdevās izveidot ielāpu pašreizējai versijai."
+
+#: vcs/dvcs/ui/branchmanager.cpp:269
+#, kde-format
+msgctxt "@titlew:indow"
+msgid "Unable to Retrieve Diff"
+msgstr "Neizdevās iegūt atšķirības"
+
+#: vcs/dvcs/ui/branchmanager.cpp:276
+#, kde-format
+msgid "There are no committed differences."
+msgstr "Nav iesniegtu atšķirību."
+
+#: vcs/dvcs/ui/branchmanager.cpp:277 vcs/vcspluginhelper.cpp:279
+#, kde-format
+msgctxt "@title:window"
+msgid "VCS Support"
+msgstr "Versiju kontroles atbalsts"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, newButton)
+#: vcs/dvcs/ui/branchmanager.ui:31
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Creates new branch based on the selected branch"
+msgstr "Izveido jaunu atzaru, balstoties uz atlasīto atzaru"
+
+#. i18n: ectx: property (text), widget (QPushButton, newButton)
+#: vcs/dvcs/ui/branchmanager.ui:34
+#, kde-format
+msgctxt "@action:button new branch"
+msgid "New"
+msgstr "Jauns"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, deleteButton)
+#: vcs/dvcs/ui/branchmanager.ui:41
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "The same as git branch -D"
+msgstr "Tas pats, kas git branch -D"
+
+#. i18n: ectx: property (text), widget (QPushButton, renameButton)
+#: vcs/dvcs/ui/branchmanager.ui:51 vcs/models/brancheslistmodel.cpp:69
+#, kde-format
+msgctxt "@action:button"
+msgid "Rename"
+msgstr "Pārdēvēt"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, diffButton)
+#: vcs/dvcs/ui/branchmanager.ui:77
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"<p>Show changes between the current branch (or staging area, if not empty) "
+"and the last commit on the selected branch.</p>"
+msgstr ""
+"<p>Rādīt izmaiņas starp pašreizējo atzaru (vai sagatavošanas apgabalu, ja "
+"tas nav tukšs) un pēdējo iesniegumu atlasītajā atzarā.</p>"
+
+#. i18n: ectx: property (text), widget (QPushButton, diffButton)
+#: vcs/dvcs/ui/branchmanager.ui:80
+#, kde-format
+msgctxt "@action:button"
+msgid "Compare to Branch"
+msgstr "Salīdzināt ar atzaru"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, checkoutButton)
+#: vcs/dvcs/ui/branchmanager.ui:103
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Checkout to the selected branch"
+msgstr "Pārslēgties uz atlasīto atzaru"
+
+#. i18n: ectx: property (text), widget (QPushButton, checkoutButton)
+#: vcs/dvcs/ui/branchmanager.ui:106
+#, kde-format
+msgctxt "@action:button checkout a version"
+msgid "Checkout"
+msgstr "Pārslēgties"
+
+#. i18n: ectx: property (text), widget (QPushButton, mergeButton)
+#: vcs/dvcs/ui/branchmanager.ui:116
+#, kde-format
+msgctxt "@action:button merge a branch"
+msgid "Merge"
+msgstr "Sapludināt"
+
+#. i18n: ectx: property (text), widget (QLabel, labelUrl)
+#: vcs/dvcs/ui/dvcsimportmetadatawidget.ui:19
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Source directory:"
+msgstr "Avota mape:"
+
+#. i18n: ectx: property (text), widget (QLabel)
+#: vcs/dvcs/ui/dvcsimportmetadatawidget.ui:29
+#: vcs/widgets/vcsdiffpatchsources.cpp:49
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Commit message:"
+msgstr "Iesnieguma ziņojums:"
+
+#: vcs/models/brancheslistmodel.cpp:63
+#, kde-format
+msgid "Branch \"%1\" already exists."
+msgstr "Atzars „%1“ jau eksistē."
+
+#: vcs/models/brancheslistmodel.cpp:68
+#, kde-format
+msgid "Are you sure you want to rename \"%1\" to \"%2\"?"
+msgstr "Vai tiešām vēlaties pārdēvēt „%1“ par „%2“?"
+
+#: vcs/models/vcsannotationmodel.cpp:116
+#, kde-format
+msgid "Author:"
+msgstr "Autors:"
+
+#: vcs/models/vcsannotationmodel.cpp:117
+#, kde-format
+msgid "Date:"
+msgstr "Datums:"
+
+#: vcs/models/vcsannotationmodel.cpp:118
+#, kde-format
+msgid "Commit message:"
+msgstr "Iesnieguma ziņojums:"
+
+#: vcs/models/vcseventmodel.cpp:88
+#, kde-format
+msgctxt "@title:column"
+msgid "Revision"
+msgstr "Revīzija"
+
+#: vcs/models/vcseventmodel.cpp:90
+#, kde-format
+msgctxt "@title:column"
+msgid "Message"
+msgstr "Ziņojums"
+
+#: vcs/models/vcseventmodel.cpp:92
+#, kde-format
+msgctxt "@title:column"
+msgid "Author"
+msgstr "Autors"
+
+#: vcs/models/vcseventmodel.cpp:94
+#, kde-format
+msgctxt "@title:column"
+msgid "Date"
+msgstr "Datums"
+
+#: vcs/models/vcsfilechangesmodel.cpp:32
+#, kde-format
+msgctxt "@item file was added to versioncontrolsystem"
+msgid "Added"
+msgstr "Pievienota"
+
+#: vcs/models/vcsfilechangesmodel.cpp:34
+#, kde-format
+msgctxt "@item file was deleted from versioncontrolsystem"
+msgid "Deleted"
+msgstr "Izdzēsta"
+
+#: vcs/models/vcsfilechangesmodel.cpp:36
+#, kde-format
+msgctxt "@item file is conflicting (versioncontrolsystem)"
+msgid "Has Conflicts"
+msgstr "Ir konflikti"
+
+#: vcs/models/vcsfilechangesmodel.cpp:38
+#, kde-format
+msgctxt "@item version controlled file was modified"
+msgid "Modified"
+msgstr "Mainīta"
+
+#: vcs/models/vcsfilechangesmodel.cpp:40
+#, kde-format
+msgctxt "@item file is up to date in versioncontrolsystem"
+msgid "Up To Date"
+msgstr "Aktuāla"
+
+#: vcs/models/vcsfilechangesmodel.cpp:43
+#, kde-format
+msgctxt "@item file is not known to versioncontrolsystem"
+msgid "Unknown"
+msgstr "Nezināma"
+
+#: vcs/models/vcsfilechangesmodel.cpp:45
+#, kde-format
+msgctxt "@item Unknown VCS file status, probably a backend error"
+msgid "?"
+msgstr "?"
+
+#: vcs/models/vcsfilechangesmodel.cpp:137
+#, kde-format
+msgctxt "@title:column"
+msgid "Filename"
+msgstr "Datnes nosaukums"
+
+#: vcs/models/vcsfilechangesmodel.cpp:138
+#, kde-format
+msgctxt "@title:column"
+msgid "Status"
+msgstr "Statuss"
+
+#: vcs/models/vcsitemeventmodel.cpp:46
+#, kde-format
+msgctxt "@item"
+msgid "Added"
+msgstr "Pievienota"
+
+#: vcs/models/vcsitemeventmodel.cpp:48
+#, kde-format
+msgctxt "@item"
+msgid "Deleted"
+msgstr "Izdzēsta"
+
+#: vcs/models/vcsitemeventmodel.cpp:50
+#, kde-format
+msgctxt "@item"
+msgid "Modified"
+msgstr "Mainīta"
+
+#: vcs/models/vcsitemeventmodel.cpp:52
+#, kde-format
+msgctxt "@item"
+msgid "Copied"
+msgstr "Nokopēta"
+
+#: vcs/models/vcsitemeventmodel.cpp:54
+#, kde-format
+msgctxt "@item"
+msgid "Replaced"
+msgstr "Aizstāta"
+
+#: vcs/models/vcsitemeventmodel.cpp:61
+#, kde-format
+msgctxt "separates an action list"
+msgid ", "
+msgstr ", "
+
+#: vcs/models/vcsitemeventmodel.cpp:85
+#, kde-format
+msgctxt "@title:column"
+msgid "Location"
+msgstr "Atrašanās vieta"
+
+#: vcs/models/vcsitemeventmodel.cpp:86
+#, kde-format
+msgctxt "@title:column"
+msgid "Actions"
+msgstr "Darbības"
+
+#: vcs/models/vcsitemeventmodel.cpp:87
+#, kde-format
+msgctxt "@title:column"
+msgid "Source Location"
+msgstr "Avota atrašanās vieta"
+
+#: vcs/models/vcsitemeventmodel.cpp:88
+#, kde-format
+msgctxt "@title:column"
+msgid "Source Revision"
+msgstr "Avota revīzija"
+
+#: vcs/vcspluginhelper.cpp:83
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Commit..."
+msgstr "Iesniegt…"
+
+#: vcs/vcspluginhelper.cpp:84
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Update"
+msgstr "Atjaunināt"
+
+#: vcs/vcspluginhelper.cpp:85
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Add"
+msgstr "Pievienot"
+
+#: vcs/vcspluginhelper.cpp:86
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Show Differences..."
+msgstr "Rādīt atšķirības…"
+
+#: vcs/vcspluginhelper.cpp:87
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Revert"
+msgstr "Atsaukt"
+
+#: vcs/vcspluginhelper.cpp:88 vcs/vcspluginhelper.cpp:456
+#, kde-format
+msgctxt "@action:inmenu revision history"
+msgid "History..."
+msgstr "Vēsture…"
+
+#: vcs/vcspluginhelper.cpp:89
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Annotation..."
+msgstr "Anotācija…"
+
+#: vcs/vcspluginhelper.cpp:90
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Show Diff..."
+msgstr "Rādīt atšķirības…"
+
+#: vcs/vcspluginhelper.cpp:91
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Show Diff (All Files)..."
+msgstr "Rādīt atšķirības (visas datnes)…"
+
+#: vcs/vcspluginhelper.cpp:92
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Push"
+msgstr "Nosūtīt"
+
+#: vcs/vcspluginhelper.cpp:93
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Pull"
+msgstr "Saņemt"
+
+#: vcs/vcspluginhelper.cpp:278
+#, kde-format
+msgid "There are no differences."
+msgstr "Atšķirību nav."
+
+#: vcs/vcspluginhelper.cpp:285
+#, kde-format
+msgctxt "@title:window"
+msgid "Unable to Get Differences"
+msgstr "Neizdevās iegūt atšķirības"
+
+#: vcs/vcspluginhelper.cpp:356
+#, kde-format
+msgctxt "@title:window %1: path or URL, %2: name of a version control system"
+msgid "%2 History (%1)"
+msgstr "%2 vēsture (%1)"
+
+#: vcs/vcspluginhelper.cpp:420
+#, kde-format
+msgid ""
+"Cannot display annotations, missing interface KTextEditor::"
+"AnnotationInterface for the editor."
+msgstr ""
+"Nevar parādīt anotācijas: redaktoram trūkst saskarnes KTextEditor::"
+"AnnotationInterface."
+
+#: vcs/vcspluginhelper.cpp:424
+#, kde-format
+msgid ""
+"Cannot execute annotate action because the document was not found, or was "
+"not a text document:\n"
+"%1"
+msgstr ""
+"Nevar izpildīt anotēšanas darbību, jo dokuments netika atrasts vai nav "
+"teksta dokuments:\n"
+"%1"
+
+#: vcs/vcspluginhelper.cpp:451 vcs/widgets/vcseventwidget.cpp:46
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Revision Id"
+msgstr "Kopēt revīzijas ID"
+
+#: vcs/widgets/standardvcslocationwidget.cpp:23
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Enter the repository URL..."
+msgstr "Ievadiet repozitorija URL…"
+
+#: vcs/widgets/vcsannotationitemdelegate.cpp:53
+#, kde-format
+msgctxt "@item age"
+msgid "%1 year"
+msgid_plural "%1 years"
+msgstr[0] "%1 gads"
+msgstr[1] "%1 gadi"
+msgstr[2] "%1 gadu"
+
+#: vcs/widgets/vcsannotationitemdelegate.cpp:63
+#, kde-format
+msgctxt "@item age"
+msgid "%1 month"
+msgid_plural "%1 months"
+msgstr[0] "%1 mēnesis"
+msgstr[1] "%1 mēneši"
+msgstr[2] "%1 mēnešu"
+
+#: vcs/widgets/vcsannotationitemdelegate.cpp:67
+#, kde-format
+msgctxt "@item age"
+msgid "%1 day"
+msgid_plural "%1 days"
+msgstr[0] "%1 diena"
+msgstr[1] "%1 dienas"
+msgstr[2] "%1 dienu"
+
+#: vcs/widgets/vcsannotationitemdelegate.cpp:69
+#, kde-format
+msgctxt "@item age"
+msgid "Today"
+msgstr "Šodien"
+
+#: vcs/widgets/vcsannotationitemdelegate.cpp:285
+#, kde-format
+msgctxt "By: commit author"
+msgid "By: %1"
+msgstr "Autors: %1"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, VcsCommitDialog)
+#: vcs/widgets/vcscommitdialog.ui:17
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Files to Commit"
+msgstr "Izvēlieties iesniedzamās datnes"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: vcs/widgets/vcscommitdialog.ui:23
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Commit files:"
+msgstr "Iesniedzamās datnes:"
+
+#: vcs/widgets/vcsdiffpatchsources.cpp:53
+#, kde-format
+msgid "Old Messages"
+msgstr "Vecie ziņojumi"
+
+#: vcs/widgets/vcsdiffpatchsources.cpp:109
+#, kde-format
+msgid "For more detailed information please see the Version Control tool view."
+msgstr "Sīkāka informācija ir rīka skatā „Versiju kontrole“."
+
+#: vcs/widgets/vcsdiffpatchsources.cpp:111
+#, kde-format
+msgid "Unable to commit"
+msgstr "Neizdevās iesniegt"
+
+#: vcs/widgets/vcsdiffpatchsources.cpp:111
+#, kde-format
+msgctxt "@title:window"
+msgid "Commit Unsuccessful"
+msgstr "Iesniegšana neizdevās"
+
+#: vcs/widgets/vcsdiffpatchsources.cpp:224
+#, kde-format
+msgctxt "@action:button To make a commit"
+msgid "Commit"
+msgstr "Iesniegt"
+
+#: vcs/widgets/vcsdiffpatchsources.cpp:257
+#, kde-format
+msgid ""
+"<qt>Files will be committed:\n"
+"<ul>%1</ul>\n"
+"With message:\n"
+" <pre>%2</pre></qt>"
+msgstr ""
+"<qt>Tiks iesniegtas šīs datnes:\n"
+"<ul>%1</ul>\n"
+"Ar ziņojumu:\n"
+" <pre>%2</pre></qt>"
+
+#: vcs/widgets/vcsdiffpatchsources.cpp:259
+#, kde-format
+msgctxt "@title:window"
+msgid "About to Commit to Repository"
+msgstr "Gatavojas iesniegt repozitorijā"
+
+#: vcs/widgets/vcsdiffwidget.cpp:86
+#, kde-format
+msgctxt "@label"
+msgid "Difference between revision %1 and %2:"
+msgstr "Atšķirības starp revīzijām %1 un %2:"
+
+#. i18n: ectx: property (text), widget (QLabel, revLabel)
+#: vcs/widgets/vcsdiffwidget.ui:28
+#, kde-format
+msgctxt "@label"
+msgid "Difference between revisions:"
+msgstr "Atšķirības starp revīzijām:"
+
+#: vcs/widgets/vcseventwidget.cpp:78
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Diff to Previous Revision"
+msgstr "Atšķirības no iepriekšējās revīzijas"
+
+#: vcs/widgets/vcseventwidget.cpp:81
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Diff between Revisions"
+msgstr "Atšķirības starp revīzijām"
+
+#: vcs/widgets/vcseventwidget.cpp:138
+#, kde-format
+msgctxt "@title:window"
+msgid "Difference To Previous"
+msgstr "Atšķirības no iepriekšējās"
+
+#: vcs/widgets/vcseventwidget.cpp:167
+#, kde-format
+msgctxt "@title:window"
+msgid "Difference between Revisions"
+msgstr "Atšķirības starp revīzijām"

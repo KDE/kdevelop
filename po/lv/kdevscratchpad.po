@@ -1,0 +1,130 @@
+# Latvian translation for kdevelop.
+# This file is distributed under the same license as the kdevelop package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kdevelop\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:51+0000\n"
+"PO-Revision-Date: 2026-12-27 15:33+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#: scratchpad.cpp:130 scratchpadview.cpp:88
+#, kde-format
+msgctxt "@title:window"
+msgid "Scratchpad"
+msgstr "Melnraksts"
+
+#: scratchpad.cpp:187
+#, kde-format
+msgid "Failed to remove scratch: %1"
+msgstr "Neizdevās noņemt melnrakstu: %1"
+
+#: scratchpad.cpp:194
+#, kde-format
+msgid "Failed to create scratch: Name already in use"
+msgstr "Neizdevās izveidot melnrakstu: nosaukums jau tiek lietots"
+
+#: scratchpad.cpp:206
+#, kde-format
+msgid "Failed to create new scratch"
+msgstr "Neizdevās izveidot jaunu melnrakstu"
+
+#: scratchpad.cpp:215
+#, kde-format
+msgid "Failed to rename scratch: Names must not include path separator"
+msgstr "Neizdevās pārdēvēt melnrakstu: nosaukumos nedrīkst būt ceļa atdalītājs"
+
+#: scratchpad.cpp:256
+#, kde-format
+msgid "Failed renaming scratch."
+msgstr "Neizdevās pārdēvēt melnrakstu."
+
+#: scratchpad.cpp:299 scratchpadjob.cpp:33
+#, kde-format
+msgctxt "prefix to distinguish scratch tabs"
+msgid "scratch:%1"
+msgstr "melnraksts:%1"
+
+#: scratchpadjob.cpp:57
+#, kde-format
+msgid "Running %1..."
+msgstr "Palaiž %1…"
+
+#: scratchpadjob.cpp:73
+#, kde-format
+msgid "Process finished with exit code %1."
+msgstr "Process beidzās ar izejas kodu %1."
+
+#: scratchpadjob.cpp:80
+#, kde-format
+msgid "Failed to run scratch: %1"
+msgstr "Neizdevās palaist melnrakstu: %1"
+
+#: scratchpadview.cpp:101
+#, kde-format
+msgid ""
+"Scratchpad lets you quickly run and experiment with code without a full "
+"project, and even store todos. Create a new scratch to start."
+msgstr ""
+"Melnrakstā varat ātri palaist kodu un eksperimentēt ar to bez pilna "
+"projekta, kā arī glabāt darāmo darbu sarakstu. Lai sāktu, izveidojiet jaunu "
+"melnrakstu."
+
+#: scratchpadview.cpp:115
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Command to run this scratch. '$f' will expand to the scratch path."
+msgstr ""
+"Komanda šī melnraksta palaišanai. „$f“ tiks aizstāts ar melnraksta ceļu."
+
+#: scratchpadview.cpp:138
+#, kde-format
+msgctxt "@action"
+msgid "New Scratch"
+msgstr "Jauns melnraksts"
+
+#: scratchpadview.cpp:142
+#, kde-format
+msgctxt "@action"
+msgid "Remove Scratch"
+msgstr "Noņemt melnrakstu"
+
+#: scratchpadview.cpp:153
+#, kde-format
+msgctxt "@action"
+msgid "Rename Scratch"
+msgstr "Pārdēvēt melnrakstu"
+
+#: scratchpadview.cpp:162
+#, kde-format
+msgctxt "@action"
+msgid "Run Scratch"
+msgstr "Palaist melnrakstu"
+
+#: scratchpadview.cpp:168
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Filter..."
+msgstr "Filtrs…"
+
+#: scratchpadview.cpp:210
+#, kde-format
+msgctxt "@title:window"
+msgid "Create New Scratch"
+msgstr "Izveidot jaunu melnrakstu"
+
+#: scratchpadview.cpp:211
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Name for scratch file:"
+msgstr "Melnraksta datnes nosaukums:"

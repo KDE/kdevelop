@@ -1,0 +1,145 @@
+# Latvian translation for kdevelop.
+# This file is distributed under the same license as the kdevelop package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kdevelop\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:50+0000\n"
+"PO-Revision-Date: 2026-12-27 15:33+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#: contextbrowser.cpp:161
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Go back in context history"
+msgstr "Iet atpakaļ konteksta vēsturē"
+
+#: contextbrowser.cpp:173
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Go forward in context history"
+msgstr "Iet uz priekšu konteksta vēsturē"
+
+#: contextbrowser.cpp:189
+#, kde-format
+msgctxt "item quick open item type"
+msgid "Outline"
+msgstr "Struktūra"
+
+#: contextbrowser.cpp:190
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Outline"
+msgstr "Struktūra"
+
+#: contextbrowser.cpp:191
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Navigate outline of active document, click to browse"
+msgstr ""
+"Pārvietoties pa aktīvā dokumenta struktūru; noklikšķiniet, lai pārlūkotu"
+
+#: contextbrowser.cpp:232
+#, kde-format
+msgctxt "@action"
+msgid "Source &Browse Mode"
+msgstr "Pirmkoda &pārlūkošanas režīms"
+
+#: contextbrowser.cpp:238
+#, kde-format
+msgctxt "@action"
+msgid "&Previous Visited Context"
+msgstr "&Iepriekšējais apmeklētais konteksts"
+
+#: contextbrowser.cpp:244
+#, kde-format
+msgctxt "@action"
+msgid "&Next Visited Context"
+msgstr "&Nākamais apmeklētais konteksts"
+
+#: contextbrowser.cpp:250
+#, kde-format
+msgctxt "@action"
+msgid "&Previous Use"
+msgstr "&Iepriekšējais lietojums"
+
+#: contextbrowser.cpp:256
+#, kde-format
+msgctxt "@action"
+msgid "&Next Use"
+msgstr "&Nākamais lietojums"
+
+#: contextbrowser.cpp:262
+#, kde-format
+msgctxt "@action"
+msgid "Context Browser"
+msgstr "Kontekstu pārlūks"
+
+#: contextbrowser.cpp:293 contextbrowser.cpp:372 contextbrowserview.cpp:172
+#, kde-format
+msgctxt "@title:window"
+msgid "Code Browser"
+msgstr "Koda pārlūks"
+
+#: contextbrowser.cpp:309
+#, kde-format
+msgctxt "@action"
+msgid "Find Uses"
+msgstr "Atrast lietojumus"
+
+#: contextbrowser.cpp:1558
+#, kde-format
+msgid "(changed)"
+msgstr "(mainīts)"
+
+#: contextbrowserview.cpp:178
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Show declaration menu"
+msgstr "Rādīt deklarāciju izvēlni"
+
+#: contextbrowserview.cpp:181
+#, kde-format
+msgctxt "@action"
+msgid "Declaration Menu"
+msgstr "Deklarāciju izvēlne"
+
+#: contextbrowserview.cpp:185
+#, kde-format
+msgctxt "@action"
+msgid "Lock Current View"
+msgstr "Fiksēt pašreizējo skatu"
+
+#: contextbrowserview.cpp:186
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Lock current view"
+msgstr "Fiksēt pašreizējo skatu"
+
+#: contextbrowserview.cpp:187
+#, kde-format
+msgctxt "@action"
+msgid "Unlock Current View"
+msgstr "Atbrīvot pašreizējo skatu"
+
+#: contextbrowserview.cpp:189
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Unlock current view"
+msgstr "Atbrīvot pašreizējo skatu"
+
+#. i18n: ectx: ToolBar (KDevCodebrowserToolBar)
+#: kdevcontextbrowser.rc:25
+#, kde-format
+msgid "Code Browser Toolbar"
+msgstr "Koda pārlūka rīkjosla"

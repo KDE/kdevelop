@@ -1,0 +1,144 @@
+# Latvian translation for kdevelop.
+# This file is distributed under the same license as the kdevelop package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kdevelop\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:50+0000\n"
+"PO-Revision-Date: 2026-12-27 15:33+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#: flatpakplugin.cpp:49
+#, kde-format
+msgctxt "@action"
+msgid "Rebuild Environment"
+msgstr "Pārbūvēt vidi"
+
+#: flatpakplugin.cpp:50
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Recompiles all dependencies for a fresh environment."
+msgstr "No jauna kompilē visas atkarības, lai iegūtu svaigu vidi."
+
+#: flatpakplugin.cpp:55
+#, kde-format
+msgctxt "@action"
+msgid "Export Flatpak Bundle..."
+msgstr "Eksportēt Flatpak saini…"
+
+#: flatpakplugin.cpp:56
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Exports the current build into a 'bundle.flatpak' file."
+msgstr "Eksportē pašreizējo būvējumu datnē „bundle.flatpak“."
+
+#: flatpakplugin.cpp:61
+#, kde-format
+msgctxt "@action"
+msgid "Send to Device..."
+msgstr "Sūtīt uz ierīci…"
+
+#: flatpakplugin.cpp:113
+#, kde-format
+msgctxt "@title:window"
+msgid "Export %1"
+msgstr "Eksportēt %1"
+
+#: flatpakplugin.cpp:113
+#, kde-format
+msgid "Flatpak Bundle (*.flatpak)"
+msgstr "Flatpak sainis (*.flatpak)"
+
+#: flatpakplugin.cpp:117
+#, kde-format
+msgctxt "%1 - application ID"
+msgid "Flatpak Export Bundle %1"
+msgstr "Flatpak eksportēt saini %1"
+
+#: flatpakplugin.cpp:237
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Rebuild Flatpak Environment: %1"
+msgstr "Pārbūvēt Flatpak vidi: %1"
+
+#: flatpakplugin.cpp:244
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Build Flatpak Environment %1 for %2"
+msgstr "Būvēt Flatpak vidi %1 platformai %2"
+
+#: flatpakplugin.cpp:268
+#, kde-format
+msgctxt "@title:window"
+msgid "Choose Tag Name"
+msgstr "Izvēlieties birkas nosaukumu"
+
+#: flatpakplugin.cpp:269
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Device hostname:"
+msgstr "Ierīces resursdatora nosaukums:"
+
+#: flatpakruntime.cpp:61
+#, kde-format
+msgctxt "@title:window"
+msgid "Flatpak"
+msgstr "Flatpak"
+
+#: flatpakruntime.cpp:123
+#, kde-format
+msgctxt "%1 - application ID or name"
+msgid "Flatpak Create %1"
+msgstr "Flatpak izveidot %1"
+
+#: flatpakruntime.cpp:227
+#, kde-format
+msgctxt "%1 - application ID"
+msgid "Flatpak Finalize %1"
+msgstr "Flatpak pabeigt %1"
+
+#: flatpakruntime.cpp:233
+#, kde-format
+msgctxt "%1 - application ID"
+msgid "Flatpak Export %1"
+msgstr "Flatpak eksportēt %1"
+
+#: flatpakruntime.cpp:236
+#, kde-format
+msgctxt "%1 - application ID"
+msgid "Flatpak Bundle %1"
+msgstr "Flatpak sainis %1"
+
+#: flatpakruntime.cpp:253
+#, kde-format
+msgctxt "%1 - application ID, %2 - device host name"
+msgid "Flatpak Run %1 on %2"
+msgstr "Flatpak palaist %1 uz %2"
+
+#: flatpakruntime.cpp:258
+#, kde-format
+msgctxt "%1 - device host name"
+msgid "Transfer .flatpak to %1"
+msgstr "Pārsūtīt .flatpak uz %1"
+
+#: flatpakruntime.cpp:260
+#, kde-format
+msgctxt "%1 - device host name"
+msgid "Transfer replicate.sh to %1"
+msgstr "Pārsūtīt replicate.sh uz %1"
+
+#: flatpakruntime.cpp:264
+#, kde-format
+msgctxt "%1 - application ID, %2 - device host name"
+msgid "Flatpak Install %1 to %2"
+msgstr "Flatpak instalēt %1 uz %2"

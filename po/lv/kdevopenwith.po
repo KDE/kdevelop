@@ -1,0 +1,79 @@
+# Latvian translation for kdevelop.
+# This file is distributed under the same license as the kdevelop package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kdevelop\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-07-06 00:43+0000\n"
+"PO-Revision-Date: 2026-12-27 15:33+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#: openwithplugin.cpp:230
+#, kde-format
+msgctxt "@item:menu"
+msgid "Other..."
+msgstr "Cita…"
+
+#: openwithplugin.cpp:241
+#, kde-format
+msgctxt "@title:menu"
+msgid "Open With"
+msgstr "Atvērt ar"
+
+#: openwithplugin.cpp:246
+#, kde-format
+msgctxt "@title:menu"
+msgid "Embedded Editors"
+msgstr "Iegultie redaktori"
+
+#: openwithplugin.cpp:250
+#, kde-format
+msgctxt "@title:menu"
+msgid "External Applications"
+msgstr "Ārējās lietotnes"
+
+#: openwithplugin.cpp:257
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open"
+msgstr "Atvērt"
+
+#: openwithplugin.cpp:291
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Default Editor"
+msgstr "Noklusējuma redaktors"
+
+#: openwithplugin.cpp:410
+#, kde-format
+msgctxt "%1: mime type name, %2: app/part name"
+msgid "Do you want to open all '%1' files by default with %2?"
+msgstr "Vai vēlaties visas „%1“ datnes pēc noklusējuma atvērt ar %2?"
+
+#: openwithplugin.cpp:412
+#, kde-format
+msgctxt "@title:window"
+msgid "Set as Default?"
+msgstr "Vai iestatīt kā noklusējumu?"
+
+#: openwithplugin.cpp:413
+#, kde-format
+msgctxt "@action:button"
+msgid "Set as Default"
+msgstr "Iestatīt kā noklusējumu"
+
+#: openwithplugin.cpp:414
+#, kde-format
+msgctxt "@action:button"
+msgid "Do Not Set"
+msgstr "Neiestatīt"
