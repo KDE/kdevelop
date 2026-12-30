@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: extragear-kdevelop-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:12+0000\n"
-"PO-Revision-Date: 2026-11-16 19:17+0300\n"
+"PO-Revision-Date: 2026-12-30 00:48+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -2353,7 +2353,7 @@ msgstr "Metin Düzenleyicisini Yapılandır"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Configure environment variables"
-msgstr "Çevre değişkenlerini yapılandır"
+msgstr "Ortam değişkenlerini yapılandır"
 
 #: shell/ktexteditorpluginintegration.cpp:330
 #, kde-format
@@ -2372,7 +2372,7 @@ msgstr ""
 "desteklendiklerinden, çakışmaları önlemek adına %1 eklentisinde devre dışı "
 "bırakılmışlardır: <var>%2</var>. Destek düzeyini karşılaştırmak ve önemli "
 "hataların etrafından dolaşmak için özel KDevelop eklentilerini devre dışı "
-"bırakın ve <var>%3</var> çevre değişkenini ayarlayın (<span style='color:%4'>"
+"bırakın ve <var>%3</var> ortam değişkenini ayarlayın (<span style='color:%4'>"
 "%5</span>)."
 
 #: shell/ktexteditorpluginintegration.cpp:338
@@ -3947,7 +3947,7 @@ msgstr "Çevre"
 #: shell/settings/environmentpreferences.cpp:84
 #, kde-format
 msgid "Configure Environment Variables"
-msgstr "Çevre Değişkenlerini Yapılandır"
+msgstr "Ortam Değişkenlerini Yapılandır"
 
 #: shell/settings/environmentprofilelistmodel.cpp:48
 #, kde-format
@@ -5525,7 +5525,7 @@ msgid ""
 "Enforce an update of the top-contexts corresponding to the given files and "
 "all included files"
 msgstr ""
-"Verilen dosyalara ve dahil edilen tüm dosyalara karşılık gelen üst "
+"Verilen dosyalara ve dâhil edilen tüm dosyalara karşılık gelen üst "
 "bağlamlara bir güncelleme uygula"
 
 #: util/duchainify/main.cpp:289
