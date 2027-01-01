@@ -2299,7 +2299,7 @@ void foo()
 >Sonraki</guilabel
 > düğmesine tıklayın. </para>
 <para
->Test adı ve test senaryolarının bir listesi istenecektir. Test senaryoları için yalnızca bir ad listesi belirtmeniz gerekir. PyUnit ve PHPUnit gibi bazı birim test çerçeveleri, test senaryolarının özel bir önekle başlamasını gerektirir. &kdevelop; içinde, şablon öneki eklemekten sorumludur, bu nedenle burada test senaryolarına önek eklemeniz gerekmez. <guilabel
+>Test adı ve test senaryolarının bir listesi istenecektir. Test senaryoları için yalnızca bir ad listesi belirtmeniz gerekir. PyUnit ve PHPUnit gibi bazı birim test çerçeveleri, test senaryolarının özel bir ön ekle başlamasını gerektirir. &kdevelop; içinde, şablon ön eki eklemekten sorumludur, bu nedenle burada test senaryolarına ön ek eklemeniz gerekmez. <guilabel
 >Sonraki</guilabel
 > düğmesine tıkladıktan sonra, üretilen dosyalar için lisans ve çıktı konumlarını belirtin ve test oluşturulacaktır. </para>
 <para
@@ -2380,11 +2380,11 @@ void foo()
 >.kdevtemplate</varname
 > veya <varname
 >.desktop</varname
-> sonekine sahip olan şablon açıklama dosyasını açın. &kdevelop; dosyaları bir şablon arşivine sıkıştıracak ve şablonu içe aktaracaktır. </para>
+> son ekine sahip olan şablon açıklama dosyasını açın. &kdevelop; dosyaları bir şablon arşivine sıkıştıracak ve şablonu içe aktaracaktır. </para>
 <para
 ><note
 ><para
->Var olan bir şablonu kopyalarken, yeniden içe aktarmadan önce yeniden adlandırdığınızdan emin olun. Aksi takdirde, ya eski şablonun üzerine yazarsınız ya da aynı ada sahip iki şablon elde edersiniz. Bir şablonu yeniden adlandırmak için açıklama dosyasını benzersiz bir adla yeniden adlandırın (ancak soneki koruyun) ve açıklama dosyasındaki <filename
+>Var olan bir şablonu kopyalarken, yeniden içe aktarmadan önce yeniden adlandırdığınızdan emin olun. Aksi takdirde, ya eski şablonun üzerine yazarsınız ya da aynı ada sahip iki şablon elde edersiniz. Bir şablonu yeniden adlandırmak için açıklama dosyasını benzersiz bir adla yeniden adlandırın (ancak son eki koruyun) ve açıklama dosyasındaki <filename
 >Ad</filename
 > girişini değiştirin. </para
 ></note>
